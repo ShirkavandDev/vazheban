@@ -1,1053 +1,5 @@
 [
  {
-  "lemma": "the",
-  "pos": "article",
-  "freq_rank": 1,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 1
-   }
-  ],
-  "fa_meanings": [
-   "این",
-   "حرف تعریف برای چیز یا شخص معینی",
-   "کتاب آسمانی مسلمانان"
-  ],
-  "en_definition": "Beyond all others.",
-  "ipa": "/ðə/",
-  "audio_url": "/audio/the.mp3",
-  "family": []
- },
- {
-  "lemma": "to",
-  "pos": "conjunction",
-  "freq_rank": 2,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 5
-   }
-  ],
-  "fa_meanings": [
-   "به",
-   "بسوی",
-   "سوی"
-  ],
-  "en_definition": "In order to.",
-  "ipa": "/tuː/",
-  "audio_url": "/audio/to.mp3",
-  "family": []
- },
- {
-  "lemma": "and",
-  "pos": "conjunction",
-  "freq_rank": 3,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 3
-   }
-  ],
-  "fa_meanings": [
-   "و",
-   "ضرب منطقی",
-   "و حرف ربط"
-  ],
-  "en_definition": "As a coordinating conjunction; expressing two elements to be taken together or in addition to each other.",
-  "ipa": "/ˈænd/",
-  "audio_url": "/audio/and.mp3",
-  "family": [
-   "ands"
-  ]
- },
- {
-  "lemma": "of",
-  "pos": "preposition",
-  "freq_rank": 4,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 4
-   }
-  ],
-  "fa_meanings": [
-   "از",
-   "از مبدا",
-   "از منشا"
-  ],
-  "ipa": "/ɒv/",
-  "audio_url": "/audio/of.mp3",
-  "family": []
- },
- {
-  "lemma": "a",
-  "pos": "noun",
-  "freq_rank": 5,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 6
-   }
-  ],
-  "fa_meanings": [
-   "یک",
-   "حرف اول الفبای انگلیسی",
-   "حرف اضافه مثبت"
-  ],
-  "en_definition": "An unspecified example of (something); .",
-  "ipa": "/eɪ/",
-  "audio_url": "/audio/a.mp3",
-  "family": [
-   "an"
-  ]
- },
- {
-  "lemma": "in",
-  "pos": "preposition",
-  "freq_rank": 6,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 7
-   }
-  ],
-  "fa_meanings": [
-   "در",
-   "توی",
-   "اندر"
-  ],
-  "en_definition": "As to enter; from outside to inside; into.",
-  "ipa": "/ən/",
-  "audio_url": "/audio/in.mp3",
-  "family": [
-   "ins"
-  ]
- },
- {
-  "lemma": "i",
-  "pos": "noun",
-  "freq_rank": 7,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 20
-   }
-  ],
-  "fa_meanings": [
-   "من",
-   "اول شخص مفرد",
-   "نهمین حرف الفبای انگلیسی"
-  ],
-  "ipa": "/ə/",
-  "audio_url": "/audio/i.mp3",
-  "family": [
-   "me",
-   "my",
-   "mine"
-  ]
- },
- {
-  "lemma": "for",
-  "pos": "conjunction",
-  "freq_rank": 9,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 12
-   }
-  ],
-  "fa_meanings": [
-   "برای",
-   "بجهت",
-   "بواسطه"
-  ],
-  "en_definition": "Because.",
-  "ipa": "/fɔː/",
-  "audio_url": "/audio/for.mp3",
-  "family": []
- },
- {
-  "lemma": "that",
-  "pos": "conjunction",
-  "freq_rank": 10,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 15
-   }
-  ],
-  "fa_meanings": [
-   "آن",
-   "اشاره بدور",
-   "آن یکی"
-  ],
-  "en_definition": "so, so that, in order that.",
-  "ipa": "/ðət/",
-  "audio_url": "/audio/that.mp3",
-  "family": [
-   "those"
-  ]
- },
- {
-  "lemma": "you",
-  "pos": "pronoun",
-  "freq_rank": 11,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 10
-   }
-  ],
-  "fa_meanings": [
-   "شما",
-   "شمارا",
-   "تو"
-  ],
-  "en_definition": "The people spoken, or written to, as an object.",
-  "ipa": "/ju/",
-  "audio_url": "/audio/you.mp3",
-  "family": [
-   "y",
-   "ye",
-   "your",
-   "yours"
-  ]
- },
- {
-  "lemma": "it",
-  "pos": "pronoun",
-  "freq_rank": 12,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 9
-   }
-  ],
-  "fa_meanings": [
-   "این",
-   "آن",
-   "آن چیز"
-  ],
-  "en_definition": "Sex appeal, especially that which goes beyond physical appearance.",
-  "ipa": "/ɪt/",
-  "audio_url": "/audio/it.mp3",
-  "family": [
-   "its"
-  ]
- },
- {
-  "lemma": "on",
-  "pos": "adjective",
-  "freq_rank": 13,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 17
-   }
-  ],
-  "fa_meanings": [
-   "بر",
-   "وصل",
-   "روشن"
-  ],
-  "en_definition": "In the state of being active, functioning or operating.",
-  "ipa": "/ɒn/",
-  "audio_url": "/audio/on.mp3",
-  "family": []
- },
- {
-  "lemma": "with",
-  "pos": "preposition",
-  "freq_rank": 14,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 18
-   }
-  ],
-  "fa_meanings": [
-   "با",
-   "بوسیله",
-   "مخالف"
-  ],
-  "en_definition": "In the company of; alongside, close to; near to.",
-  "ipa": "/wɪð/",
-  "audio_url": "/audio/with.mp3",
-  "family": []
- },
- {
-  "lemma": "this",
-  "pos": "determiner",
-  "freq_rank": 15,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 19
-   }
-  ],
-  "fa_meanings": [
-   "این",
-   "هذ",
-   "به این"
-  ],
-  "en_definition": "The (thing) here .",
-  "ipa": "/ðɪs/",
-  "audio_url": "/audio/this.mp3",
-  "family": [
-   "these"
-  ]
- },
- {
-  "lemma": "be",
-  "pos": "verb",
-  "freq_rank": 17,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 2
-   }
-  ],
-  "fa_meanings": [
-   "بودن",
-   "مصدر فعل بودن",
-   "امر فعل بودن"
-  ],
-  "en_definition": "The name of the Cyrillic script letter Б / б",
-  "ipa": "/ˈbiː/",
-  "audio_url": "/audio/be.mp3",
-  "family": [
-   "am",
-   "m",
-   "is",
-   "isn",
-   "s",
-   "are",
-   "re",
-   "aren",
-   "ain",
-   "been",
-   "was",
-   "wasn",
-   "were",
-   "weren",
-   "being",
-   "bein",
-   "beings"
-  ]
- },
- {
-  "lemma": "as",
-  "pos": "adverb",
-  "freq_rank": 18,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 22
-   }
-  ],
-  "fa_meanings": [
-   "مانند",
-   "چنانکه",
-   "بطوریکه"
-  ],
-  "en_definition": "To such an extent or degree; to the same extent or degree.",
-  "ipa": "/əz/",
-  "audio_url": "/audio/as.mp3",
-  "family": []
- },
- {
-  "lemma": "have",
-  "pos": "verb",
-  "freq_rank": 20,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 8
-   }
-  ],
-  "fa_meanings": [
-   "دارند",
-   "داشتن",
-   "دارا بودن"
-  ],
-  "en_definition": "To possess, own.",
-  "ipa": "/ˈhæv/",
-  "audio_url": "/audio/have.mp3",
-  "family": [
-   "haven",
-   "ve",
-   "has",
-   "hasn",
-   "had",
-   "hadn",
-   "d",
-   "having",
-   "hafta"
-  ]
- },
- {
-  "lemma": "at",
-  "pos": "preposition",
-  "freq_rank": 21,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 23
-   }
-  ],
-  "fa_meanings": [
-   "در",
-   "بسوی",
-   "بطرف"
-  ],
-  "en_definition": "In, near, or in the general vicinity of (a particular place).",
-  "ipa": "/æt/",
-  "audio_url": "/audio/at.mp3",
-  "family": []
- },
- {
-  "lemma": "he",
-  "pos": "pronoun",
-  "freq_rank": 22,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 11
-   }
-  ],
-  "fa_meanings": [
-   "او",
-   "او آن مرد",
-   "جانور نر"
-  ],
-  "en_definition": "A person who identifies as male, or animal already known or implied.",
-  "ipa": "/ˈhiː/",
-  "audio_url": "/audio/he.mp3",
-  "family": [
-   "him",
-   "im",
-   "his"
-  ]
- },
- {
-  "lemma": "not",
-  "pos": "adverb",
-  "freq_rank": 23,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 14
-   }
-  ],
-  "fa_meanings": [
-   "نه",
-   "نه خیر",
-   "حرف منفی"
-  ],
-  "en_definition": "To no degree.",
-  "ipa": "/nɒt/",
-  "audio_url": "/audio/not.mp3",
-  "family": [
-   "t"
-  ]
- },
- {
-  "lemma": "by",
-  "pos": "preposition",
-  "freq_rank": 24,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 27
-   }
-  ],
-  "fa_meanings": [
-   "توسط",
-   "بدست",
-   "بتوسط"
-  ],
-  "en_definition": "Near or next to.",
-  "ipa": "/baɪ/",
-  "audio_url": "/audio/by.mp3",
-  "family": []
- },
- {
-  "lemma": "but",
-  "pos": "preposition",
-  "freq_rank": 25,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 25
-   }
-  ],
-  "fa_meanings": [
-   "ولی",
-   "اما",
-   "لیکن"
-  ],
-  "en_definition": "Apart from, except (for), excluding.",
-  "ipa": "/ˈbʌt/",
-  "audio_url": "/audio/but.mp3",
-  "family": [
-   "buts"
-  ]
- },
- {
-  "lemma": "from",
-  "pos": "preposition",
-  "freq_rank": 26,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 26
-   }
-  ],
-  "fa_meanings": [
-   "از جانب",
-   "از",
-   "بواسطه"
-  ],
-  "en_definition": "Originating at (a year, time, etc.)",
-  "ipa": "/ˈfɹɒm/",
-  "audio_url": "/audio/from.mp3",
-  "family": []
- },
- {
-  "lemma": "or",
-  "pos": "conjunction",
-  "freq_rank": 28,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 29
-   }
-  ],
-  "fa_meanings": [
-   "یا",
-   "یا اینکه",
-   "یا آنکه"
-  ],
-  "en_definition": "Otherwise .",
-  "ipa": "/ə(ɹ)/",
-  "audio_url": "/audio/or.mp3",
-  "family": []
- },
- {
-  "lemma": "we",
-  "pos": "pronoun",
-  "freq_rank": 29,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 16
-   }
-  ],
-  "fa_meanings": [
-   "ما",
-   "ضمیر اول شخص جمع"
-  ],
-  "en_definition": "Two or more people including or consisting of the speaker(s)/writer(s).",
-  "ipa": "/wiː/",
-  "audio_url": "/audio/we.mp3",
-  "family": [
-   "us",
-   "our",
-   "ours"
-  ]
- },
- {
-  "lemma": "all",
-  "pos": "determiner",
-  "freq_rank": 32,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 33
-   }
-  ],
-  "fa_meanings": [
-   "همه",
-   "تمام",
-   "کلیه"
-  ],
-  "en_definition": "Every individual or anything of the given class, with no exceptions (the noun or noun phrase denoting the class must be plural or uncountable).",
-  "ipa": "/ɔːl/",
-  "audio_url": "/audio/all.mp3",
-  "family": []
- },
- {
-  "lemma": "so",
-  "pos": "conjunction",
-  "freq_rank": 33,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 32
-   }
-  ],
-  "fa_meanings": [
-   "بنابراین",
-   "چنین",
-   "اینقدر"
-  ],
-  "en_definition": "in order that.",
-  "ipa": "/səʊ/",
-  "audio_url": "/audio/so.mp3",
-  "family": []
- },
- {
-  "lemma": "they",
-  "pos": "pronoun",
-  "freq_rank": 35,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 13
-   }
-  ],
-  "fa_meanings": [
-   "آنها",
-   "ایشان",
-   "آنان"
-  ],
-  "en_definition": "A group of entities previously mentioned.",
-  "ipa": "/ˈðeɪ̯/",
-  "audio_url": "/audio/they.mp3",
-  "family": [
-   "them",
-   "em",
-   "their",
-   "theirs"
-  ]
- },
- {
-  "lemma": "if",
-  "pos": "conjunction",
-  "freq_rank": 37,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 34
-   }
-  ],
-  "fa_meanings": [
-   "اگر",
-   "چنانچه",
-   "آیا"
-  ],
-  "en_definition": "Supposing that, assuming that, in the circumstances that",
-  "ipa": "/ɪf/<!--",
-  "audio_url": "/audio/if.mp3",
-  "family": [
-   "ifs"
-  ]
- },
- {
-  "lemma": "one",
-  "pos": "numeral",
-  "freq_rank": 38,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 35
-   }
-  ],
-  "fa_meanings": [
-   "یکی",
-   "یک",
-   "تک"
-  ],
-  "en_definition": "The represented by the ; the numerical value equal to that cardinal number.",
-  "ipa": "/wʌn/",
-  "audio_url": "/audio/one.mp3",
-  "family": [
-   "ones"
-  ]
- },
- {
-  "lemma": "can",
-  "pos": "verb",
-  "freq_rank": 39,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 38
-   }
-  ],
-  "fa_meanings": [
-   "می‌توان",
-   "قدرت داشتن",
-   "قوطی"
-  ],
-  "en_definition": "To know how to.",
-  "ipa": "/kæn/",
-  "audio_url": "/audio/can.mp3",
-  "family": [
-   "cans",
-   "canned",
-   "canning",
-   "cannot"
-  ]
- },
- {
-  "lemma": "will",
-  "pos": "verb",
-  "freq_rank": 40,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 28
-   }
-  ],
-  "fa_meanings": [
-   "اراده",
-   "خواست",
-   "میل"
-  ],
-  "en_definition": "To be able to, to have the capacity to.",
-  "ipa": "/wɪl/",
-  "audio_url": "/audio/will.mp3",
-  "family": [
-   "wills",
-   "willed",
-   "willing",
-   "won",
-   "ll"
-  ]
- },
- {
-  "lemma": "just",
-  "pos": "adjective",
-  "freq_rank": 41,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 64
-   }
-  ],
-  "fa_meanings": [
-   "فقط",
-   "دادگر",
-   "منصف"
-  ],
-  "en_definition": "Factually right, correct; factual.",
-  "ipa": "/d͡ʒʌst/",
-  "audio_url": "/audio/just.mp3",
-  "family": []
- },
- {
-  "lemma": "like",
-  "pos": "verb",
-  "freq_rank": 42,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 45
-   }
-  ],
-  "fa_meanings": [
-   "پسندیدن",
-   "دوست داشتن",
-   "مایل بودن"
-  ],
-  "en_definition": "To enjoy, be pleased by; favor; be in favor of.",
-  "ipa": "/laɪ̯k/",
-  "audio_url": "/audio/like.mp3",
-  "family": [
-   "likes",
-   "liked",
-   "liking"
-  ]
- },
- {
-  "lemma": "about",
-  "pos": "preposition",
-  "freq_rank": 43,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 37
-   }
-  ],
-  "fa_meanings": [
-   "در باره",
-   "گرداگرد",
-   "پیرامون"
-  ],
-  "en_definition": "In a circle around; all round; on every side of; on the outside of; around.",
-  "ipa": "/əˈbaʊ̯t/",
-  "audio_url": "/audio/about.mp3",
-  "family": []
- },
- {
-  "lemma": "up",
-  "pos": "adverb",
-  "freq_rank": 44,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 52
-   }
-  ],
-  "fa_meanings": [
-   "بالا",
-   "روی",
-   "بالای"
-  ],
-  "en_definition": "To or in a position of equal advance or equality; not short of, back of, less advanced than, away from, etc.; usually followed by to or with.",
-  "ipa": "/ʌp/",
-  "audio_url": "/audio/up.mp3",
-  "family": [
-   "ups",
-   "upped",
-   "upping"
-  ]
- },
- {
-  "lemma": "out",
-  "pos": "adverb",
-  "freq_rank": 45,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 55
-   }
-  ],
-  "fa_meanings": [
-   "بیرون",
-   "خارج",
-   "بیرون از"
-  ],
-  "en_definition": "Away from the inside or centre.",
-  "ipa": "/ˈäʊ̯t/",
-  "audio_url": "/audio/out.mp3",
-  "family": [
-   "outs",
-   "outed",
-   "outing",
-   "outings"
-  ]
- },
- {
-  "lemma": "what",
-  "pos": "determiner",
-  "freq_rank": 46,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 51
-   }
-  ],
-  "fa_meanings": [
-   "چی",
-   "علامت استفهام",
-   "حرف ربط"
-  ],
-  "en_definition": "especially which of an open-ended set of possibilities.",
-  "ipa": "/wɒt/",
-  "audio_url": "/audio/what.mp3",
-  "family": []
- },
- {
-  "lemma": "when",
-  "pos": "adverb",
-  "freq_rank": 48,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 46
-   }
-  ],
-  "fa_meanings": [
-   "چه زمانی",
-   "کی",
-   "چه وقت"
-  ],
-  "en_definition": "At what time? At which time? Upon which occasion or circumstance?",
-  "ipa": "/wɛn/",
-  "audio_url": "/audio/when.mp3",
-  "family": []
- },
- {
-  "lemma": "more",
-  "pos": "determiner",
-  "freq_rank": 49,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 42
-   }
-  ],
-  "fa_meanings": [
-   "بیش",
-   "بیشتر",
-   "زیادتر"
-  ],
-  "en_definition": "in greater number.",
-  "ipa": "/mɔː/",
-  "audio_url": "/audio/more.mp3",
-  "family": []
- },
- {
-  "lemma": "do",
-  "pos": "verb",
-  "freq_rank": 50,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 21
-   }
-  ],
-  "fa_meanings": [
-   "انجام دادن",
-   "کردن",
-   "عمل کردن"
-  ],
-  "en_definition": "To perform; to execute.",
-  "ipa": "/də/",
-  "audio_url": "/audio/do.mp3",
-  "family": [
-   "does",
-   "don",
-   "doesn",
-   "did",
-   "didn",
-   "doing",
-   "done",
-   "doin"
-  ]
- },
- {
-  "lemma": "no",
-  "pos": "determiner",
-  "freq_rank": 51,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 60
-   }
-  ],
-  "fa_meanings": [
-   "نه",
-   "منفی",
-   "مخالف"
-  ],
-  "en_definition": "Not any.",
-  "ipa": "/nəʊ/",
-  "audio_url": "/audio/no.mp3",
-  "family": []
- },
- {
-  "lemma": "who",
-  "pos": "pronoun",
-  "freq_rank": 53,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 44
-   }
-  ],
-  "fa_meanings": [
-   "که",
-   "کی",
-   "چه شخصی"
-  ],
-  "en_definition": "What person or people; which person or people; .",
-  "ipa": "/huː/",
-  "audio_url": "/audio/who.mp3",
-  "family": [
-   "whom",
-   "whose"
-  ]
- },
- {
-  "lemma": "there",
-  "pos": "adverb",
-  "freq_rank": 57,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 40
-   }
-  ],
-  "fa_meanings": [
-   "آنجا",
-   "درآنجا",
-   "به آنجا"
-  ],
-  "en_definition": "In or at a place or location (stated, implied or otherwise indicated) that is perceived to be away from, or at a relative distance from, the speaker (compare here).",
-  "ipa": "/ðə(ɹ)/",
-  "audio_url": "/audio/there.mp3",
-  "family": []
- },
- {
-  "lemma": "which",
-  "pos": "determiner",
-  "freq_rank": 59,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 39
-   }
-  ],
-  "fa_meanings": [
-   "که",
-   "این هم",
-   "که این هم"
-  ],
-  "en_definition": "What, of those mentioned or implied.",
-  "ipa": "/wɪt͡ʃ/",
-  "audio_url": "/audio/which.mp3",
-  "family": []
- },
- {
   "lemma": "time",
   "pos": "noun",
   "freq_rank": 60,
@@ -1101,53 +53,6 @@
   ]
  },
  {
-  "lemma": "would",
-  "pos": "verb",
-  "freq_rank": 63,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 36
-   }
-  ],
-  "fa_meanings": [
-   "خواهد شد",
-   "تمایل",
-   "خواسته"
-  ],
-  "en_definition": "Something that would happen, or would be the case, under different circumstances; a potentiality.",
-  "ipa": "/wəd/",
-  "audio_url": "/audio/would.mp3",
-  "family": [
-   "wouldn"
-  ]
- },
- {
-  "lemma": "she",
-  "pos": "pronoun",
-  "freq_rank": 64,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 24
-   }
-  ],
-  "fa_meanings": [
-   "او",
-   "آن دختر یا زن",
-   "جانور ماده"
-  ],
-  "en_definition": "The female (typically) person or animal previously mentioned or implied.",
-  "ipa": "/ʃiː/",
-  "audio_url": "/audio/she.mp3",
-  "family": [
-   "her",
-   "hers"
-  ]
- },
- {
   "lemma": "new",
   "pos": "adjective",
   "freq_rank": 65,
@@ -1197,136 +102,6 @@
   ]
  },
  {
-  "lemma": "how",
-  "pos": "adverb",
-  "freq_rank": 67,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 93
-   }
-  ],
-  "fa_meanings": [
-   "چطور",
-   "چگونه",
-   "از چه طریق"
-  ],
-  "en_definition": "To what degree or extent.",
-  "ipa": "/haʊ/",
-  "audio_url": "/audio/how.mp3",
-  "family": [
-   "hows"
-  ]
- },
- {
-  "lemma": "some",
-  "pos": "pronoun",
-  "freq_rank": 69,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 53
-   }
-  ],
-  "fa_meanings": [
-   "برخی از",
-   "برخی",
-   "بعضی"
-  ],
-  "en_definition": "A certain number (multiple but not all).",
-  "ipa": "/sʌm/",
-  "audio_url": "/audio/some.mp3",
-  "family": []
- },
- {
-  "lemma": "also",
-  "pos": "adverb",
-  "freq_rank": 70,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 72
-   }
-  ],
-  "fa_meanings": [
-   "همچنین",
-   "نیز",
-   "همینطور"
-  ],
-  "en_definition": "In addition; besides; as well; further; too.",
-  "ipa": "/ˈɔːl.səʊ/",
-  "audio_url": "/audio/also.mp3",
-  "family": []
- },
- {
-  "lemma": "now",
-  "pos": "adjective",
-  "freq_rank": 72,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 70
-   }
-  ],
-  "fa_meanings": [
-   "اکنون",
-   "حالا",
-   "فعلا"
-  ],
-  "en_definition": "Present; current.",
-  "ipa": "/naʊ/",
-  "audio_url": "/audio/now.mp3",
-  "family": []
- },
- {
-  "lemma": "other",
-  "pos": "adjective",
-  "freq_rank": 73,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 54
-   }
-  ],
-  "fa_meanings": [
-   "دیگر",
-   "غیر",
-   "نوع دیگر"
-  ],
-  "en_definition": "Second.",
-  "ipa": "/ˈʌ.ðə/",
-  "audio_url": "/audio/other.mp3",
-  "family": [
-   "others"
-  ]
- },
- {
-  "lemma": "than",
-  "pos": "conjunction",
-  "freq_rank": 77,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 69
-   }
-  ],
-  "fa_meanings": [
-   "از",
-   "نسبت به",
-   "تا"
-  ],
-  "en_definition": "Because; for.",
-  "ipa": "/ðæn/",
-  "audio_url": "/audio/than.mp3",
-  "family": []
- },
- {
   "lemma": "good",
   "pos": "adjective",
   "freq_rank": 78,
@@ -1349,92 +124,6 @@
    "better",
    "best"
   ]
- },
- {
-  "lemma": "only",
-  "pos": "adjective",
-  "freq_rank": 79,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 74
-   }
-  ],
-  "fa_meanings": [
-   "فقط",
-   "تنها",
-   "محض"
-  ],
-  "en_definition": "Alone in a category.",
-  "ipa": "/ˈoʊn.li/",
-  "audio_url": "/audio/only.mp3",
-  "family": []
- },
- {
-  "lemma": "after",
-  "pos": "adverb",
-  "freq_rank": 80,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 84
-   }
-  ],
-  "fa_meanings": [
-   "بعد از",
-   "پس از",
-   "در عقب"
-  ],
-  "en_definition": "Behind; later in time; following.",
-  "ipa": "/ˈɑːftə/",
-  "audio_url": "/audio/after.mp3",
-  "family": []
- },
- {
-  "lemma": "first",
-  "pos": "adjective",
-  "freq_rank": 81,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 78
-   }
-  ],
-  "fa_meanings": [
-   "اولین",
-   "نخست",
-   "نسختین"
-  ],
-  "en_definition": "Preceding all others of a series or kind; the ordinal of one; earliest.",
-  "ipa": "/fɜːst/",
-  "audio_url": "/audio/first.mp3",
-  "family": [
-   "firsts"
-  ]
- },
- {
-  "lemma": "into",
-  "pos": "preposition",
-  "freq_rank": 83,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 73
-   }
-  ],
-  "fa_meanings": [
-   "به",
-   "توی",
-   "اندر"
-  ],
-  "en_definition": "To or towards the inside of.",
-  "ipa": "/ˈɪn.tuː/",
-  "audio_url": "/audio/into.mp3",
-  "family": []
  },
  {
   "lemma": "know",
@@ -1514,29 +203,6 @@
   ]
  },
  {
-  "lemma": "over",
-  "pos": "adjective",
-  "freq_rank": 88,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 82
-   }
-  ],
-  "fa_meanings": [
-   "روی",
-   "بالای",
-   "بالای سر"
-  ],
-  "en_definition": "ended; concluded.",
-  "ipa": "/ˈəʊ̯.və/",
-  "audio_url": "/audio/over.mp3",
-  "family": [
-   "overs"
-  ]
- },
- {
   "lemma": "think",
   "pos": "verb",
   "freq_rank": 89,
@@ -1560,72 +226,6 @@
    "thought",
    "thinking",
    "thoughts"
-  ]
- },
- {
-  "lemma": "any",
-  "pos": "adverb",
-  "freq_rank": 90,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 83
-   }
-  ],
-  "fa_meanings": [
-   "هرکی",
-   "چه",
-   "کدام"
-  ],
-  "en_definition": "To even the slightest extent; at all.",
-  "ipa": "/ɛni/",
-  "audio_url": "/audio/any.mp3",
-  "family": []
- },
- {
-  "lemma": "then",
-  "pos": "adverb",
-  "freq_rank": 91,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 71
-   }
-  ],
-  "fa_meanings": [
-   "سپس",
-   "پس از آن",
-   "بعد"
-  ],
-  "en_definition": "At that time.",
-  "ipa": "/ðɛn/",
-  "audio_url": "/audio/then.mp3",
-  "family": []
- },
- {
-  "lemma": "could",
-  "pos": "verb",
-  "freq_rank": 92,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 66
-   }
-  ],
-  "fa_meanings": [
-   "می‌تواند",
-   "میتوانست",
-   "فعل کمکی برای بیان تردید"
-  ],
-  "en_definition": "Something that could happen, or could be the case, under different circumstances; a potentiality.",
-  "ipa": "/kəd/",
-  "audio_url": "/audio/could.mp3",
-  "family": [
-   "couldn",
-   "coulda"
   ]
  },
  {
@@ -1677,29 +277,6 @@
    "wanted",
    "wanting",
    "wanna"
-  ]
- },
- {
-  "lemma": "because",
-  "pos": "conjunction",
-  "freq_rank": 97,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 62
-   }
-  ],
-  "fa_meanings": [
-   "زیرا",
-   "زیرا که",
-   "چونکه"
-  ],
-  "en_definition": "By or for the cause that; on this account that; for the reason that.",
-  "ipa": "/bɪkəz/",
-  "audio_url": "/audio/because.mp3",
-  "family": [
-   "cos"
   ]
  },
  {
@@ -1777,180 +354,6 @@
   "family": [
    "ways"
   ]
- },
- {
-  "lemma": "most",
-  "pos": "determiner",
-  "freq_rank": 104,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 88
-   }
-  ],
-  "fa_meanings": [
-   "اکثر",
-   "بیشترین",
-   "زیادترین"
-  ],
-  "en_definition": "the comparatively largest number of ()",
-  "ipa": "/ˈməʊst/",
-  "audio_url": "/audio/most.mp3",
-  "family": []
- },
- {
-  "lemma": "much",
-  "pos": "determiner",
-  "freq_rank": 105,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 91
-   }
-  ],
-  "fa_meanings": [
-   "خیلی",
-   "زیاد",
-   "بسیار"
-  ],
-  "en_definition": "A large amount of.",
-  "ipa": "/mʌt͡ʃ/",
-  "audio_url": "/audio/much.mp3",
-  "family": []
- },
- {
-  "lemma": "very",
-  "pos": "adverb",
-  "freq_rank": 106,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 63
-   }
-  ],
-  "fa_meanings": [
-   "خیلی",
-   "بسیار",
-   "بسی"
-  ],
-  "en_definition": "To a great extent or degree.",
-  "ipa": "/ˈvɛɹi/",
-  "audio_url": "/audio/very.mp3",
-  "family": []
- },
- {
-  "lemma": "where",
-  "pos": "adverb",
-  "freq_rank": 107,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 86
-   }
-  ],
-  "fa_meanings": [
-   "جایی که",
-   "کجا",
-   "هرکجا"
-  ],
-  "en_definition": "In, at or to what place.",
-  "ipa": "/ˈwɛə/",
-  "audio_url": "/audio/where.mp3",
-  "family": []
- },
- {
-  "lemma": "even",
-  "pos": "adjective",
-  "freq_rank": 108,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 96
-   }
-  ],
-  "fa_meanings": [
-   "حتی",
-   "زوج",
-   "عدد زوج"
-  ],
-  "en_definition": "Flat and level.",
-  "ipa": "/ˈiːvən/",
-  "audio_url": "/audio/even.mp3",
-  "family": [
-   "evens",
-   "evened"
-  ]
- },
- {
-  "lemma": "should",
-  "pos": "verb",
-  "freq_rank": 109,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 89
-   }
-  ],
-  "fa_meanings": [
-   "باید",
-   "بایست",
-   "بتوان شاید"
-  ],
-  "en_definition": "To suggest (that someone ought to do something, or that something ought to be the case) by, or as if by, using the word should.",
-  "ipa": "/ʃəd/",
-  "audio_url": "/audio/should.mp3",
-  "family": [
-   "shouldn",
-   "shoulda"
-  ]
- },
- {
-  "lemma": "may",
-  "pos": "verb",
-  "freq_rank": 110,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 97
-   }
-  ],
-  "fa_meanings": [
-   "ممکن است",
-   "امکان داشتن",
-   "توانایی داشتن"
-  ],
-  "en_definition": "To be strong; to have power (over).",
-  "ipa": "/meɪ/",
-  "audio_url": "/audio/may.mp3",
-  "family": []
- },
- {
-  "lemma": "here",
-  "pos": "adverb",
-  "freq_rank": 111,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 98
-   }
-  ],
-  "fa_meanings": [
-   "اینجا",
-   "در اینجا",
-   "در این موقع"
-  ],
-  "en_definition": "In, on, or at this place (a place perceived to be close to the speaker); compare there.",
-  "ipa": "/hɪə̯/",
-  "audio_url": "/audio/here.mp3",
-  "family": []
  },
  {
   "lemma": "need",
@@ -2097,121 +500,6 @@
   ]
  },
  {
-  "lemma": "too",
-  "pos": "adverb",
-  "freq_rank": 121,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 118
-   }
-  ],
-  "fa_meanings": [
-   "هم",
-   "زیاد",
-   "بیش از حد لزوم"
-  ],
-  "en_definition": "Likewise.",
-  "ipa": "/tuː/",
-  "audio_url": "/audio/too.mp3",
-  "family": []
- },
- {
-  "lemma": "before",
-  "pos": "preposition",
-  "freq_rank": 123,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 106
-   }
-  ],
-  "fa_meanings": [
-   "قبل از",
-   "پیش از",
-   "پیش"
-  ],
-  "en_definition": "Earlier than (in time).",
-  "ipa": "/bɪˈfɔː/",
-  "audio_url": "/audio/before.mp3",
-  "family": []
- },
- {
-  "lemma": "off",
-  "pos": "adverb",
-  "freq_rank": 124,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 150
-   }
-  ],
-  "fa_meanings": [
-   "خاموش",
-   "قطع",
-   "ملغی"
-  ],
-  "en_definition": "In a direction away from the speaker or other reference point.",
-  "ipa": "/ɒf/",
-  "audio_url": "/audio/off.mp3",
-  "family": [
-   "offs",
-   "offed",
-   "offing"
-  ]
- },
- {
-  "lemma": "why",
-  "pos": "adverb",
-  "freq_rank": 125,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 154
-   }
-  ],
-  "fa_meanings": [
-   "چرا",
-   "برای چه",
-   "بچه جهت"
-  ],
-  "en_definition": "For what cause, reason, or purpose.",
-  "ipa": "/waɪ̯/",
-  "audio_url": "/audio/why.mp3",
-  "family": []
- },
- {
-  "lemma": "still",
-  "pos": "adjective",
-  "freq_rank": 127,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 119
-   }
-  ],
-  "fa_meanings": [
-   "هنوز",
-   "خاموش",
-   "ساکت"
-  ],
-  "en_definition": "Not moving; calm.",
-  "ipa": "/ˈstɪl/",
-  "audio_url": "/audio/still.mp3",
-  "family": [
-   "stills",
-   "stilled",
-   "stilling",
-   "stiller",
-   "stillest"
-  ]
- },
- {
   "lemma": "take",
   "pos": "verb",
   "freq_rank": 128,
@@ -2236,48 +524,6 @@
    "taking",
    "taken"
   ]
- },
- {
-  "lemma": "many",
-  "pos": "determiner",
-  "freq_rank": 131,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 99
-   }
-  ],
-  "fa_meanings": [
-   "بسیاری",
-   "بسیار",
-   "زیاد"
-  ],
-  "en_definition": "before a countable noun: A large, indefinite number of.",
-  "ipa": "/ˈmɛni/",
-  "audio_url": "/audio/many.mp3",
-  "family": []
- },
- {
-  "lemma": "never",
-  "pos": "adverb",
-  "freq_rank": 132,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 162
-   }
-  ],
-  "fa_meanings": [
-   "هرگز",
-   "هیچگاه",
-   "هیچ وقت"
-  ],
-  "en_definition": "At no time; on no occasion; in no circumstance.",
-  "ipa": "/ˈnɛv.ə/",
-  "audio_url": "/audio/never.mp3",
-  "family": []
  },
  {
   "lemma": "life",
@@ -2350,31 +596,6 @@
   ]
  },
  {
-  "lemma": "down",
-  "pos": "adverb",
-  "freq_rank": 137,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 109
-   }
-  ],
-  "fa_meanings": [
-   "پایین",
-   "از کارافتاده",
-   "پر درآوردن جوجه پرندگان"
-  ],
-  "en_definition": "From a higher position to a lower one; downwards.",
-  "ipa": "/daʊ̯n/",
-  "audio_url": "/audio/down.mp3",
-  "family": [
-   "downs",
-   "downed",
-   "downing"
-  ]
- },
- {
   "lemma": "great",
   "pos": "adjective",
   "freq_rank": 138,
@@ -2400,27 +621,6 @@
   ]
  },
  {
-  "lemma": "through",
-  "pos": "preposition",
-  "freq_rank": 139,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 108
-   }
-  ],
-  "fa_meanings": [
-   "از طریق",
-   "ازمیان",
-   "بواسطه"
-  ],
-  "en_definition": "From one side or end of (something) to the other.",
-  "ipa": "/θɹuː/",
-  "audio_url": "/audio/through.mp3",
-  "family": []
- },
- {
   "lemma": "last",
   "pos": "adjective",
   "freq_rank": 141,
@@ -2444,52 +644,6 @@
    "lasted",
    "lasting"
   ]
- },
- {
-  "lemma": "while",
-  "pos": "noun",
-  "freq_rank": 144,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 155
-   }
-  ],
-  "fa_meanings": [
-   "در حالی که",
-   "در صورتیکه",
-   "هنگامیکه"
-  ],
-  "en_definition": "An uncertain duration of time, a period of time.",
-  "ipa": "/(h)waɪl/",
-  "audio_url": "/audio/while.mp3",
-  "family": [
-   "whiles",
-   "whiled",
-   "whiling"
-  ]
- },
- {
-  "lemma": "such",
-  "pos": "determiner",
-  "freq_rank": 146,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 100
-   }
-  ],
-  "fa_meanings": [
-   "چنین",
-   "یک چنین",
-   "این قبیل"
-  ],
-  "en_definition": "Like this, that, these, those; used to make a comparison with something implied by context.",
-  "ipa": "/sʌt͡ʃ/",
-  "audio_url": "/audio/such.mp3",
-  "family": []
  },
  {
   "lemma": "love",
@@ -2620,27 +774,6 @@
   ]
  },
  {
-  "lemma": "something",
-  "pos": "pronoun",
-  "freq_rank": 152,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 138
-   }
-  ],
-  "fa_meanings": [
-   "یه چیزی",
-   "چیزی",
-   "یک چیزی"
-  ],
-  "en_definition": "An uncertain or unspecified thing; one thing.",
-  "ipa": "/ˈsʌm(p)θɪŋ/",
-  "audio_url": "/audio/something.mp3",
-  "family": []
- },
- {
   "lemma": "use",
   "pos": "noun",
   "freq_rank": 153,
@@ -2684,48 +817,6 @@
   "en_definition": "Not different or other; not another or others; not different as regards self; selfsame; identical.",
   "ipa": "/seɪm/",
   "audio_url": "/audio/same.mp3",
-  "family": []
- },
- {
-  "lemma": "both",
-  "pos": "determiner",
-  "freq_rank": 157,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 128
-   }
-  ],
-  "fa_meanings": [
-   "هر دو",
-   "هردوی",
-   "این یکی وآن یکی"
-  ],
-  "en_definition": "Each of the two; one and the other; .",
-  "ipa": "/bəʊθ/",
-  "audio_url": "/audio/both.mp3",
-  "family": []
- },
- {
-  "lemma": "every",
-  "pos": "determiner",
-  "freq_rank": 158,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 180
-   }
-  ],
-  "fa_meanings": [
-   "هرکدام",
-   "هر",
-   "همه"
-  ],
-  "en_definition": "of a countable group (considered individually), without exception.",
-  "ipa": "/ˈɛv.(ə.)ɹi/",
-  "audio_url": "/audio/every.mp3",
   "family": []
  },
  {
@@ -2803,69 +894,6 @@
    "stated",
    "stating"
   ]
- },
- {
-  "lemma": "around",
-  "pos": "preposition",
-  "freq_rank": 165,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 170
-   }
-  ],
-  "fa_meanings": [
-   "دور و بر",
-   "گرداگرد",
-   "دور"
-  ],
-  "en_definition": "Forming a circle or closed curve containing (something).",
-  "ipa": "/əˈɹaʊnd/",
-  "audio_url": "/audio/around.mp3",
-  "family": []
- },
- {
-  "lemma": "between",
-  "pos": "preposition",
-  "freq_rank": 166,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 116
-   }
-  ],
-  "fa_meanings": [
-   "بین",
-   "میان",
-   "درمیان"
-  ],
-  "en_definition": "In the position or interval that separates (two things), or intermediate in quantity or degree. (See Usage notes below.)",
-  "ipa": "/bɪˈtwiːn/",
-  "audio_url": "/audio/between.mp3",
-  "family": []
- },
- {
-  "lemma": "always",
-  "pos": "adverb",
-  "freq_rank": 167,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 183
-   }
-  ],
-  "fa_meanings": [
-   "همیشه",
-   "همواره",
-   "پیوسته"
-  ],
-  "en_definition": "At all times; throughout all time; since the beginning.",
-  "ipa": "/ˈɔːl.weɪz/",
-  "audio_url": "/audio/always.mp3",
-  "family": []
  },
  {
   "lemma": "find",
@@ -2994,48 +1022,6 @@
   ]
  },
  {
-  "lemma": "since",
-  "pos": "adverb",
-  "freq_rank": 175,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 191
-   }
-  ],
-  "fa_meanings": [
-   "از آنجا که",
-   "بعد از",
-   "پس از"
-  ],
-  "en_definition": "From a specified time in the past.",
-  "ipa": "/sɪn(t)s/",
-  "audio_url": "/audio/since.mp3",
-  "family": []
- },
- {
-  "lemma": "another",
-  "pos": "determiner",
-  "freq_rank": 176,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 140
-   }
-  ],
-  "fa_meanings": [
-   "یکی دیگر",
-   "دیگر",
-   "دیگری"
-  ],
-  "en_definition": "One more further, in addition to the quantity by then; a second or additional one, similar in likeness or in effect.",
-  "ipa": "/əˈnʌð.ə(ɹ)/",
-  "audio_url": "/audio/another.mp3",
-  "family": []
- },
- {
   "lemma": "own",
   "pos": "adjective",
   "freq_rank": 178,
@@ -3059,48 +1045,6 @@
    "owned",
    "owning"
   ]
- },
- {
-  "lemma": "under",
-  "pos": "preposition",
-  "freq_rank": 180,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 193
-   }
-  ],
-  "fa_meanings": [
-   "زیر",
-   "درزیر",
-   "تحت"
-  ],
-  "en_definition": "below; at or to the bottom of, or the area covered or surmounted by.",
-  "ipa": "/ˈʌndə/",
-  "audio_url": "/audio/under.mp3",
-  "family": []
- },
- {
-  "lemma": "during",
-  "pos": "preposition",
-  "freq_rank": 181,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 182
-   }
-  ],
-  "fa_meanings": [
-   "در حین",
-   "درمدت",
-   "هنگام"
-  ],
-  "en_definition": "For all of a given time interval; throughout; in; pending.",
-  "ipa": "/ˈdjʊə.ɹɪŋ/",
-  "audio_url": "/audio/during.mp3",
-  "family": []
  },
  {
   "lemma": "game",
@@ -3254,27 +1198,6 @@
   ]
  },
  {
-  "lemma": "again",
-  "pos": "adverb",
-  "freq_rank": 189,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 175
-   }
-  ],
-  "fa_meanings": [
-   "از نو",
-   "دگربار",
-   "پس"
-  ],
-  "en_definition": "Another time: .",
-  "ipa": "/əˈɡɛn/",
-  "audio_url": "/audio/again.mp3",
-  "family": []
- },
- {
   "lemma": "next",
   "pos": "adjective",
   "freq_rank": 190,
@@ -3293,69 +1216,6 @@
   "en_definition": "in place or position, having nothing similar intervening; .",
   "ipa": "/nɛkst/",
   "audio_url": "/audio/next.mp3",
-  "family": []
- },
- {
-  "lemma": "each",
-  "pos": "determiner",
-  "freq_rank": 191,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 145
-   }
-  ],
-  "fa_meanings": [
-   "هر یک",
-   "هریک از",
-   "هریکی"
-  ],
-  "en_definition": "All; every; .",
-  "ipa": "/iːt͡ʃ/",
-  "audio_url": "/audio/each.mp3",
-  "family": []
- },
- {
-  "lemma": "without",
-  "pos": "adverb",
-  "freq_rank": 193,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 212
-   }
-  ],
-  "fa_meanings": [
-   "بدون",
-   "برون",
-   "بیرون"
-  ],
-  "en_definition": "Outside, externally.",
-  "ipa": "/wɪðˈaʊt/",
-  "audio_url": "/audio/without.mp3",
-  "family": []
- },
- {
-  "lemma": "against",
-  "pos": "preposition",
-  "freq_rank": 194,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 224
-   }
-  ],
-  "fa_meanings": [
-   "در برابر",
-   "درمقابل",
-   "پیوسته"
-  ],
-  "en_definition": "In a contrary direction to.",
-  "ipa": "/əˈɡɛnst/",
-  "audio_url": "/audio/against.mp3",
   "family": []
  },
  {
@@ -3406,30 +1266,6 @@
    "founds",
    "founded",
    "founding"
-  ]
- },
- {
-  "lemma": "must",
-  "pos": "verb",
-  "freq_rank": 198,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 160
-   }
-  ],
-  "fa_meanings": [
-   "باید",
-   "بایست",
-   "میبایستی"
-  ],
-  "en_definition": "To do as a requirement; .",
-  "ipa": "/məst/",
-  "audio_url": "/audio/must.mp3",
-  "family": [
-   "mustn",
-   "musta"
   ]
  },
  {
@@ -3558,27 +1394,6 @@
   ]
  },
  {
-  "lemma": "ever",
-  "pos": "adverb",
-  "freq_rank": 204,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 317
-   }
-  ],
-  "fa_meanings": [
-   "همیشه",
-   "همواره",
-   "هرگز"
-  ],
-  "en_definition": "Always, frequently, forever.",
-  "ipa": "/ˈɛvə(ɹ)/",
-  "audio_url": "/audio/ever.mp3",
-  "family": []
- },
- {
   "lemma": "family",
   "pos": "noun",
   "freq_rank": 205,
@@ -3624,55 +1439,6 @@
    "keeps",
    "keeping",
    "kept"
-  ]
- },
- {
-  "lemma": "might",
-  "pos": "noun",
-  "freq_rank": 207,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 159
-   }
-  ],
-  "fa_meanings": [
-   "ممکن",
-   "توانایی",
-   "زور"
-  ],
-  "en_definition": "strength, force or influence held by a person or group.",
-  "ipa": "/maɪt/",
-  "audio_url": "/audio/might.mp3",
-  "family": [
-   "mightn",
-   "mighta"
-  ]
- },
- {
-  "lemma": "please",
-  "pos": "verb",
-  "freq_rank": 208,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 71
-   }
-  ],
-  "fa_meanings": [
-   "لطفا",
-   "دلپذیرکردن",
-   "خشنود ساختن"
-  ],
-  "en_definition": "To make happy or satisfy; to give pleasure to.",
-  "ipa": "/pliːz/",
-  "audio_url": "/audio/please.mp3",
-  "family": [
-   "pleases",
-   "pleased",
-   "pleasing"
   ]
  },
  {
@@ -3749,53 +1515,6 @@
    "freer",
    "freest"
   ]
- },
- {
-  "lemma": "second",
-  "pos": "adjective",
-  "freq_rank": 212,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 226
-   }
-  ],
-  "fa_meanings": [
-   "دومین",
-   "ثانیه",
-   "دوم"
-  ],
-  "en_definition": "Number-two; following after the first one with nothing between them.",
-  "ipa": "/ˈsɛk.ənd/",
-  "audio_url": "/audio/second.mp3",
-  "family": [
-   "seconds",
-   "seconded",
-   "seconding",
-   "sec"
-  ]
- },
- {
-  "lemma": "someone",
-  "pos": "pronoun",
-  "freq_rank": 213,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 39
-   }
-  ],
-  "fa_meanings": [
-   "کسی",
-   "یک کسی",
-   "یک شخص"
-  ],
-  "en_definition": "One or some person of unspecified or indefinite identity.",
-  "ipa": "/ˈsʌmwʌn/",
-  "audio_url": "/audio/someone.mp3",
-  "family": []
  },
  {
   "lemma": "away",
@@ -3987,29 +1706,6 @@
   ]
  },
  {
-  "lemma": "until",
-  "pos": "preposition",
-  "freq_rank": 223,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 255
-   }
-  ],
-  "fa_meanings": [
-   "تا زمان",
-   "تا",
-   "تااینکه"
-  ],
-  "en_definition": "Up to the time of (something happening); pending.",
-  "ipa": "/ʌnˈtɪl/",
-  "audio_url": "/audio/until.mp3",
-  "family": [
-   "til"
-  ]
- },
- {
   "lemma": "company",
   "pos": "noun",
   "freq_rank": 224,
@@ -4030,30 +1726,6 @@
   "audio_url": "/audio/company.mp3",
   "family": [
    "companies"
-  ]
- },
- {
-  "lemma": "few",
-  "pos": "determiner",
-  "freq_rank": 226,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 195
-   }
-  ],
-  "fa_meanings": [
-   "تعداد کمی",
-   "معدود",
-   "اندک"
-  ],
-  "en_definition": "An indefinite, but usually small, number of.",
-  "ipa": "/fjuː/",
-  "audio_url": "/audio/few.mp3",
-  "family": [
-   "fewer",
-   "fewest"
   ]
  },
  {
@@ -4432,27 +2104,6 @@
   "family": []
  },
  {
-  "lemma": "anything",
-  "pos": "pronoun",
-  "freq_rank": 254,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 318
-   }
-  ],
-  "fa_meanings": [
-   "هر چی زی",
-   "هرچیز",
-   "هرکار"
-  ],
-  "en_definition": "Any object, act, state, event, or fact whatsoever; a thing of any kind; something or other.",
-  "ipa": "/ˈɛniθɪŋ/",
-  "audio_url": "/audio/anything.mp3",
-  "family": []
- },
- {
   "lemma": "case",
   "pos": "noun",
   "freq_rank": 255,
@@ -4477,27 +2128,6 @@
    "casing",
    "casings"
   ]
- },
- {
-  "lemma": "nothing",
-  "pos": "pronoun",
-  "freq_rank": 256,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 336
-   }
-  ],
-  "fa_meanings": [
-   "هیچ چی",
-   "هیچ",
-   "نیستی"
-  ],
-  "en_definition": "Not any thing; no thing.",
-  "ipa": "/ˈnʌθɪŋ/",
-  "audio_url": "/audio/nothing.mp3",
-  "family": []
  },
  {
   "lemma": "person",
@@ -4567,48 +2197,6 @@
    "changed",
    "changing"
   ]
- },
- {
-  "lemma": "enough",
-  "pos": "determiner",
-  "freq_rank": 260,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 267
-   }
-  ],
-  "fa_meanings": [
-   "کافی",
-   "بس",
-   "باندازه یکافی"
-  ],
-  "en_definition": "Sufficient; all that is required, needed, or appropriate.",
-  "ipa": "/ɪˈnʌf/",
-  "audio_url": "/audio/enough.mp3",
-  "family": []
- },
- {
-  "lemma": "everything",
-  "pos": "pronoun",
-  "freq_rank": 261,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 22
-   }
-  ],
-  "fa_meanings": [
-   "همه چیز",
-   "هر چیز",
-   "هر چیزی"
-  ],
-  "en_definition": "All the things under discussion.",
-  "ipa": "/ˈɛv(ə)ɹiˌθɪŋ/",
-  "audio_url": "/audio/everything.mp3",
-  "family": []
  },
  {
   "lemma": "full",
@@ -4710,27 +2298,6 @@
   ]
  },
  {
-  "lemma": "yet",
-  "pos": "adverb",
-  "freq_rank": 269,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 311
-   }
-  ],
-  "fa_meanings": [
-   "هنوز",
-   "تا آن زمان",
-   "تا کنون"
-  ],
-  "en_definition": "Thus far; up to the present; up to some unspecified time.",
-  "ipa": "/jɛt/",
-  "audio_url": "/audio/yet.mp3",
-  "family": []
- },
- {
   "lemma": "bad",
   "pos": "adjective",
   "freq_rank": 270,
@@ -4806,27 +2373,6 @@
    "meaner",
    "meanest"
   ]
- },
- {
-  "lemma": "once",
-  "pos": "adverb",
-  "freq_rank": 275,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 265
-   }
-  ],
-  "fa_meanings": [
-   "یک بار",
-   "یکمرتبه",
-   "یکبار دیگر"
-  ],
-  "en_definition": "One and only one time.",
-  "ipa": "/wʌn(t)s/",
-  "audio_url": "/audio/once.mp3",
-  "family": []
  },
  {
   "lemma": "support",
@@ -5197,27 +2743,6 @@
   ]
  },
  {
-  "lemma": "though",
-  "pos": "adverb",
-  "freq_rank": 298,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 227
-   }
-  ],
-  "fa_meanings": [
-   "گرچه",
-   "بهرحال",
-   "باوجود آن"
-  ],
-  "en_definition": "that; however.",
-  "ipa": "/ðəʊ/",
-  "audio_url": "/audio/though.mp3",
-  "family": []
- },
- {
   "lemma": "try",
   "pos": "verb",
   "freq_rank": 299,
@@ -5240,29 +2765,6 @@
    "tries",
    "tried",
    "trying"
-  ]
- },
- {
-  "lemma": "yes",
-  "pos": "interjection",
-  "freq_rank": 301,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 228
-   }
-  ],
-  "fa_meanings": [
-   "بله",
-   "بلی",
-   "آری"
-  ],
-  "en_definition": "An affirmative expression; an answer that shows agreement or acceptance.",
-  "ipa": "/jɛs/",
-  "audio_url": "/audio/yes.mp3",
-  "family": [
-   "yeses"
   ]
  },
  {
@@ -5533,27 +3035,6 @@
   ]
  },
  {
-  "lemma": "everyone",
-  "pos": "pronoun",
-  "freq_rank": 319,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 250
-   }
-  ],
-  "fa_meanings": [
-   "هر کس",
-   "همه کس",
-   "همه"
-  ],
-  "en_definition": "Every individual in a set; every person.",
-  "ipa": "/ˈɛv.ɹiː.wʌn/",
-  "audio_url": "/audio/everyone.mp3",
-  "family": []
- },
- {
   "lemma": "general",
   "pos": "adjective",
   "freq_rank": 320,
@@ -5813,27 +3294,6 @@
   "family": []
  },
  {
-  "lemma": "per",
-  "pos": "preposition",
-  "freq_rank": 339,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 373
-   }
-  ],
-  "fa_meanings": [
-   "با",
-   "توسط",
-   "بوسیله"
-  ],
-  "en_definition": "For each.",
-  "ipa": "/pɜː/",
-  "audio_url": "/audio/per.mp3",
-  "family": []
- },
- {
   "lemma": "president",
   "pos": "noun",
   "freq_rank": 340,
@@ -6014,27 +3474,6 @@
   "en_definition": "New information of interest.",
   "ipa": "/njuːz/",
   "audio_url": "/audio/news.mp3",
-  "family": []
- },
- {
-  "lemma": "within",
-  "pos": "preposition",
-  "freq_rank": 351,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 285
-   }
-  ],
-  "fa_meanings": [
-   "در داخل",
-   "توی",
-   "در توی"
-  ],
-  "en_definition": "In the inner part, spatially; physically inside.",
-  "ipa": "/wɪðˈɪn/",
-  "audio_url": "/audio/within.mp3",
   "family": []
  },
  {
@@ -6228,27 +3667,6 @@
    "younger",
    "youngest"
   ]
- },
- {
-  "lemma": "ago",
-  "pos": "adjective",
-  "freq_rank": 365,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 372
-   }
-  ],
-  "fa_meanings": [
-   "پیش",
-   "قبل در حالت صفت همیشه دنبال اسم میاید",
-   "پیش رفتن"
-  ],
-  "en_definition": "Before now, before the present time",
-  "ipa": "/əˈɡəʊ/",
-  "audio_url": "/audio/ago.mp3",
-  "family": []
  },
  {
   "lemma": "social",
@@ -6878,27 +4296,6 @@
   ]
  },
  {
-  "lemma": "several",
-  "pos": "adjective",
-  "freq_rank": 404,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 348
-   }
-  ],
-  "fa_meanings": [
-   "چند",
-   "چندین",
-   "برخی از"
-  ],
-  "en_definition": "Separate, distinct; particular.",
-  "ipa": "/ˈsɛv.(ə.)ɹəl/",
-  "audio_url": "/audio/several.mp3",
-  "family": []
- },
- {
   "lemma": "university",
   "pos": "noun",
   "freq_rank": 407,
@@ -6970,48 +4367,6 @@
    "wronged",
    "wronging"
   ]
- },
- {
-  "lemma": "along",
-  "pos": "preposition",
-  "freq_rank": 410,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 388
-   }
-  ],
-  "fa_meanings": [
-   "در امتداد",
-   "همراه",
-   "جلو"
-  ],
-  "en_definition": "By the length of; in a line with the length of; lengthwise next to.",
-  "ipa": "/əˈlɒŋ/",
-  "audio_url": "/audio/along.mp3",
-  "family": []
- },
- {
-  "lemma": "anyone",
-  "pos": "pronoun",
-  "freq_rank": 411,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 354
-   }
-  ],
-  "fa_meanings": [
-   "هر کسی",
-   "هرکس",
-   "هرچیز"
-  ],
-  "en_definition": "Any person; anybody.",
-  "ipa": "/ˈɛ.niˌwʌn/",
-  "audio_url": "/audio/anyone.mp3",
-  "family": []
  },
  {
   "lemma": "else",
@@ -7301,26 +4656,6 @@
   ]
  },
  {
-  "lemma": "yeah",
-  "pos": "interjection",
-  "freq_rank": 428,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 176
-   }
-  ],
-  "fa_meanings": [
-   "آره",
-   "عامیانه آری",
-   "بلی"
-  ],
-  "ipa": "/jɛ(ə)/",
-  "audio_url": "/audio/yeah.mp3",
-  "family": []
- },
- {
   "lemma": "class",
   "pos": "noun",
   "freq_rank": 430,
@@ -7417,27 +4752,6 @@
   "family": [
    "internationals"
   ]
- },
- {
-  "lemma": "past",
-  "pos": "noun",
-  "freq_rank": 437,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 330
-   }
-  ],
-  "fa_meanings": [
-   "گذشته",
-   "پایان یافته",
-   "پیشینه"
-  ],
-  "en_definition": "The period of time that has already happened, in contrast to the present and the future.",
-  "ipa": "/pɑːst/",
-  "audio_url": "/audio/past.mp3",
-  "family": []
  },
  {
   "lemma": "possible",
@@ -7873,27 +5187,6 @@
   ]
  },
  {
-  "lemma": "either",
-  "pos": "determiner",
-  "freq_rank": 464,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 371
-   }
-  ],
-  "fa_meanings": [
-   "یا",
-   "هریک از دوتا",
-   "این و آن"
-  ],
-  "en_definition": "Any one (of two).",
-  "ipa": "/ˈaɪ.ðə/",
-  "audio_url": "/audio/either.mp3",
-  "family": []
- },
- {
   "lemma": "future",
   "pos": "noun",
   "freq_rank": 466,
@@ -8316,27 +5609,6 @@
   "family": []
  },
  {
-  "lemma": "among",
-  "pos": "preposition",
-  "freq_rank": 486,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 376
-   }
-  ],
-  "fa_meanings": [
-   "در میان",
-   "درزمره ی",
-   "ازجمله"
-  ],
-  "en_definition": "Of a person or thing: in the midst of and surrounded by (other people or things).",
-  "ipa": "/əˈmʌŋ/",
-  "audio_url": "/audio/among.mp3",
-  "family": []
- },
- {
   "lemma": "check",
   "pos": "noun",
   "freq_rank": 487,
@@ -8456,50 +5728,6 @@
   "family": [
    "hearts",
    "hearted"
-  ]
- },
- {
-  "lemma": "myself",
-  "pos": "pronoun",
-  "freq_rank": 493,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 269
-   }
-  ],
-  "fa_meanings": [
-   "خودم",
-   "شخص خودم",
-   "من خودم"
-  ],
-  "en_definition": "Me, as direct or indirect object .",
-  "ipa": "/maɪˈsɛlf/",
-  "audio_url": "/audio/myself.mp3",
-  "family": []
- },
- {
-  "lemma": "yourself",
-  "pos": "pronoun",
-  "freq_rank": 496,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 13
-   }
-  ],
-  "fa_meanings": [
-   "خودت",
-   "خود شما",
-   "شخص شما"
-  ],
-  "en_definition": "Your own self (singular).",
-  "ipa": "/jəˈsɛlf/",
-  "audio_url": "/audio/yourself.mp3",
-  "family": [
-   "yourselves"
   ]
  },
  {
@@ -8692,27 +5920,6 @@
   ]
  },
  {
-  "lemma": "behind",
-  "pos": "preposition",
-  "freq_rank": 509,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 92
-   }
-  ],
-  "fa_meanings": [
-   "پشت",
-   "عقب",
-   "پشت سر"
-  ],
-  "en_definition": "At or to the back or far side of.",
-  "ipa": "/bɪˈhaɪnd/",
-  "audio_url": "/audio/behind.mp3",
-  "family": []
- },
- {
   "lemma": "easy",
   "pos": "adjective",
   "freq_rank": 511,
@@ -8759,33 +5966,6 @@
    "markets",
    "marketed",
    "marketing"
-  ]
- },
- {
-  "lemma": "near",
-  "pos": "adjective",
-  "freq_rank": 514,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 27
-   }
-  ],
-  "fa_meanings": [
-   "نزدیک",
-   "تقریبا",
-   "قریب"
-  ],
-  "en_definition": "Physically close.",
-  "ipa": "/nɪə/",
-  "audio_url": "/audio/near.mp3",
-  "family": [
-   "nears",
-   "neared",
-   "nearing",
-   "nearer",
-   "nearest"
   ]
  },
  {
@@ -9515,27 +6695,6 @@
   ]
  },
  {
-  "lemma": "across",
-  "pos": "preposition",
-  "freq_rank": 556,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 1,
-    "position": 383
-   }
-  ],
-  "fa_meanings": [
-   "در سراسر",
-   "سرتاسر",
-   "ازاین سو بان سو"
-  ],
-  "en_definition": "To, toward or from the far side of (something that lies between two points of interest).",
-  "ipa": "/əˈkɹɒs/",
-  "audio_url": "/audio/across.mp3",
-  "family": []
- },
- {
   "lemma": "action",
   "pos": "noun",
   "freq_rank": 557,
@@ -9586,27 +6745,6 @@
   ]
  },
  {
-  "lemma": "himself",
-  "pos": "pronoun",
-  "freq_rank": 561,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 58
-   }
-  ],
-  "fa_meanings": [
-   "خودت",
-   "خودش",
-   "خود او درحال تاکید"
-  ],
-  "en_definition": "Him",
-  "ipa": "/hɪmˈsɛlf/",
-  "audio_url": "/audio/himself.mp3",
-  "family": []
- },
- {
   "lemma": "month",
   "pos": "noun",
   "freq_rank": 562,
@@ -9627,52 +6765,6 @@
   "audio_url": "/audio/month.mp3",
   "family": [
    "months"
-  ]
- },
- {
-  "lemma": "outside",
-  "pos": "noun",
-  "freq_rank": 563,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 91
-   }
-  ],
-  "fa_meanings": [
-   "خارج از",
-   "بیرون",
-   "برون"
-  ],
-  "en_definition": "The part of something that faces out; the outer surface.",
-  "ipa": "/ˈaʊt.saɪd/",
-  "audio_url": "/audio/outside.mp3",
-  "family": [
-   "outsides"
-  ]
- },
- {
-  "lemma": "self",
-  "pos": "pronoun",
-  "freq_rank": 564,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 5,
-    "position": 233
-   }
-  ],
-  "fa_meanings": [
-   "خود",
-   "خویش",
-   "خویشتن"
-  ],
-  "en_definition": "Himself, herself, itself, themself, themselves; that specific (person mentioned).",
-  "ipa": "/ˈsɛlf/",
-  "audio_url": "/audio/self.mp3",
-  "family": [
-   "selves"
   ]
  },
  {
@@ -10647,27 +7739,6 @@
   ]
  },
  {
-  "lemma": "above",
-  "pos": "preposition",
-  "freq_rank": 629,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 40
-   }
-  ],
-  "fa_meanings": [
-   "در بالا",
-   "بالای",
-   "بالای سر"
-  ],
-  "en_definition": "Physically over; on top of; worn on top of, said of clothing.",
-  "ipa": "/əˈbʌv/",
-  "audio_url": "/audio/above.mp3",
-  "family": []
- },
- {
   "lemma": "club",
   "pos": "noun",
   "freq_rank": 630,
@@ -11086,29 +8157,6 @@
   "audio_url": "/audio/industry.mp3",
   "family": [
    "industries"
-  ]
- },
- {
-  "lemma": "inside",
-  "pos": "noun",
-  "freq_rank": 657,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 260
-   }
-  ],
-  "fa_meanings": [
-   "داخل",
-   "درون",
-   "باطن"
-  ],
-  "en_definition": "The interior or inner part.",
-  "ipa": "/ˈɪnsaɪd/",
-  "audio_url": "/audio/inside.mp3",
-  "family": [
-   "insides"
   ]
  },
  {
@@ -12111,27 +9159,6 @@
   "family": [
    "roles"
   ]
- },
- {
-  "lemma": "themselves",
-  "pos": "pronoun",
-  "freq_rank": 723,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 80
-   }
-  ],
-  "fa_meanings": [
-   "خودشان",
-   "خودشانرا",
-   "از خودشان"
-  ],
-  "en_definition": "The group of people, animals or objects previously mentioned, as the object of a verb or following a preposition .",
-  "ipa": "/ðɛmˈsɛlvz/",
-  "audio_url": "/audio/themselves.mp3",
-  "family": []
  },
  {
   "lemma": "worth",
@@ -13801,26 +10828,6 @@
   ]
  },
  {
-  "lemma": "itself",
-  "pos": "pronoun",
-  "freq_rank": 830,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 138
-   }
-  ],
-  "fa_meanings": [
-   "خودش",
-   "خودش خود آن چیز",
-   "خود آن جانور"
-  ],
-  "ipa": "/ɪtˈsɛlf/",
-  "audio_url": "/audio/itself.mp3",
-  "family": []
- },
- {
   "lemma": "language",
   "pos": "noun",
   "freq_rank": 831,
@@ -15354,31 +12361,6 @@
   ]
  },
  {
-  "lemma": "okay",
-  "pos": "noun",
-  "freq_rank": 930,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 125
-   }
-  ],
-  "fa_meanings": [
-   "خوب",
-   "بسیار خوب",
-   "تصویب کردن"
-  ],
-  "ipa": "/ˌəʊˈkeɪ/",
-  "audio_url": "/audio/okay.mp3",
-  "family": [
-   "okays",
-   "okayed",
-   "okaying",
-   "ok"
-  ]
- },
- {
   "lemma": "practice",
   "pos": "noun",
   "freq_rank": 931,
@@ -15525,27 +12507,6 @@
    "baser",
    "basest"
   ]
- },
- {
-  "lemma": "below",
-  "pos": "preposition",
-  "freq_rank": 943,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 361
-   }
-  ],
-  "fa_meanings": [
-   "در زیر",
-   "پایین",
-   "مادون"
-  ],
-  "en_definition": "Lower in spatial position than.",
-  "ipa": "/bɪˈləʊ/",
-  "audio_url": "/audio/below.mp3",
-  "family": []
  },
  {
   "lemma": "deep",
@@ -15915,31 +12876,6 @@
   "audio_url": "/audio/district.mp3",
   "family": [
    "districts"
-  ]
- },
- {
-  "lemma": "mine",
-  "pos": "pronoun",
-  "freq_rank": 971,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 137
-   }
-  ],
-  "fa_meanings": [
-   "مال خودم",
-   "کان",
-   "معدن"
-  ],
-  "en_definition": "That or those belonging to me.",
-  "ipa": "/maɪ̯n/",
-  "audio_url": "/audio/mine.mp3",
-  "family": [
-   "mines",
-   "mined",
-   "mining"
   ]
  },
  {
@@ -16335,27 +13271,6 @@
   ]
  },
  {
-  "lemma": "shall",
-  "pos": "verb",
-  "freq_rank": 1003,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 7
-   }
-  ],
-  "fa_meanings": [
-   "باید",
-   "بایست",
-   "بایستی"
-  ],
-  "en_definition": "To owe.",
-  "ipa": "/ʃæl/",
-  "audio_url": "/audio/shall.mp3",
-  "family": []
- },
- {
   "lemma": "speak",
   "pos": "verb",
   "freq_rank": 1004,
@@ -16622,31 +13537,6 @@
    "effects",
    "effected",
    "effecting"
-  ]
- },
- {
-  "lemma": "except",
-  "pos": "verb",
-  "freq_rank": 1017,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 41
-   }
-  ],
-  "fa_meanings": [
-   "بجز",
-   "مشمول نکردن",
-   "اعتراض کردن"
-  ],
-  "en_definition": "To exclude; to specify as being an exception.",
-  "ipa": "/ɪkˈsɛpt/",
-  "audio_url": "/audio/except.mp3",
-  "family": [
-   "excepts",
-   "excepted",
-   "excepting"
   ]
  },
  {
@@ -17694,27 +14584,6 @@
    "focusses",
    "focussing"
   ]
- },
- {
-  "lemma": "hi",
-  "pos": "interjection",
-  "freq_rank": 1079,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 5,
-    "position": 226
-   }
-  ],
-  "fa_meanings": [
-   "سلام",
-   "روزبخیر! خودمانی",
-   "سلام! خودمانی"
-  ],
-  "en_definition": "The word \"hi\" used as a greeting.",
-  "ipa": "/haɪ/",
-  "audio_url": "/audio/hi.mp3",
-  "family": []
  },
  {
   "lemma": "husband",
@@ -19548,29 +16417,6 @@
   ]
  },
  {
-  "lemma": "nobody",
-  "pos": "pronoun",
-  "freq_rank": 1200,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 303
-   }
-  ],
-  "fa_meanings": [
-   "هیچ کس",
-   "هیچ فرد",
-   "آدم بیاهمیت"
-  ],
-  "en_definition": "Not any person; the logical negation of somebody.",
-  "ipa": "/ˈnəʊ.bɒd.i/",
-  "audio_url": "/audio/nobody.mp3",
-  "family": [
-   "nobodies"
-  ]
- },
- {
   "lemma": "opportunity",
   "pos": "noun",
   "freq_rank": 1201,
@@ -19591,29 +16437,6 @@
   "audio_url": "/audio/opportunity.mp3",
   "family": [
    "opportunities"
-  ]
- },
- {
-  "lemma": "plus",
-  "pos": "preposition",
-  "freq_rank": 1202,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 4,
-    "position": 56
-   }
-  ],
-  "fa_meanings": [
-   "به علاوه",
-   "باضافه",
-   "امتیاز"
-  ],
-  "en_definition": "And; sum of the previous one and the following one.",
-  "ipa": "/ˈplʌs/",
-  "audio_url": "/audio/plus.mp3",
-  "family": [
-   "pluses"
   ]
  },
  {
@@ -20455,27 +17278,6 @@
    "mastered",
    "mastering"
   ]
- },
- {
-  "lemma": "none",
-  "pos": "pronoun",
-  "freq_rank": 1251,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 214
-   }
-  ],
-  "fa_meanings": [
-   "هیچ کدام",
-   "هیچ",
-   "هیچیک"
-  ],
-  "en_definition": "Not any of a given number or group.",
-  "ipa": "/nʌn/",
-  "audio_url": "/audio/none.mp3",
-  "family": []
  },
  {
   "lemma": "ship",
@@ -24192,27 +20994,6 @@
   ]
  },
  {
-  "lemma": "everybody",
-  "pos": "pronoun",
-  "freq_rank": 1525,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 133
-   }
-  ],
-  "fa_meanings": [
-   "همه",
-   "هرکس",
-   "هرکسی"
-  ],
-  "en_definition": "Every individual in a set; all people.",
-  "ipa": "/ˈɛv.ɹi.bɒd.i/",
-  "audio_url": "/audio/everybody.mp3",
-  "family": []
- },
- {
   "lemma": "famous",
   "pos": "adjective",
   "freq_rank": 1526,
@@ -26233,27 +23014,6 @@
   ]
  },
  {
-  "lemma": "somebody",
-  "pos": "pronoun",
-  "freq_rank": 1675,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 183
-   }
-  ],
-  "fa_meanings": [
-   "کسی",
-   "یک کسی",
-   "یک شخص"
-  ],
-  "en_definition": "Some unspecified person.",
-  "ipa": "/ˈsʌmˌbɒdi/",
-  "audio_url": "/audio/somebody.mp3",
-  "family": []
- },
- {
   "lemma": "stone",
   "pos": "noun",
   "freq_rank": 1676,
@@ -26742,31 +23502,6 @@
   ]
  },
  {
-  "lemma": "till",
-  "pos": "preposition",
-  "freq_rank": 1706,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 4,
-    "position": 371
-   }
-  ],
-  "fa_meanings": [
-   "تا",
-   "تااینکه",
-   "تاآنکه"
-  ],
-  "en_definition": "Until; to, up to; as late as (a given time).",
-  "ipa": "/tɪl/",
-  "audio_url": "/audio/till.mp3",
-  "family": [
-   "tills",
-   "tilled",
-   "tilling"
-  ]
- },
- {
   "lemma": "trouble",
   "pos": "noun",
   "freq_rank": 1707,
@@ -27003,27 +23738,6 @@
    "gifted",
    "gifting"
   ]
- },
- {
-  "lemma": "herself",
-  "pos": "pronoun",
-  "freq_rank": 1723,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 3,
-    "position": 196
-   }
-  ],
-  "fa_meanings": [
-   "خودش",
-   "خودش آنزن",
-   "خود آن زن"
-  ],
-  "en_definition": "she",
-  "ipa": "/hɜːˈsɛlf/",
-  "audio_url": "/audio/herself.mp3",
-  "family": []
  },
  {
   "lemma": "impossible",
@@ -27598,27 +24312,6 @@
   "en_definition": "Not one of two; not either; not one or the other.",
   "ipa": "/ˈnaɪ.ðə/",
   "audio_url": "/audio/neither.mp3",
-  "family": []
- },
- {
-  "lemma": "onto",
-  "pos": "preposition",
-  "freq_rank": 1768,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 4,
-    "position": 204
-   }
-  ],
-  "fa_meanings": [
-   "به",
-   "بر",
-   "سوی"
-  ],
-  "en_definition": "Arriving upon or on top of (speaking of a physical or metaphorical movement).",
-  "ipa": "/ˈɒn.tuː/",
-  "audio_url": "/audio/onto.mp3",
   "family": []
  },
  {
@@ -30054,27 +26747,6 @@
   ]
  },
  {
-  "lemma": "hello",
-  "pos": "interjection",
-  "freq_rank": 1944,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 7,
-    "position": 403
-   }
-  ],
-  "fa_meanings": [
-   "سلام",
-   "سلام کردن",
-   "هالو"
-  ],
-  "en_definition": "\"Hello!\" or an equivalent greeting.",
-  "ipa": "/hɛˈloʊ/",
-  "audio_url": "/audio/hello.mp3",
-  "family": []
- },
- {
   "lemma": "ill",
   "pos": "adjective",
   "freq_rank": 1946,
@@ -30415,29 +27087,6 @@
   "audio_url": "/audio/sky.mp3",
   "family": [
    "skies"
-  ]
- },
- {
-  "lemma": "toward",
-  "pos": "preposition",
-  "freq_rank": 1970,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 2,
-    "position": 6
-   }
-  ],
-  "fa_meanings": [
-   "آینده",
-   "روی",
-   "بسوی"
-  ],
-  "en_definition": "In the direction of.",
-  "ipa": "/təˈwɔːd/",
-  "audio_url": "/audio/toward.mp3",
-  "family": [
-   "towards"
   ]
  },
  {
@@ -34979,27 +31628,6 @@
   ]
  },
  {
-  "lemma": "whenever",
-  "pos": "conjunction",
-  "freq_rank": 2375,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 6,
-    "position": 127
-   }
-  ],
-  "fa_meanings": [
-   "هر زمان که",
-   "هر وقت که",
-   "هرگاه"
-  ],
-  "en_definition": "At any time that.",
-  "ipa": "/wəˈnɛvə/",
-  "audio_url": "/audio/whenever.mp3",
-  "family": []
- },
- {
   "lemma": "champion",
   "pos": "noun",
   "freq_rank": 2381,
@@ -35260,26 +31888,6 @@
   "family": [
    "oranges"
   ]
- },
- {
-  "lemma": "ourselves",
-  "pos": "pronoun",
-  "freq_rank": 2401,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 5,
-    "position": 15
-   }
-  ],
-  "fa_meanings": [
-   "خودمان",
-   "مال ما",
-   "حالت عادی خودمانی"
-  ],
-  "ipa": "/aʊəˈsɛlvz/",
-  "audio_url": "/audio/ourselves.mp3",
-  "family": []
  },
  {
   "lemma": "selection",
@@ -38415,27 +35023,6 @@
   "family": [
    "yards"
   ]
- },
- {
-  "lemma": "anybody",
-  "pos": "pronoun",
-  "freq_rank": 2655,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 4,
-    "position": 231
-   }
-  ],
-  "fa_meanings": [
-   "هر شخصی",
-   "در جمله منفی و پرسش هیچ کس",
-   "کسی در جمله مثبت هرکجا"
-  ],
-  "en_definition": "Any one out of an indefinite number of persons; anyone; any person.",
-  "ipa": "/ˈɛn.i.bɒd.i/",
-  "audio_url": "/audio/anybody.mp3",
-  "family": []
  },
  {
   "lemma": "button",
@@ -57833,27 +54420,6 @@
    "adopted",
    "adopting"
   ]
- },
- {
-  "lemma": "beside",
-  "pos": "preposition",
-  "freq_rank": 5190,
-  "banks": [
-   {
-    "slug": "ngsl",
-    "lesson": 6,
-    "position": 115
-   }
-  ],
-  "fa_meanings": [
-   "درکنار",
-   "نزدیک",
-   "دریک طرف"
-  ],
-  "en_definition": "Next to; at the side of.",
-  "ipa": "/bɪˈsaɪd/",
-  "audio_url": "/audio/beside.mp3",
-  "family": []
  },
  {
   "lemma": "boot",

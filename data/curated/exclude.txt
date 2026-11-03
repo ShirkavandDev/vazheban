@@ -1,0 +1,22 @@
+# Basic grammar words removed from the NGSL bank: not worth a flashcard (one per line, # = comment).
+# 504 words are never removed. Rebuild with: uv run python data/scripts/build_words.py
+# articles, determiners, quantifiers
+a an the this that these those some any each every either no none all both few many much more most
+several such what which whose another other enough
+# pronouns
+i me my mine myself you your yours yourself yourselves he him his himself she her hers herself
+it its itself we us our ours ourselves they them their theirs themselves self
+someone somebody something anyone anybody anything everyone everybody everything nobody nothing who whom
+# basic prepositions
+about above across after against along among around as at before behind below beside between by
+down during except for from in inside into like near of off on onto out outside over past per plus
+since than through till to toward towards under until up with within without
+# basic conjunctions
+and but or so yet because though if while when whenever where once
+# auxiliaries and modals
+be am is are was were been being have has had do does did can could will would shall should may might must
+# basic adverbs, answers, greetings
+not yes yeah ok okay oh hi hello hey please there here then now very too also just only even still again
+ever never always how why ago
+# numbers and ordinals
+one two three four five six seven eight nine ten twenty hundred thousand million billion first second third

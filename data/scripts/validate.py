@@ -3,8 +3,8 @@ import json
 import sys
 from collections import Counter
 
-from build_words import read_banks
-from fetch import BUILD, DATA
+from build_words import excluded, read_banks
+from fetch import BUILD, DATA, SOURCES
 from schema import Word
 
 
@@ -20,7 +20,10 @@ def main() -> None:
         (len(by_lemma) == len(words), "duplicate lemmas in words.json"),
         (sum(src504.values()) == 504 and len(src504) == 42 and set(src504.values()) == {12},
          f"504 source is not 42 lessons × 12: {dict(src504)}"),
-        (sum(any(b.slug == "ngsl" for b in bs) for bs in banks.values()) == 2809, "NGSL source ≠ 2,809"),
+        (len((SOURCES / "NGSL_12_stats.csv").read_text("utf-8-sig").splitlines()) - 1 == 2809,
+         "NGSL source ≠ 2,809"),
+        (not {w.lemma for w in words if all(b.slug == "ngsl" for b in w.banks)} & excluded(),
+         "an excluded grammar word is in words.json"),
         (len(in_bank("504")) == 504, f"504 bank in words.json has {len(in_bank('504'))} words"),
         (all((DATA / "build" / w.audio_url.lstrip("/")).exists() for w in words if w.audio_url),
          "audio_url points to a missing file"),

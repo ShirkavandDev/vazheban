@@ -23,7 +23,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | Session | Status | Notes |
 |---|---|---|
 | S0 | ✅ | Setup: skeleton, .gitignores, tools, skills |
-| S1 | ✅ | Data pipeline: words.json (3,154 words), 3,147 mp3s, 60 pseudowords |
+| S1 | ✅ | Data pipeline: words.json (3,000 words), 2,995 mp3s, 60 pseudowords |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -39,7 +39,9 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - Changed sources: 504 list from shimodii/504_vocab_json (the BumbuKhan repo has no list);
   IPA/POS/definition/audio from Wiktionary + Wikimedia Commons, because dictionaryapi.dev went down
   (and is blocked here). Cache: data/sources/wiktionary_cache/. See data/SOURCES.md.
-- Decision: data/build/ (json + 61 MB of mp3s) is committed, so the VPS needs no foreign downloads.
+- 154 basic grammar words (a, the, of, I, can, …) are dropped from NGSL via the editable
+  data/curated/exclude.txt; 504 words are never dropped.
+- Decision: data/build/ (json + ~60 MB of mp3s) is committed, so the VPS needs no foreign downloads.
 - Repo-root pyproject.toml is the data pipeline's uv project (backend/ gets its own in S2).
 
 ## Next session

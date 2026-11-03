@@ -14,6 +14,12 @@ from schema import Bank, Word
 NGSL_LEVEL = 400  # 2,809 words → 7 levels (last one has 409)
 
 
+def excluded() -> set[str]:
+    """Basic grammar words from data/curated/exclude.txt."""
+    text = (fetch.DATA / "curated" / "exclude.txt").read_text("utf-8")
+    return {w for line in text.splitlines() if not line.startswith("#") for w in line.split()}
+
+
 def read_banks() -> tuple[dict[str, list[Bank]], dict[str, list[str]]]:
     """{lemma: banks} for NGSL + 504, and NGSL inflected forms {lemma: forms}."""
     banks: dict[str, list[Bank]] = {}
@@ -26,6 +32,9 @@ def read_banks() -> tuple[dict[str, list[Bank]], dict[str, list[str]]]:
     lines = (fetch.SOURCES / "504_words.txt").read_text("utf-8").split()
     for i, w in enumerate(x.strip('"').lower() for x in lines):
         banks.setdefault(w, []).append(Bank(slug="504", lesson=i // 12 + 1, position=i % 12 + 1))
+    for w in excluded() & banks.keys():
+        if all(b.slug == "ngsl" for b in banks[w]):  # 504 words always stay
+            del banks[w]
     forms: dict[str, list[str]] = {}
     with open(fetch.SOURCES / "NGSL_12_lemmatized_for_teaching.csv", encoding="utf-8-sig") as f:
         for row in csv.reader(f):
@@ -81,6 +90,10 @@ def main() -> None:
             **fields).model_dump(exclude_none=True))
     fetch.BUILD.mkdir(exist_ok=True)
     (fetch.BUILD / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), "utf-8")
+    used = {w["audio_url"].rsplit("/", 1)[1] for w in words if "audio_url" in w}
+    for mp3 in fetch.AUDIO.glob("*.mp3"):
+        if mp3.name not in used:  # e.g. a word added to exclude.txt
+            mp3.unlink()
     print(f"words.json: {len(words)} words")
     make_pseudowords.main(set(banks))
     print("pseudowords.json: done")
