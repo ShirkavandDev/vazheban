@@ -40,6 +40,8 @@ test("onboarding, then a full study session with an in-session repeat", async ({
   await flip();
   await expect(page.getByRole("tab", { name: "معنی و کاربرد" })).toHaveAttribute("aria-selected", "true");
   await expect(page.getByRole("button", { name: /^خوب، مرور بعدی:/ })).toBeVisible();
+  await page.getByRole("tab", { name: "حافظه‌ی من" }).click();
+  await expect(page.getByText(/این واژه تازه است/)).toBeVisible(); // no card yet: no history
   await page.getByRole("tab", { name: "در فیلم‌ها و گفتار واقعی" }).click();
   await expect(page.getByText(/ویدیوهای YouGlish باز نشد/)).toBeVisible({ timeout: 15_000 });
   await expect(page.getByRole("link", { name: /PlayPhrase/ })).toHaveAttribute(

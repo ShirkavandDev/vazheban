@@ -29,6 +29,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S4 | ✅ | Frontend foundation: tokens, shell, auth pages, /styleguide, 6 e2e + 4 unit tests |
 | S5 | ✅ | Placement exam UI: /placement (guest + user), result screen, guest claim; 10 e2e + 8 unit tests |
 | S6 | ✅ | Study: onboarding, /study session (flip, ratings, re-queue, summary), YouGlish tab; 12 e2e, 51 backend tests |
+| S7 | ✅ | Memory Field /memory (D3 + SVG, slider, Ebbinghaus, weakest list, card drawer), «حافظه‌ی من» sawtooth tab, demo seed; 16 e2e, 18 unit, 54 backend |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -108,10 +109,25 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   untested here. Yarn returns 403 to automated checks, so its URL format is unverified by me.
 - The card back has «معنی و کاربرد» and «در فیلم‌ها…» tabs; S7 adds «حافظه‌ی من».
 
+### S7 notes
+- `uv run python -m app.demo_seed` (in backend/) makes user **demo / demo-vazheban** with 60 cards
+  and ~470 reviews simulated through the real fsrs scheduler over 75 days (replaces the user each
+  run; `--cards 500 --username demo500` for a performance check). No backend API changes.
+- /memory: dots = cards on their own decay curves (x symlog days since review, y recall), slider
+  0–30 days with presets, Ebbinghaus toggle, legend with counts, «ضعیف‌ترین‌ها اول» list (below
+  the chart at all widths: the shell is max-w-3xl), card drawer (<dialog>) on the memory tab.
+- The slider fetches `/stats/memory-field?at=` 150 ms after it settles (state + recall from the
+  API); dot heights glide along the library-sampled `curve`. 500 dots in a production build:
+  60 fps, p95 18 ms per frame; 4× CPU throttle: 30 fps with ~60–120 ms hitches on click/data.
+- The card back's tabs are now معنی و کاربرد / حافظه‌ی من / در فیلم‌ها; `CardBack` is exported.
+
 ## Next session
-S7 — Memory Field (PLAN.md Part 5, prompt "S7")
+S8 — Dashboard, settings, landing (PLAN.md Part 5, prompt "S8")
 
 ## Known issues / TODO
+- Memory Field: a card turns "due" on its whole-day due date while its dot height comes from the
+  continuous curve, so a few due dots sit just above the 90% line. Expected; see docs/notes/S7.md.
+- The demo user's due count drifts as real days pass; re-run `app.demo_seed` before a demo/promo.
 - Verify by hand once: https://getyarn.io/yarn-find?text=abandon shows clips, and with a VPN the
   YouGlish tab plays a video (both unverifiable from this PC).
 - Run `uv run python -m app.seed` (or restart the backend) on any DB made before S6: migration 0003.

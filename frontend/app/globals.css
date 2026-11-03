@@ -20,6 +20,11 @@
   --saffron: #e2a325;
   --saffron-ink: #8a5a00;
   --pomegranate: #b0362b;
+  /* Memory Field states, in legend order; checked with the dataviz palette validator per surface */
+  --mf-learning: #9a5cc4;
+  --mf-review: #00897b;
+  --mf-mastered: #2e6fd8;
+  --mf-due: #cf7f0a;
 }
 
 /* Dark values appear twice (explicit choice, OS preference); keep both blocks in sync. */
@@ -36,6 +41,10 @@
   --saffron: #f0b43c;
   --saffron-ink: #f3c766;
   --pomegranate: #ec7b6e;
+  --mf-learning: #9d7ae0;
+  --mf-review: #26a89b;
+  --mf-mastered: #5a88e6;
+  --mf-due: #c0861c;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -52,6 +61,10 @@
     --saffron: #f0b43c;
     --saffron-ink: #f3c766;
     --pomegranate: #ec7b6e;
+    --mf-learning: #9d7ae0;
+    --mf-review: #26a89b;
+    --mf-mastered: #5a88e6;
+    --mf-due: #c0861c;
   }
 }
 

@@ -219,7 +219,7 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.18, ease: [0.2, 0, 0, 1] }}
       >
-        <StudyCard word={item.word} flipped={state.flipped} repeat={item.repeat} />
+        <StudyCard word={item.word} cardId={item.card_id} flipped={state.flipped} repeat={item.repeat} />
       </motion.div>
 
       {/* Screen readers hear the answer when the card turns over. */}

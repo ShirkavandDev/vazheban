@@ -1,13 +1,14 @@
 "use client";
 
 import { AnimatePresence, motion } from "motion/react";
-import { useRef, useState } from "react";
+import { useId, useRef, useState } from "react";
 
 import { canSpeak, pronounce } from "@/lib/audio";
 import { bareIpa, POS_LABEL } from "@/lib/study";
 import type { Word } from "@/lib/study-api";
 
 import { SpeakerIcon } from "../icons";
+import { MemoryTab } from "../memory/history-chart";
 import { MoviesTab } from "./movies-tab";
 
 const EASE = [0.2, 0, 0, 1] as const;
@@ -20,7 +21,17 @@ const card = "rounded-card border border-line bg-surface p-6 shadow-card md:p-8"
  * taller back face doesn't need a fixed height. MotionConfig (reducedMotion="user") drops the
  * rotation for reduced-motion users and keeps a short fade.
  */
-export function StudyCard({ word, flipped, repeat }: { word: Word; flipped: boolean; repeat: boolean }) {
+export function StudyCard({
+  word,
+  cardId,
+  flipped,
+  repeat,
+}: {
+  word: Word;
+  cardId: number | null;
+  flipped: boolean;
+  repeat: boolean;
+}) {
   return (
     <div className="[perspective:1400px]">
       <AnimatePresence mode="wait" initial={false}>
@@ -31,7 +42,7 @@ export function StudyCard({ word, flipped, repeat }: { word: Word; flipped: bool
           exit={{ rotateY: flipped ? 90 : -90, opacity: 0.4 }}
           transition={{ duration: HALF_FLIP, ease: EASE }}
         >
-          {flipped ? <Back word={word} /> : <Front word={word} repeat={repeat} />}
+          {flipped ? <CardBack word={word} cardId={cardId} /> : <Front word={word} repeat={repeat} />}
         </motion.div>
       </AnimatePresence>
     </div>
@@ -72,15 +83,30 @@ function Front({ word, repeat }: { word: Word; repeat: boolean }) {
   );
 }
 
-type Tab = "word" | "movies";
+export type CardTab = "word" | "memory" | "movies";
 
-function Back({ word }: { word: Word }) {
-  const [tab, setTab] = useState<Tab>("word");
+const TABS: { id: CardTab; label: string }[] = [
+  { id: "word", label: "معنی و کاربرد" },
+  { id: "memory", label: "حافظه‌ی من" },
+  { id: "movies", label: "در فیلم‌ها و گفتار واقعی" },
+];
+
+/** The back face with its tabs; also used by the Memory Field's card drawer. */
+export function CardBack({
+  word,
+  cardId,
+  initialTab = "word",
+  className = card,
+}: {
+  word: Word;
+  cardId: number | null;
+  initialTab?: CardTab;
+  className?: string;
+}) {
+  const [tab, setTab] = useState<CardTab>(initialTab);
   const tabs = useRef<(HTMLButtonElement | null)[]>([]);
-  const order: { id: Tab; label: string }[] = [
-    { id: "word", label: "معنی و کاربرد" },
-    { id: "movies", label: "در فیلم‌ها و گفتار واقعی" },
-  ];
+  const ids = useId(); // hidden routes stay mounted, so tab ids must be unique per card
+  const order = TABS;
 
   // Arrow keys move between tabs; in RTL the next tab is to the left.
   function onTabKey(event: React.KeyboardEvent, index: number) {
@@ -95,7 +121,7 @@ function Back({ word }: { word: Word }) {
   }
 
   return (
-    <article className={card} aria-label={`کارت ${word.lemma}، پشت`}>
+    <article className={className} aria-label={`کارت ${word.lemma}، پشت`}>
       <Headline word={word} size="md" />
 
       <div role="tablist" aria-label="بخش‌های کارت" className="mt-6 flex gap-1 overflow-x-auto border-b border-line">
@@ -107,9 +133,9 @@ function Back({ word }: { word: Word }) {
             }}
             type="button"
             role="tab"
-            id={`tab-${id}`}
+            id={`${ids}-tab-${id}`}
             aria-selected={tab === id}
-            aria-controls={`panel-${id}`}
+            aria-controls={`${ids}-panel-${id}`}
             tabIndex={tab === id ? 0 : -1}
             onClick={() => setTab(id)}
             onKeyDown={(e) => onTabKey(e, i)}
@@ -120,8 +146,14 @@ function Back({ word }: { word: Word }) {
         ))}
       </div>
 
-      <div role="tabpanel" id={`panel-${tab}`} aria-labelledby={`tab-${tab}`} className="pt-5">
-        {tab === "word" ? <Details word={word} /> : <MoviesTab lemma={word.lemma} />}
+      <div role="tabpanel" id={`${ids}-panel-${tab}`} aria-labelledby={`${ids}-tab-${tab}`} className="pt-5">
+        {tab === "word" ? (
+          <Details word={word} />
+        ) : tab === "memory" ? (
+          <MemoryTab cardId={cardId} />
+        ) : (
+          <MoviesTab lemma={word.lemma} />
+        )}
       </div>
     </article>
   );
