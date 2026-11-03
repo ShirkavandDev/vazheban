@@ -23,6 +23,11 @@ const sizes: Record<Size, string> = {
   lg: "min-h-13 px-6",
 };
 
+/** Button classes, also for links that look like buttons. */
+export function buttonClass(variant: Variant = "primary", size: Size = "md", className = "") {
+  return `${base} ${variants[variant]} ${sizes[size]} ${className}`;
+}
+
 /** At least 44px tall (Fitts). `loading` keeps the label and width and adds a quiet spinner. */
 export function Button({
   variant = "primary",
@@ -34,7 +39,7 @@ export function Button({
 }: ButtonProps) {
   return (
     <button
-      className={`${base} ${variants[variant]} ${sizes[size]} ${className}`}
+      className={buttonClass(variant, size, className)}
       aria-busy={loading || undefined}
       {...props}
     >

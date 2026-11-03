@@ -1,7 +1,8 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 
-import { api, ApiError, unwrap, type Theme, type User } from "@/lib/api/client";
+import { api, ApiError, unwrap, type Theme } from "@/lib/api/client";
+import { claimGuestPlacement } from "@/lib/placement-api";
 
 export const meKey = ["me"] as const;
 
@@ -30,13 +31,20 @@ export function nextPath(): string {
   return next && next.startsWith("/") && !next.startsWith("//") ? next : "/";
 }
 
+/** A guest exam claimed by this sign-in; the Today page shows it once. */
+export const claimedPlacementKey = ["placement", "claimed"] as const;
+
 function useSignIn(path: "/auth/login" | "/auth/register") {
   const queryClient = useQueryClient();
   const router = useRouter();
   return useMutation({
-    mutationFn: (body: Credentials) => unwrap(api.POST(path, { body })),
-    onSuccess: (user: User) => {
+    mutationFn: async (body: Credentials) => {
+      const user = await unwrap(api.POST(path, { body }));
+      return { user, claimed: await claimGuestPlacement() };
+    },
+    onSuccess: ({ user, claimed }) => {
       queryClient.setQueryData(meKey, user);
+      if (claimed) queryClient.setQueryData(claimedPlacementKey, claimed);
       router.replace(nextPath());
     },
   });

@@ -22,6 +22,7 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Everything except the API/audio proxies, Next internals, public files and the styleguide.
-  matcher: ["/((?!api/|audio/|_next/|styleguide|favicon\\.ico|.*\\.[a-z0-9]+$).*)"],
+  // Everything except the API/audio proxies, Next internals, public files, the styleguide and
+  // the placement exam (guests take it before signing up, F2).
+  matcher: ["/((?!api/|audio/|_next/|styleguide|placement|favicon\\.ico|.*\\.[a-z0-9]+$).*)"],
 };

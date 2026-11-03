@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { formatJalali, formatNumber, normalisePersianInput, toFaDigits } from "./fa.ts";
+import { formatJalali, formatNumber, formatPercent, normalisePersianInput, toFaDigits } from "./fa.ts";
 
 test("toFaDigits swaps only digits", () => {
   assert.equal(toFaDigits(2025), "۲۰۲۵");
@@ -11,6 +11,11 @@ test("toFaDigits swaps only digits", () => {
 
 test("formatNumber groups with the Persian separator", () => {
   assert.equal(formatNumber(2809), "۲٬۸۰۹");
+});
+
+test("formatPercent rounds to whole Persian percents", () => {
+  assert.equal(formatPercent(0.847), "۸۵٪");
+  assert.equal(formatPercent(0), "۰٪");
 });
 
 test("formatJalali uses the Solar Hijri calendar", () => {

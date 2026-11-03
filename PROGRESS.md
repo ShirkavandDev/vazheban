@@ -27,6 +27,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S2 | ✅ | Backend core: models, migration, seed, auth, banks/words API, 17 tests |
 | S3 | ✅ | SRS + placement engines, study/placement/stats routes, 50 tests |
 | S4 | ✅ | Frontend foundation: tokens, shell, auth pages, /styleguide, 6 e2e + 4 unit tests |
+| S5 | ✅ | Placement exam UI: /placement (guest + user), result screen, guest claim; 10 e2e + 8 unit tests |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -85,10 +86,24 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   installed Chrome), `npm run api:types` after backend/openapi.json changes.
 - The dev DB didn't exist on this PC; run `uv run python -m app.seed` in backend/ once.
 
+### S5 notes
+- `/placement` is public (proxy.ts skips it) and runs intro → 80 yes/no → 12–15 MC → result in one
+  client component (components/placement/). The API decides guest vs user; the page never calls /me.
+- Keys: → «می‌شناسم», ← «نمی‌شناسم» (physical positions in RTL), Backspace = undo, 1–5 in Stage 2
+  (Persian digits work too). Stage 1 is sent in one batch; Stage 2 one answer per call.
+- Guest flow (F2): finished guest exam → localStorage `vb_guest_placement` → claimed by sign-up
+  *or* login → one-time notice on the Today page. The Today page links to /placement.
+- No backend changes. Result data shows only right after the exam (there is no GET for a past
+  result yet; S8's dashboard can add one if it needs the number).
+
 ## Next session
-S5 — Placement exam UI (PLAN.md Part 5, prompt "S5")
+S6 — Study session and word card (PLAN.md Part 5, prompt "S6")
 
 ## Known issues / TODO
+- e2e: the first run after starting the dev server can time out one test while 6 workers compile
+  routes at once; a re-run passes. Raise `timeout` or use fewer workers if it gets annoying.
+- Reloading /placement mid-exam starts over (progress isn't persisted; it's ~4 minutes).
+- The Today page's «آزمون تعیین سطح» button shows even after an exam; S8 should hide or reword it.
 - frontend-design plugin is registered for the old folder name `vazheyab`, so it doesn't load
   here (S4 read its SKILL.md from the plugin cache). Reinstall it with project scope in this
   folder if you want it to load automatically.

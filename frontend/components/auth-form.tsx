@@ -1,11 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 
 import { errorMessage } from "@/lib/api/errors";
 import { useLogin, useRegister, type Credentials } from "@/lib/auth";
 import { normalisePersianInput } from "@/lib/fa";
+import { readGuestPlacement } from "@/lib/placement-api";
 
 import { Button } from "./button";
 import { Field } from "./field";
@@ -47,12 +48,17 @@ const copy = {
   },
 } as const;
 
+const noSubscribe = () => () => {};
+const hasGuestResult = () => readGuestPlacement() !== null;
+
 export function AuthForm({ mode }: { mode: Mode }) {
   const login = useLogin();
   const register = useRegister();
   const mutation = mode === "login" ? login : register;
   const [errors, setErrors] = useState<Errors>({});
   const text = copy[mode];
+  // A finished guest exam waits in localStorage; signing in claims it (lib/auth.ts).
+  const guestResult = useSyncExternalStore(noSubscribe, hasGuestResult, () => false);
 
   function onSubmit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -70,6 +76,12 @@ export function AuthForm({ mode }: { mode: Mode }) {
   return (
     <form onSubmit={onSubmit} noValidate className="flex flex-col gap-5">
       <h1 className="text-h2 font-bold">{text.title}</h1>
+      {guestResult && (
+        <p className="rounded-control border border-tile/40 bg-tile-soft px-4 py-3">
+          نتیجه‌ی آزمون تعیین سطح شما پس از {mode === "signup" ? "ساخت حساب" : "ورود"} در حسابتان
+          ذخیره می‌شود.
+        </p>
+      )}
 
       <Field
         label="نام کاربری"
@@ -112,6 +124,14 @@ export function AuthForm({ mode }: { mode: Mode }) {
           {text.switchLink}
         </Link>
       </p>
+      {!guestResult && (
+        <p className="text-ink-muted">
+          سطحتان را نمی‌دانید؟{" "}
+          <Link href="/placement" className="font-medium text-tile underline-offset-4 hover:underline">
+            آزمون تعیین سطح، بدون حساب
+          </Link>
+        </p>
+      )}
     </form>
   );
 }

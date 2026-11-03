@@ -14,6 +14,13 @@ export function formatNumber(value: number): string {
   return numberFormat.format(value);
 }
 
+const percentFormat = new Intl.NumberFormat("fa-IR", { style: "percent", maximumFractionDigits: 0 });
+
+/** 0.85 → "۸۵٪". */
+export function formatPercent(share: number): string {
+  return percentFormat.format(share);
+}
+
 const jalaliDefault: Intl.DateTimeFormatOptions = { year: "numeric", month: "long", day: "numeric" };
 
 /** Jalali (Solar Hijri) date with Persian digits: "۱۳ آبان ۱۴۰۵". */

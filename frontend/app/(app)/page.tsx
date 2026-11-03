@@ -1,11 +1,23 @@
 "use client";
 
+import { useQuery } from "@tanstack/react-query";
+import Link from "next/link";
+
+import { buttonClass } from "@/components/button";
 import { MemoryCurve } from "@/components/memory-curve";
-import { useMe } from "@/lib/auth";
-import { formatJalali } from "@/lib/fa";
+import type { Schemas } from "@/lib/api/client";
+import { claimedPlacementKey, useMe } from "@/lib/auth";
+import { formatJalali, formatNumber } from "@/lib/fa";
+import { LEVEL_LABEL } from "@/lib/placement";
 
 export default function TodayPage() {
   const { data: me } = useMe();
+  // Set by sign-up/login when it claimed a guest's exam (F2); never fetched.
+  const { data: claimed } = useQuery<Schemas["PlacementResult"] | null>({
+    queryKey: claimedPlacementKey,
+    queryFn: () => null,
+    staleTime: Infinity,
+  });
 
   return (
     <section className="flex flex-col gap-6">
@@ -24,12 +36,24 @@ export default function TodayPage() {
           )}
         </h1>
       </div>
+      {claimed && (
+        <p role="status" className="rounded-card border border-tile/40 bg-tile-soft px-4 py-3">
+          نتیجه‌ی آزمون تعیین سطح در حساب شما ذخیره شد: حدود {formatNumber(claimed.estimate)} واژه،
+          سطح {LEVEL_LABEL[claimed.level]}
+          {claimed.cards_added > 0 &&
+            `؛ ${formatNumber(claimed.cards_added)} واژه‌ی آشنا به واژه‌های شما اضافه شد`}
+          .
+        </p>
+      )}
       <div className="rounded-card border border-line bg-surface p-6">
         <h2 className="text-lead font-bold">برنامه‌ی امروز</h2>
         <p className="mt-2 max-w-[60ch] text-ink-muted">
           به‌زودی اینجا می‌بینید امروز چند واژه برای مرور دارید. اول یک آزمون کوتاه تعیین سطح
           می‌دهید تا واژه‌هایی را که از قبل می‌دانید کنار بگذاریم.
         </p>
+        <Link href="/placement" className={buttonClass("primary", "md", "mt-4")}>
+          آزمون تعیین سطح
+        </Link>
         <MemoryCurve
           className="mt-6 h-auto w-full"
           label="منحنی فراموشی: هر مرور، درست پیش از فراموشی، یادآوری را دوباره بالا می‌برد."
