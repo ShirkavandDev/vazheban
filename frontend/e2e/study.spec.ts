@@ -73,3 +73,38 @@ test("onboarding, then a full study session with an in-session repeat", async ({
   await page.getByRole("button", { name: "کارت تازه‌ای مانده؟" }).click();
   await expect(page.getByRole("heading", { name: "برای امروز کارتی نمانده" })).toBeVisible();
 });
+
+// A stand-in for youglish.com/public/emb/widget.js. Like the real one, close() looks its
+// container up by id, so closing after React removed the card throws (the S6 crash).
+const FAKE_YOUGLISH = `
+window.YG = { Widget: function (id, options) {
+  this.fetch = function (query) {
+    document.getElementById(id).innerHTML = '<p>fake clip: ' + query + '</p>';
+    options.events.onFetchDone({ totalResult: 1 });
+    options.events.onPlayerReady();
+  };
+  this.close = function () { document.getElementById(id).innerHTML = ''; };
+} };
+window.onYouglishAPIReady();
+`;
+
+test("rating a card with the YouGlish widget open goes to the next card", async ({ page }, testInfo) => {
+  await page.route("https://youglish.com/public/emb/widget.js", (route) =>
+    route.fulfill({ contentType: "text/javascript", body: FAKE_YOUGLISH }),
+  );
+  const username = `yg_${testInfo.project.name.replace(/\W/g, "")}_${Date.now().toString(36)}`;
+  await page.request.post("/api/auth/register", { data: { username, password: "correct-horse-1" } });
+  await page.request.patch("/api/me", { data: { onboarded: true, study_bank: "504", study_lesson: 1 } });
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+
+  await page.goto("/study");
+  await page.getByRole("button", { name: "نمایش پاسخ" }).click();
+  await page.getByRole("tab", { name: "در فیلم‌ها و گفتار واقعی" }).click();
+  await expect(page.getByText("fake clip: abandon")).toBeVisible();
+  await expect(page.getByRole("link", { name: "Powered by YouGlish" })).toBeVisible();
+
+  await page.getByRole("button", { name: /^خوب،/ }).click();
+  await expect(page.getByRole("heading", { name: "keen" })).toBeVisible();
+  expect(errors).toEqual([]);
+});

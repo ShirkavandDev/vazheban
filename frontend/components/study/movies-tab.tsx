@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 
 import { playPhraseUrl, yarnUrl } from "@/lib/study";
 import { loadYouglish, type YGWidget } from "@/lib/youglish";
@@ -95,10 +95,21 @@ export function MoviesTab({ lemma }: { lemma: string }) {
     return () => {
       cancelled = true;
       clearTimeout(stallTimer);
-      widget.current?.close();
-      widget.current = null;
     };
   }, [id, lemma]);
+
+  // YouGlish's close() finds its container by id, so it has to run while the card is still in
+  // the page: layout-effect cleanups run before React removes the DOM, passive ones after. A
+  // throw from the widget must never reach React, which would swap the page for its error screen.
+  useLayoutEffect(
+    () => () => {
+      try {
+        widget.current?.close();
+      } catch {}
+      widget.current = null;
+    },
+    [id, lemma],
+  );
 
   function pickAccent(value: Accent) {
     setAccent(value);
