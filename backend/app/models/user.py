@@ -18,3 +18,9 @@ class User(Base):
     study_bank: Mapped[str] = mapped_column(String(16), default="auto", server_default="auto")
     study_lesson: Mapped[int | None]  # first lesson (504) / level (ngsl) to take new words from
     created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
+    # set when the user finished onboarding (bank + daily goal, F12)
+    onboarded_at: Mapped[datetime | None] = mapped_column(UTCDateTime)
+
+    @property
+    def onboarded(self) -> bool:
+        return self.onboarded_at is not None

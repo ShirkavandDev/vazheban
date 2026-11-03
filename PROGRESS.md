@@ -28,6 +28,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S3 | ✅ | SRS + placement engines, study/placement/stats routes, 50 tests |
 | S4 | ✅ | Frontend foundation: tokens, shell, auth pages, /styleguide, 6 e2e + 4 unit tests |
 | S5 | ✅ | Placement exam UI: /placement (guest + user), result screen, guest claim; 10 e2e + 8 unit tests |
+| S6 | ✅ | Study: onboarding, /study session (flip, ratings, re-queue, summary), YouGlish tab; 12 e2e, 51 backend tests |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -96,10 +97,26 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - No backend changes. Result data shows only right after the exam (there is no GET for a past
   result yet; S8's dashboard can add one if it needs the number).
 
+### S6 notes
+- Migration `0003`: `users.onboarded_at`; `/me` has `onboarded`, `PATCH /me {onboarded: true}`
+  sets it. `/study` shows the onboarding form (bank auto/504/NGSL level + goal 5/10/20) until then.
+- `/study` copies today's queue into a local reducer: optimistic ratings, saves in order in the
+  background (2 retries), Again/Hard cards re-inserted where the API's `requeue_in` says,
+  summary at the end. Keys: Space flip, 1–4 rate. Today's page CTA now goes to /study.
+- «در فیلم‌ها» tab: YouGlish script only loads when the tab opens. On this PC youglish.com loads
+  but YouTube doesn't, so the calm note + PlayPhrase/Yarn links show; the playing-video path is
+  untested here. Yarn returns 403 to automated checks, so its URL format is unverified by me.
+- The card back has «معنی و کاربرد» and «در فیلم‌ها…» tabs; S7 adds «حافظه‌ی من».
+
 ## Next session
-S6 — Study session and word card (PLAN.md Part 5, prompt "S6")
+S7 — Memory Field (PLAN.md Part 5, prompt "S7")
 
 ## Known issues / TODO
+- Verify by hand once: https://getyarn.io/yarn-find?text=abandon shows clips, and with a VPN the
+  YouGlish tab plays a video (both unverifiable from this PC).
+- Run `uv run python -m app.seed` (or restart the backend) on any DB made before S6: migration 0003.
+- Example sentences are empty for every word until S10, so the card back shows meanings,
+  definition and word family only.
 - e2e: the first run after starting the dev server can time out one test while 6 workers compile
   routes at once; a re-run passes. Raise `timeout` or use fewer workers if it gets annoying.
 - Reloading /placement mid-exam starts over (progress isn't persisted; it's ~4 minutes).

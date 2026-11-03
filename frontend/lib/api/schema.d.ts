@@ -492,6 +492,8 @@ export interface components {
             study_bank?: ("auto" | "504" | "ngsl") | null;
             /** Study Lesson */
             study_lesson?: number | null;
+            /** Onboarded */
+            onboarded?: true | null;
         };
         /** MemoryFieldOut */
         MemoryFieldOut: {
@@ -690,6 +692,8 @@ export interface components {
             study_bank: "auto" | "504" | "ngsl";
             /** Study Lesson */
             study_lesson: number | null;
+            /** Onboarded */
+            onboarded: boolean;
             /**
              * Created At
              * Format: date-time

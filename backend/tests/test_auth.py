@@ -29,6 +29,16 @@ def test_register_login_me_logout(client):
     assert r.json()["daily_goal"] == 35 and r.json()["theme"] == "dark"
 
 
+def test_onboarding_flag(client):
+    assert client.post("/auth/register", json=CREDS).json()["onboarded"] is False
+    r = client.patch("/me", json={"study_bank": "ngsl", "study_lesson": 3, "daily_goal": 10,
+                                  "onboarded": True})
+    assert r.status_code == 200 and r.json()["onboarded"] is True
+    assert r.json()["study_bank"] == "ngsl" and r.json()["study_lesson"] == 3
+    assert client.patch("/me", json={"onboarded": False}).status_code == 422  # one-way
+    assert client.patch("/me", json={"theme": "dark"}).json()["onboarded"] is True
+
+
 def test_cookie_flags(client):
     cookie = client.post("/auth/register", json=CREDS).headers["set-cookie"]
     assert cookie.startswith("vb_session=")

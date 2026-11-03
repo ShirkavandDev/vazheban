@@ -5,6 +5,7 @@ from fastapi import APIRouter, HTTPException, Request, Response, status
 from sqlalchemy import select
 from sqlalchemy.exc import IntegrityError
 
+from app.db import utcnow
 from app.models import User
 from app.schemas.auth import LoginIn, MePatch, RegisterIn, UserOut
 from app.services.auth import (
@@ -64,7 +65,10 @@ def read_me(user: CurrentUser) -> User:
 
 @router.patch("/me", response_model=UserOut, responses={401: {"description": "not_authenticated"}})
 def update_me(body: MePatch, user: CurrentUser, db: DbDep) -> User:
-    for field, value in body.model_dump(exclude_unset=True, exclude_none=True).items():
+    changes = body.model_dump(exclude_unset=True, exclude_none=True)
+    if changes.pop("onboarded", False) and user.onboarded_at is None:
+        user.onboarded_at = utcnow()
+    for field, value in changes.items():
         setattr(user, field, value)
     db.commit()
     return user

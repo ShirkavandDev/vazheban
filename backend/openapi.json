@@ -1188,6 +1188,18 @@
               }
             ],
             "title": "Study Lesson"
+          },
+          "onboarded": {
+            "anyOf": [
+              {
+                "type": "boolean",
+                "const": true
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Onboarded"
           }
         },
         "type": "object",
@@ -1749,6 +1761,10 @@
             ],
             "title": "Study Lesson"
           },
+          "onboarded": {
+            "type": "boolean",
+            "title": "Onboarded"
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -1763,6 +1779,7 @@
           "theme",
           "study_bank",
           "study_lesson",
+          "onboarded",
           "created_at"
         ],
         "title": "UserOut"

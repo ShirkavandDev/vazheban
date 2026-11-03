@@ -48,12 +48,17 @@ export default function TodayPage() {
       <div className="rounded-card border border-line bg-surface p-6">
         <h2 className="text-lead font-bold">برنامه‌ی امروز</h2>
         <p className="mt-2 max-w-[60ch] text-ink-muted">
-          به‌زودی اینجا می‌بینید امروز چند واژه برای مرور دارید. اول یک آزمون کوتاه تعیین سطح
-          می‌دهید تا واژه‌هایی را که از قبل می‌دانید کنار بگذاریم.
+          کارت‌های سررسیده و واژه‌های نوِ امروز در «مرور» منتظرند. اگر هنوز آزمون تعیین سطح
+          نداده‌اید، اول آن را بدهید تا واژه‌هایی را که از قبل می‌دانید کنار بگذاریم.
         </p>
-        <Link href="/placement" className={buttonClass("primary", "md", "mt-4")}>
-          آزمون تعیین سطح
-        </Link>
+        <div className="mt-4 flex flex-wrap gap-3">
+          <Link href="/study" className={buttonClass("primary", "md")}>
+            {me && !me.onboarded ? "انتخاب واژه‌ها و شروع" : "شروع مرور"}
+          </Link>
+          <Link href="/placement" className={buttonClass("secondary", "md")}>
+            آزمون تعیین سطح
+          </Link>
+        </div>
         <MemoryCurve
           className="mt-6 h-auto w-full"
           label="منحنی فراموشی: هر مرور، درست پیش از فراموشی، یادآوری را دوباره بالا می‌برد."

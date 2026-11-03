@@ -31,6 +31,7 @@ class UserOut(BaseModel):
     theme: Theme
     study_bank: StudyBank
     study_lesson: int | None
+    onboarded: bool  # false until the first bank + daily goal choice (F12)
     created_at: datetime
 
 
@@ -39,3 +40,4 @@ class MePatch(BaseModel):
     theme: Theme | None = None
     study_bank: StudyBank | None = None
     study_lesson: int | None = Field(default=None, ge=1, le=42)
+    onboarded: Literal[True] | None = None  # marks onboarding done; can't be undone
