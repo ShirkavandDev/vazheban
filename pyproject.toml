@@ -1,0 +1,20 @@
+[project]
+name = "vazheban-data"
+version = "0.1.0"
+description = "Data pipeline that builds data/build/words.json"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2",
+    "truststore>=0.10.5",
+    "wordfreq>=3",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+testpaths = ["data/tests"]
+pythonpath = ["data/scripts"]

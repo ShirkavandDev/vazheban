@@ -23,6 +23,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | Session | Status | Notes |
 |---|---|---|
 | S0 | ✅ | Setup: skeleton, .gitignores, tools, skills |
+| S1 | ✅ | Data pipeline: words.json (3,154 words), 3,147 mp3s, 60 pseudowords |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -31,12 +32,25 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - Skills: frontend-design and ponytail (plugins), plus handoff and unslop (project skills).
 - Both music tracks are in promo/public/.
 
+### S1 notes
+- `uv run python data/scripts/build_words.py` downloads everything once (~1.5 h, mostly Wikimedia's
+  rate limit on audio), then rebuilds from cache in ~10 s. `validate.py` passes: 100% Persian
+  meaning, 99.7% IPA, 99.8% audio; gaps are in data/build/missing.txt.
+- Changed sources: 504 list from shimodii/504_vocab_json (the BumbuKhan repo has no list);
+  IPA/POS/definition/audio from Wiktionary + Wikimedia Commons, because dictionaryapi.dev went down
+  (and is blocked here). Cache: data/sources/wiktionary_cache/. See data/SOURCES.md.
+- Decision: data/build/ (json + 61 MB of mp3s) is committed, so the VPS needs no foreign downloads.
+- Repo-root pyproject.toml is the data pipeline's uv project (backend/ gets its own in S2).
+
 ## Next session
-S1 — Data pipeline (PLAN.md Part 5, prompt "S1")
+S2 — Backend core (PLAN.md Part 5, prompt "S2")
 
 ## Known issues / TODO
 - Shells started before the S0 PATH fix still find ImageMagick's ffmpeg 4.2.3. Restart the
   terminal and `claude`.
 - An old global node 17.4 was moved to %APPDATA%
 pm-stale-backup (safe to delete later).
-- data/build/audio/ is committed for now. S1 decides whether the mp3s are gitignored or committed.
+- Automatic Persian meanings are sometimes wrong or in a bad order (e.g. the → «کتاب آسمانی مسلمانان»,
+  keen → «تیزکردن» first). S10's curated layer fixes the 504 words; NGSL words keep automatic ones.
+- Python's bundled CAs fail on api.github.com on this PC; fetch.py uses `truststore` (OS store).
+- raw.githubusercontent.com does not resolve here; fetch.py uses the GitHub API instead.

@@ -1,0 +1,10 @@
+catalog	ipa,audio
+coeducational	ipa,audio
+descend	audio
+dramatically	ipa
+increasingly	ipa
+membership	ipa
+parallel	audio
+preoccupied	ipa
+unaccustomed	ipa,audio
+undernourished	ipa
