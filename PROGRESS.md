@@ -26,6 +26,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S1 | ✅ | Data pipeline: words.json (3,000 words), 2,995 mp3s, 60 pseudowords |
 | S2 | ✅ | Backend core: models, migration, seed, auth, banks/words API, 17 tests |
 | S3 | ✅ | SRS + placement engines, study/placement/stats routes, 50 tests |
+| S4 | ✅ | Frontend foundation: tokens, shell, auth pages, /styleguide, 6 e2e + 4 unit tests |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -72,10 +73,29 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   without the formula. Placement levels are codes (`beginner`…`advanced`); the frontend maps them
   to Persian.
 
+### S4 notes
+- Next.js 16.4 + Tailwind 4 in frontend/. Next 16 calls middleware `proxy.ts`. Cache Components is
+  on (default): visited routes stay mounted but hidden, so logout does a full page load.
+- Fonts (Vazirmatn, Gentium Book Plus for English headwords + IPA) are committed in
+  frontend/app/fonts and loaded with next/font/local: next/font/google downloads from Google at
+  build time, which would break builds on the VPS.
+- Themes are CSS variables per [data-theme] (not light-dark(), which the CSS compiler resolves
+  once at :root). The account theme from /me wins; the toggle saves it.
+- Commands (frontend/): `npm test` (lib/fa), `npm run e2e` (starts backend + dev server, uses the
+  installed Chrome), `npm run api:types` after backend/openapi.json changes.
+- The dev DB didn't exist on this PC; run `uv run python -m app.seed` in backend/ once.
+
 ## Next session
-S4 — Frontend foundation (PLAN.md Part 5, prompt "S4")
+S5 — Placement exam UI (PLAN.md Part 5, prompt "S5")
 
 ## Known issues / TODO
+- frontend-design plugin is registered for the old folder name `vazheyab`, so it doesn't load
+  here (S4 read its SKILL.md from the plugin cache). Reinstall it with project scope in this
+  folder if you want it to load automatically.
+- Hidden <Activity> routes keep their form state (e.g. a typed login password stays in the
+  hidden /login form after navigating to /signup until the page reloads). Harmless, but S9 could
+  reset the auth forms on hide.
+- `npm audit` reports advisories in the scaffold's dev dependencies; not reviewed.
 - Some automatic meanings are malformed and now show up as MC options (e.g. «بص ری», «رقابت کن»).
   S10 cleans the 504 words; NGSL needs a pass in data/curated/ if it bothers you.
 - Starlette warns that TestClient's `httpx` is deprecated in favour of `httpx2`; filtered in

@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+/*
+  Design tokens: "calm manuscript meets instrument panel".
+  <html data-theme="light|dark"> picks a theme; without it the OS decides. Nested [data-theme]
+  elements (the styleguide panels) redefine the variables for their subtree. Not light-dark():
+  the CSS compiler polyfills it once at :root, which breaks nested themes.
+*/
+:root,
+[data-theme="light"] {
+  color-scheme: light;
+  --paper: #f2eee2;
+  --surface: #faf8f1;
+  --ink: #1c2330;
+  --ink-muted: #59606d;
+  --line: #d8d0bd;
+  --tile: #0b6e6e;
+  --tile-soft: #d5ebe7;
+  --on-tile: #faf8f1;
+  --saffron: #e2a325;
+  --saffron-ink: #8a5a00;
+  --pomegranate: #b0362b;
+}
+
+/* Dark values appear twice (explicit choice, OS preference); keep both blocks in sync. */
+[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #10181c;
+  --surface: #172227;
+  --ink: #e9e3d3;
+  --ink-muted: #a1a9ae;
+  --line: #2a373d;
+  --tile: #4fc4ba;
+  --tile-soft: #173a3a;
+  --on-tile: #0a1a1b;
+  --saffron: #f0b43c;
+  --saffron-ink: #f3c766;
+  --pomegranate: #ec7b6e;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #10181c;
+    --surface: #172227;
+    --ink: #e9e3d3;
+    --ink-muted: #a1a9ae;
+    --line: #2a373d;
+    --tile: #4fc4ba;
+    --tile-soft: #173a3a;
+    --on-tile: #0a1a1b;
+    --saffron: #f0b43c;
+    --saffron-ink: #f3c766;
+    --pomegranate: #ec7b6e;
+  }
+}
+
+:root {
+  --dur-press: 120ms;
+  --dur-ui: 200ms;
+  --dur-flip: 320ms;
+  --dur-draw: 600ms;
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+
+  --rail-width: 5.5rem;
+  --tabbar-height: 4rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-press: 0ms;
+    --dur-ui: 0ms;
+    --dur-flip: 0ms;
+    --dur-draw: 0ms;
+  }
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-ink-muted: var(--ink-muted);
+  --color-line: var(--line);
+  --color-tile: var(--tile);
+  --color-tile-soft: var(--tile-soft);
+  --color-on-tile: var(--on-tile);
+  --color-saffron: var(--saffron);
+  --color-saffron-ink: var(--saffron-ink);
+  --color-pomegranate: var(--pomegranate);
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  /* Vazirmatn ships as two files (Arabic script, Latin); the browser picks per glyph. */
+  --font-fa: var(--font-vazir-ar), var(--font-vazir-la), system-ui, sans-serif;
+  /* Gentium Book Plus for English headwords and IPA; latin-ext holds the IPA letters. */
+  --font-en: var(--font-gentium), var(--font-gentium-ext), Georgia, serif;
+
+  /* Major-third scale on a 16px base. Persian text never goes below 14px. */
+  --text-*: initial;
+  --text-caption: 0.875rem;
+  --text-caption--line-height: 1.8;
+  --text-body: 1rem;
+  --text-body--line-height: 1.9;
+  --text-lead: 1.25rem;
+  --text-lead--line-height: 1.7;
+  --text-h3: 1.5625rem;
+  --text-h3--line-height: 1.5;
+  --text-h2: 1.953rem;
+  --text-h2--line-height: 1.45;
+  --text-h1: 2.441rem;
+  --text-h1--line-height: 1.4;
+  --text-headword: 2.5rem;
+  --text-headword--line-height: 1.2;
+  --text-headword-lg: 3.5rem;
+  --text-headword-lg--line-height: 1.15;
+
+  --radius-control: 8px;
+  --radius-card: 14px;
+
+  --shadow-card: 0 1px 0 var(--line), 0 12px 28px -18px color-mix(in oklab, var(--ink) 45%, transparent);
+
+  --ease-standard: var(--ease);
+}
+
+@layer base {
+  html {
+    background: var(--paper);
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    min-height: 100dvh;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-fa);
+    font-size: var(--text-body);
+    line-height: 1.9;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    line-height: 1.5;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--tile);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: var(--tile-soft);
+    color: var(--ink);
+  }
+
+  [lang="en"] {
+    unicode-bidi: isolate;
+  }
+}

@@ -1,0 +1,21 @@
+import { toFaDigits } from "@/lib/fa";
+
+import { ApiError } from "./client";
+
+const messages: Record<string, string> = {
+  username_taken: "این نام کاربری گرفته شده است. نام دیگری انتخاب کنید.",
+  bad_credentials: "نام کاربری یا رمز عبور درست نیست.",
+  invalid: "اطلاعات واردشده معتبر نیست. فیلدها را بررسی کنید.",
+  network: "اتصال به سرور برقرار نشد. اتصال اینترنت را بررسی کنید و دوباره امتحان کنید.",
+  server: "خطایی در سرور رخ داد. کمی بعد دوباره امتحان کنید.",
+};
+
+/** Persian message for any error thrown by an API call. */
+export function errorMessage(error: unknown): string {
+  if (!(error instanceof ApiError)) return messages.server;
+  if (error.code === "rate_limited") {
+    const wait = error.retryAfter ? `${toFaDigits(error.retryAfter)} ثانیه` : "یک دقیقه";
+    return `تلاش‌های ورود زیاد بود. ${wait} صبر کنید و دوباره امتحان کنید.`;
+  }
+  return messages[error.code] ?? messages.server;
+}
