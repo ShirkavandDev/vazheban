@@ -8,20 +8,19 @@ import { useEffect } from "react";
 import { useLogout, useMe } from "@/lib/auth";
 import { applyTheme } from "@/lib/theme";
 
-import { LogoutIcon, MemoryIcon, ReviewIcon, TodayIcon, WordsIcon } from "./icons";
+import { LogoutIcon, MemoryIcon, ReviewIcon, SettingsIcon, TodayIcon, WordsIcon } from "./icons";
 import { Logo, LogoMark } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
 
 // Hick's law: four destinations, no more.
 const NAV = [
-  { href: "/", label: "امروز", Icon: TodayIcon },
+  { href: "/dashboard", label: "امروز", Icon: TodayIcon },
   { href: "/study", label: "مرور", Icon: ReviewIcon },
   { href: "/words", label: "واژه‌ها", Icon: WordsIcon },
   { href: "/memory", label: "حافظه", Icon: MemoryIcon },
 ] as const;
 
-const isActive = (pathname: string, href: string) =>
-  href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`);
+const isActive = (pathname: string, href: string) => pathname === href || pathname.startsWith(`${href}/`);
 
 /** Side rail at inline-start on md+, header + bottom tab bar on phones. */
 export function AppShell({ children }: { children: React.ReactNode }) {
@@ -48,6 +47,21 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     </button>
   );
 
+  const onSettings = isActive(pathname, "/settings");
+  const settingsLink = (
+    <Link
+      href="/settings"
+      aria-label="تنظیمات"
+      title="تنظیمات"
+      aria-current={onSettings ? "page" : undefined}
+      className={`flex size-11 items-center justify-center rounded-full transition-colors duration-(--dur-press) hover:bg-tile-soft hover:text-ink ${
+        onSettings ? "bg-tile-soft text-tile" : "text-ink-muted"
+      }`}
+    >
+      <SettingsIcon />
+    </Link>
+  );
+
   return (
     <div className="min-h-dvh md:ps-(--rail-width)">
       {/* Desktop rail */}
@@ -55,7 +69,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="بخش‌های اصلی"
         className="fixed inset-y-0 start-0 z-20 hidden w-(--rail-width) flex-col items-center border-e border-line bg-paper py-5 md:flex"
       >
-        <Link href="/" aria-label="واژه‌بان، صفحه‌ی امروز" className="mb-8 rounded-full p-2">
+        <Link href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز" className="mb-8 rounded-full p-2">
           <LogoMark size={32} />
         </Link>
         <ul className="flex flex-col gap-2">
@@ -64,6 +78,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           ))}
         </ul>
         <div className="mt-auto flex flex-col items-center gap-1">
+          {settingsLink}
           <ThemeToggle save />
           {logoutButton("")}
         </div>
@@ -71,10 +86,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       {/* Phone header */}
       <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-line bg-paper/95 px-4 backdrop-blur md:hidden">
-        <Link href="/" aria-label="واژه‌بان، صفحه‌ی امروز">
+        <Link href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز">
           <Logo size={26} />
         </Link>
         <div className="flex items-center">
+          {settingsLink}
           <ThemeToggle save />
           {logoutButton("")}
         </div>

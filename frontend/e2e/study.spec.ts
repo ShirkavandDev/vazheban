@@ -11,7 +11,7 @@ test("onboarding, then a full study session with an in-session repeat", async ({
   const username = `st_${testInfo.project.name.replace(/\W/g, "")}_${Date.now().toString(36)}`;
   await page.request.post("/api/auth/register", { data: { username, password: "correct-horse-1" } });
 
-  await page.goto("/");
+  await page.goto("/dashboard");
   await page.getByRole("link", { name: "انتخاب واژه‌ها و شروع" }).click();
   await expect(page.getByRole("heading", { name: "از کجا شروع کنیم؟" })).toBeVisible();
   const start = page.getByRole("button", { name: "شروع یادگیری" });

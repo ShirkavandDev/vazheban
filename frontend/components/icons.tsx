@@ -88,3 +88,13 @@ export const EyeOffIcon = (p: IconProps) => (
     <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2" />
   </Icon>
 );
+
+/** Three sliders: settings. */
+export const SettingsIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M4.5 7h15M4.5 12h15M4.5 17h15" />
+    <circle cx="9" cy="7" r="2" fill="var(--paper)" />
+    <circle cx="15" cy="12" r="2" fill="var(--paper)" />
+    <circle cx="8" cy="17" r="2" fill="var(--paper)" />
+  </Icon>
+);

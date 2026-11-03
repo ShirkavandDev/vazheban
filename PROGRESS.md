@@ -30,6 +30,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S5 | ✅ | Placement exam UI: /placement (guest + user), result screen, guest claim; 10 e2e + 8 unit tests |
 | S6 | ✅ | Study: onboarding, /study session (flip, ratings, re-queue, summary), YouGlish tab; 12 e2e, 51 backend tests |
 | S7 | ✅ | Memory Field /memory (D3 + SVG, slider, Ebbinghaus, weakest list, card drawer), «حافظه‌ی من» sawtooth tab, demo seed; 16 e2e, 18 unit, 54 backend |
+| S8 | ✅ | Landing `/`, /dashboard (due CTA, counts, vocab trend, Jalali heatmap, bank progress), /settings; 22 e2e, 22 unit, 56 backend |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -121,8 +122,19 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   60 fps, p95 18 ms per frame; 4× CPU throttle: 30 fps with ~60–120 ms hitches on click/data.
 - The card back's tabs are now معنی و کاربرد / حافظه‌ی من / در فیلم‌ها; `CardBack` is exported.
 
+### S8 notes
+- `/` = public landing (hero curve animation, 3 steps, CTA → /placement); signed-in users are
+  redirected to `/dashboard` (the old Today page moved there). Landing copy shown to the user and
+  accepted at handoff.
+- `/stats/overview` adds `vocab_trend` (placement estimate + words learned since, ≤ 60 points) and
+  `banks` (per lesson/level: total/started/learned/mastered). Migration `0004`:
+  `users.audio_autoplay`; `/settings` saves goal, theme, autoplay instantly (optimistic).
+- Heatmap: Saturday-first Jalali weeks, as many as fit (42 desktop, 19 at 390 px). Time axes run
+  left → right like S7's charts. Details: docs/notes/S8.md.
+- Dashboard hides the placement button after an exam («آزمون دوباره» link instead): S7 TODO done.
+
 ## Next session
-S8 — Dashboard, settings, landing (PLAN.md Part 5, prompt "S8")
+S9 — Polish pass (PLAN.md Part 5, prompt "S9")
 
 ## Known issues / TODO
 - Memory Field: a card turns "due" on its whole-day due date while its dot height comes from the
@@ -136,7 +148,9 @@ S8 — Dashboard, settings, landing (PLAN.md Part 5, prompt "S8")
 - e2e: the first run after starting the dev server can time out one test while 6 workers compile
   routes at once; a re-run passes. Raise `timeout` or use fewer workers if it gets annoying.
 - Reloading /placement mid-exam starts over (progress isn't persisted; it's ~4 minutes).
-- The Today page's «آزمون تعیین سطح» button shows even after an exam; S8 should hide or reword it.
+- Run `uv run python -m app.seed` (or restart the backend) on the VPS/any old DB: migration 0004.
+- Autoplay of the first card in a session may be blocked by the browser (no user gesture yet);
+  later cards play. Untested on iOS Safari.
 - frontend-design plugin is registered for the old folder name `vazheyab`, so it doesn't load
   here (S4 read its SKILL.md from the plugin cache). Reinstall it with project scope in this
   folder if you want it to load automatically.

@@ -52,7 +52,7 @@ export function StudyPage() {
             ? `هدف امروز را انجام دادید: ${formatNumber(data.new_today)} واژه‌ی نو. کارت‌های مرور وقتی برمی‌گردند که وقتش باشد.`
             : "واژه‌ی تازه‌ای در این بانک نمانده و مروری هم سررسید نشده است."}
         </p>
-        <Link href="/" className={buttonClass("secondary", "md", "self-start")}>
+        <Link href="/dashboard" className={buttonClass("secondary", "md", "self-start")}>
           برگشت به امروز
         </Link>
       </section>

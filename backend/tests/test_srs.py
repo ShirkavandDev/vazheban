@@ -1,6 +1,7 @@
 """SRS rules (PLAN §2.5), pure functions."""
 import random
 from datetime import UTC, datetime, timedelta
+from itertools import pairwise
 from types import SimpleNamespace
 
 from app.services import srs, stats
@@ -94,3 +95,18 @@ def test_tehran_days_and_streak():
     assert stats.streak(days, today) == 3  # today has none yet: count from yesterday
     assert stats.streak([today, *days], today) == 4
     assert stats.streak([today - timedelta(days=2)], today) == 0
+
+
+def test_vocab_trend():
+    today = stats.local_date(NOW)
+    assert stats.vocab_trend([], [], today) == []
+    exam = NOW - timedelta(days=10)
+    learned = [NOW - timedelta(days=d) for d in (20, 5, 1)]  # the first is before the exam
+    trend = dict(stats.vocab_trend([(exam, 1000)], learned, today))
+    assert min(trend) == today - timedelta(days=20) and max(trend) == today
+    assert trend[today - timedelta(days=15)] == 1  # before the exam: only learned words
+    assert trend[today - timedelta(days=10)] == 1000  # the exam re-measures
+    assert trend[today - timedelta(days=5)] == 1001 and trend[today] == 1002
+    long = stats.vocab_trend([], [NOW - timedelta(days=400)], today, max_points=60)
+    assert len(long) <= 60 and long[-1] == (today, 1)
+    assert len({(b[0] - a[0]).days for a, b in pairwise(long)}) == 1  # even spacing

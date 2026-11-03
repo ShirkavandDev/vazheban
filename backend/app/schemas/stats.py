@@ -17,6 +17,25 @@ class EstimatePoint(BaseModel):
     estimate_high: int
 
 
+class VocabPoint(BaseModel):
+    date: date  # Tehran calendar day
+    size: int  # latest placement estimate + words learned since (services/stats.vocab_trend)
+
+
+class LessonProgress(BaseModel):
+    lesson: int | None  # 504: lesson, ngsl: level
+    total: int
+    started: int  # has a card (studied or known from placement)
+    learned: int  # maturity review or mastered
+    mastered: int
+
+
+class BankProgress(LessonProgress):
+    slug: str
+    title_fa: str
+    lessons: list[LessonProgress]
+
+
 class OverviewOut(BaseModel):
     total: int
     learning: int
@@ -29,6 +48,8 @@ class OverviewOut(BaseModel):
     streak_days: int
     activity: list[DayCount]  # last 365 days, days with reviews only
     estimate_history: list[EstimatePoint]
+    vocab_trend: list[VocabPoint]  # ≤ 60 days, evenly spaced, ending today; [] before any data
+    banks: list[BankProgress]
 
 
 class FieldPoint(BaseModel):

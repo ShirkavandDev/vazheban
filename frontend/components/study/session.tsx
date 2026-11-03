@@ -4,6 +4,8 @@ import { useQueryClient } from "@tanstack/react-query";
 import { motion } from "motion/react";
 import { useEffect, useEffectEvent, useReducer, useRef } from "react";
 
+import { pronounce } from "@/lib/audio";
+import { useMe } from "@/lib/auth";
 import { formatNumber } from "@/lib/fa";
 import { digitKey } from "@/lib/placement";
 import { formatInterval, RATINGS, requeueIndex, shortcutBlocked, type Rating } from "@/lib/study";
@@ -132,10 +134,16 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
     failed.forEach(save);
   }
 
-  // The clock starts when a card's front appears.
+  // The clock starts when a card's front appears; with autoplay on (F13) the word is spoken.
+  const autoplay = useMe().data?.audio_autoplay ?? false;
+  const speakFront = useEffectEvent(() => {
+    if (autoplay && item) pronounce(item.word.lemma, item.word.audio_url);
+  });
   const itemKey = item?.key;
   useEffect(() => {
-    if (itemKey) shownAt.current = performance.now();
+    if (!itemKey) return;
+    shownAt.current = performance.now();
+    speakFront();
   }, [itemKey]);
 
   // Finished and saved: the dashboard numbers are stale now.

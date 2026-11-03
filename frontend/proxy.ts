@@ -10,12 +10,13 @@ export function proxy(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
   const signedIn = request.cookies.has(SESSION_COOKIE);
 
-  if (AUTH_PAGES.has(pathname)) {
-    return signedIn ? NextResponse.redirect(new URL("/", request.url)) : NextResponse.next();
+  // "/" is the landing page for visitors; signed-in users go straight to their dashboard.
+  if (AUTH_PAGES.has(pathname) || pathname === "/") {
+    return signedIn ? NextResponse.redirect(new URL("/dashboard", request.url)) : NextResponse.next();
   }
   if (!signedIn) {
     const login = new URL("/login", request.url);
-    if (pathname !== "/") login.searchParams.set("next", pathname + search);
+    login.searchParams.set("next", pathname + search);
     return NextResponse.redirect(login);
   }
   return NextResponse.next();

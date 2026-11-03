@@ -27,6 +27,8 @@ def test_register_login_me_logout(client):
     assert r.status_code == 200
     assert client.get("/me").json() == r.json()
     assert r.json()["daily_goal"] == 35 and r.json()["theme"] == "dark"
+    assert r.json()["audio_autoplay"] is False
+    assert client.patch("/me", json={"audio_autoplay": True}).json()["audio_autoplay"] is True
 
 
 def test_onboarding_flag(client):

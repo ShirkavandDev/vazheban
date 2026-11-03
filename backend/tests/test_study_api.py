@@ -160,3 +160,19 @@ def test_overview_counts_and_streak(user_client, seeded, db):
     assert o["due_today"] == 1  # the old card is overdue
     assert sum(d["count"] for d in o["activity"]) == 4
     assert o["estimate_history"] == []
+
+
+def test_overview_trend_and_bank_progress(user_client, seeded, db):
+    row = make_old_card(db, "keen", stability=70, passes=1)  # learned 70 days ago
+    db.add(UserCard(user_id=row.user_id, word_id=word_id(db, "time"), reps=0, lapses=0,
+                    known_from_placement=True, **srs.card_columns(srs.new_card(1, datetime.now(UTC)))))
+    db.commit()
+    o = user_client.get("/stats/overview").json()
+    assert o["vocab_trend"][-1]["size"] == 1 and o["vocab_trend"][0]["size"] == 1
+    assert len(o["vocab_trend"]) <= 60
+    banks = {b["slug"]: b for b in o["banks"]}
+    total = sum(b["total"] for b in banks.values())
+    assert total >= 6 and all(b["lesson"] is None for b in banks.values())
+    assert sum(b["started"] for b in banks.values()) >= 2
+    assert sum(b["learned"] for b in banks.values()) >= 1
+    assert all(sum(x["total"] for x in b["lessons"]) == b["total"] for b in banks.values())

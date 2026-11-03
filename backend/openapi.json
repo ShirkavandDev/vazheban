@@ -776,6 +776,64 @@
         ],
         "title": "BankOut"
       },
+      "BankProgress": {
+        "properties": {
+          "lesson": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lesson"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "started": {
+            "type": "integer",
+            "title": "Started"
+          },
+          "learned": {
+            "type": "integer",
+            "title": "Learned"
+          },
+          "mastered": {
+            "type": "integer",
+            "title": "Mastered"
+          },
+          "slug": {
+            "type": "string",
+            "title": "Slug"
+          },
+          "title_fa": {
+            "type": "string",
+            "title": "Title Fa"
+          },
+          "lessons": {
+            "items": {
+              "$ref": "#/components/schemas/LessonProgress"
+            },
+            "type": "array",
+            "title": "Lessons"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lesson",
+          "total",
+          "started",
+          "learned",
+          "mastered",
+          "slug",
+          "title_fa",
+          "lessons"
+        ],
+        "title": "BankProgress"
+      },
       "BankRef": {
         "properties": {
           "slug": {
@@ -1073,6 +1131,46 @@
         ],
         "title": "LessonOut"
       },
+      "LessonProgress": {
+        "properties": {
+          "lesson": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lesson"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "started": {
+            "type": "integer",
+            "title": "Started"
+          },
+          "learned": {
+            "type": "integer",
+            "title": "Learned"
+          },
+          "mastered": {
+            "type": "integer",
+            "title": "Mastered"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lesson",
+          "total",
+          "started",
+          "learned",
+          "mastered"
+        ],
+        "title": "LessonProgress"
+      },
       "LoginIn": {
         "properties": {
           "username": {
@@ -1189,6 +1287,17 @@
             ],
             "title": "Study Lesson"
           },
+          "audio_autoplay": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Audio Autoplay"
+          },
           "onboarded": {
             "anyOf": [
               {
@@ -1304,6 +1413,20 @@
             },
             "type": "array",
             "title": "Estimate History"
+          },
+          "vocab_trend": {
+            "items": {
+              "$ref": "#/components/schemas/VocabPoint"
+            },
+            "type": "array",
+            "title": "Vocab Trend"
+          },
+          "banks": {
+            "items": {
+              "$ref": "#/components/schemas/BankProgress"
+            },
+            "type": "array",
+            "title": "Banks"
           }
         },
         "type": "object",
@@ -1318,7 +1441,9 @@
           "daily_goal",
           "streak_days",
           "activity",
-          "estimate_history"
+          "estimate_history",
+          "vocab_trend",
+          "banks"
         ],
         "title": "OverviewOut"
       },
@@ -1765,6 +1890,10 @@
             "type": "boolean",
             "title": "Onboarded"
           },
+          "audio_autoplay": {
+            "type": "boolean",
+            "title": "Audio Autoplay"
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -1780,6 +1909,7 @@
           "study_bank",
           "study_lesson",
           "onboarded",
+          "audio_autoplay",
           "created_at"
         ],
         "title": "UserOut"
@@ -1823,6 +1953,25 @@
           "type"
         ],
         "title": "ValidationError"
+      },
+      "VocabPoint": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "size": {
+            "type": "integer",
+            "title": "Size"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "size"
+        ],
+        "title": "VocabPoint"
       },
       "WordBrief": {
         "properties": {

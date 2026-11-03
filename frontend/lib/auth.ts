@@ -1,7 +1,7 @@
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 
-import { api, ApiError, unwrap, type Theme } from "@/lib/api/client";
+import { api, ApiError, unwrap, type Schemas, type Theme, type User } from "@/lib/api/client";
 import { claimGuestPlacement } from "@/lib/placement-api";
 
 export const meKey = ["me"] as const;
@@ -28,7 +28,7 @@ export function isUnauthenticated(error: unknown) {
  */
 export function nextPath(): string {
   const next = new URLSearchParams(window.location.search).get("next");
-  return next && next.startsWith("/") && !next.startsWith("//") ? next : "/";
+  return next && next.startsWith("/") && !next.startsWith("//") ? next : "/dashboard";
 }
 
 /** A guest exam claimed by this sign-in; the Today page shows it once. */
@@ -78,11 +78,37 @@ export function onQueryError(error: unknown) {
   void signOut(window.location.pathname + window.location.search);
 }
 
-/** Saves the theme to the account; the caller applies it locally first. */
-export function useSaveTheme() {
+export type MePatch = Schemas["MePatch"];
+
+/**
+ * Saves account settings. Optimistic: /me shows the change at once and rolls back on failure.
+ * A new daily goal changes today's queue, so that is refetched.
+ */
+export function useUpdateMe() {
   const queryClient = useQueryClient();
   return useMutation({
-    mutationFn: (theme: Theme) => unwrap(api.PATCH("/me", { body: { theme } })),
-    onSuccess: (user) => queryClient.setQueryData(meKey, user),
+    mutationFn: (patch: MePatch) => unwrap(api.PATCH("/me", { body: patch })),
+    onMutate: async (patch) => {
+      await queryClient.cancelQueries({ queryKey: meKey });
+      const before = queryClient.getQueryData<User>(meKey);
+      if (before) queryClient.setQueryData<User>(meKey, { ...before, ...(patch as Partial<User>) });
+      return { before };
+    },
+    onError: (_error, _patch, context) => {
+      if (context?.before) queryClient.setQueryData(meKey, context.before);
+    },
+    onSuccess: (user, patch) => {
+      queryClient.setQueryData(meKey, user);
+      if (patch.daily_goal !== undefined) {
+        void queryClient.invalidateQueries({ queryKey: ["study", "queue"] });
+        void queryClient.invalidateQueries({ queryKey: ["stats", "overview"] });
+      }
+    },
   });
+}
+
+/** Saves the theme to the account; the caller applies it locally first. */
+export function useSaveTheme() {
+  const update = useUpdateMe();
+  return { ...update, mutate: (theme: Theme) => update.mutate({ theme }) };
 }

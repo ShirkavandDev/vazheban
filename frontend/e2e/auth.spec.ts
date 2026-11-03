@@ -25,7 +25,7 @@ test("sign up, log out, log in", async ({ page }, testInfo) => {
   await form().getByLabel("نام کاربری").fill(username);
   await form().getByLabel("رمز عبور", { exact: true }).fill(password);
   await form().getByRole("button", { name: "ساخت حساب" }).click();
-  await expect(page).toHaveURL("/");
+  await expect(page).toHaveURL("/dashboard");
   await expect(page.getByRole("heading", { name: `سلام، ${username}` })).toBeVisible();
 
   // Navigation is visible for this viewport (tab bar on phones, rail on desktop)
@@ -50,12 +50,12 @@ test("sign up, log out, log in", async ({ page }, testInfo) => {
 
   await form().getByLabel("رمز عبور", { exact: true }).fill(password);
   await form().getByRole("button", { name: "ورود" }).click();
-  await expect(page).toHaveURL("/");
+  await expect(page).toHaveURL("/dashboard");
   await expect(page.getByRole("heading", { name: `سلام، ${username}` })).toBeVisible();
 
   // Signed-in visitors skip the login page
   await page.goto("/login");
-  await expect(page).toHaveURL("/");
+  await expect(page).toHaveURL("/dashboard");
 });
 
 test("an invalid session cookie ends on the login page", async ({ page, context }) => {

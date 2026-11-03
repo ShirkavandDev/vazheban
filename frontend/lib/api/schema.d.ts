@@ -335,6 +335,25 @@ export interface components {
             /** Lessons */
             lessons: components["schemas"]["LessonOut"][];
         };
+        /** BankProgress */
+        BankProgress: {
+            /** Lesson */
+            lesson: number | null;
+            /** Total */
+            total: number;
+            /** Started */
+            started: number;
+            /** Learned */
+            learned: number;
+            /** Mastered */
+            mastered: number;
+            /** Slug */
+            slug: string;
+            /** Title Fa */
+            title_fa: string;
+            /** Lessons */
+            lessons: components["schemas"]["LessonProgress"][];
+        };
         /** BankRef */
         BankRef: {
             /** Slug */
@@ -462,6 +481,19 @@ export interface components {
             /** Word Count */
             word_count: number;
         };
+        /** LessonProgress */
+        LessonProgress: {
+            /** Lesson */
+            lesson: number | null;
+            /** Total */
+            total: number;
+            /** Started */
+            started: number;
+            /** Learned */
+            learned: number;
+            /** Mastered */
+            mastered: number;
+        };
         /** LoginIn */
         LoginIn: {
             /** Username */
@@ -492,6 +524,8 @@ export interface components {
             study_bank?: ("auto" | "504" | "ngsl") | null;
             /** Study Lesson */
             study_lesson?: number | null;
+            /** Audio Autoplay */
+            audio_autoplay?: boolean | null;
             /** Onboarded */
             onboarded?: true | null;
         };
@@ -538,6 +572,10 @@ export interface components {
             activity: components["schemas"]["DayCount"][];
             /** Estimate History */
             estimate_history: components["schemas"]["EstimatePoint"][];
+            /** Vocab Trend */
+            vocab_trend: components["schemas"]["VocabPoint"][];
+            /** Banks */
+            banks: components["schemas"]["BankProgress"][];
         };
         /** PlacementResult */
         PlacementResult: {
@@ -694,6 +732,8 @@ export interface components {
             study_lesson: number | null;
             /** Onboarded */
             onboarded: boolean;
+            /** Audio Autoplay */
+            audio_autoplay: boolean;
             /**
              * Created At
              * Format: date-time
@@ -712,6 +752,16 @@ export interface components {
             input?: unknown;
             /** Context */
             ctx?: Record<string, never>;
+        };
+        /** VocabPoint */
+        VocabPoint: {
+            /**
+             * Date
+             * Format: date
+             */
+            date: string;
+            /** Size */
+            size: number;
         };
         /**
          * WordBrief

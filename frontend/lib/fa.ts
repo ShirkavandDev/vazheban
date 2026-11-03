@@ -42,3 +42,30 @@ export function normalisePersianInput(text: string): string {
     .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x06f0))
     .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 }
+
+const jalaliParts = new Intl.DateTimeFormat("fa-IR-u-ca-persian-nu-latn", {
+  year: "numeric",
+  month: "numeric",
+  day: "numeric",
+  timeZone: "UTC",
+});
+
+/**
+ * Jalali year/month/day of a calendar day given as "YYYY-MM-DD" (the API's Tehran days).
+ * Day strings are read as UTC midnight and formatted in UTC, so no time zone can shift them.
+ */
+export function jalaliOf(day: string): { year: number; month: number; day: number } {
+  const parts = jalaliParts.formatToParts(new Date(`${day}T00:00:00Z`));
+  const get = (type: string) => Number(parts.find((p) => p.type === type)?.value);
+  return { year: get("year"), month: get("month"), day: get("day") };
+}
+
+/** "YYYY-MM-DD" → "۱۳ آبان" (or with other options), without time-zone shifts. */
+export function formatDay(day: string, options: Intl.DateTimeFormatOptions = { day: "numeric", month: "long" }) {
+  return formatJalali(`${day}T00:00:00Z`, { ...options, timeZone: "UTC" });
+}
+
+/** Today in Tehran as "YYYY-MM-DD": the API's day boundary, whatever the device's zone. */
+export function tehranToday(now = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Tehran" }).format(now);
+}

@@ -61,7 +61,7 @@ export function SessionSummary({ tally, onRestart }: { tally: Tally; onRestart: 
       )}
 
       <div className="flex flex-wrap gap-3">
-        <Link href="/" className={buttonClass("primary", "lg")}>
+        <Link href="/dashboard" className={buttonClass("primary", "lg")}>
           برگشت به امروز
         </Link>
         <Button variant="ghost" size="lg" onClick={onRestart}>

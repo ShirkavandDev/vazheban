@@ -57,7 +57,7 @@ test("guest placement exam, then sign up claims the result", async ({ page }, te
   await form.getByLabel("رمز عبور", { exact: true }).fill("correct-horse-1");
   await form.getByRole("button", { name: "ساخت حساب" }).click();
 
-  await expect(page).toHaveURL("/");
+  await expect(page).toHaveURL("/dashboard");
   await expect(page.getByRole("status")).toContainText("نتیجه‌ی آزمون تعیین سطح در حساب شما ذخیره شد");
   expect(await page.evaluate(() => localStorage.getItem("vb_guest_placement"))).toBeNull();
 });
@@ -67,7 +67,7 @@ test("a signed-in user's result offers studying, not sign-up", async ({ page }, 
   const username = `pu_${testInfo.project.name.replace(/\W/g, "")}_${Date.now().toString(36)}`;
   await page.request.post("/api/auth/register", { data: { username, password: "correct-horse-1" } });
 
-  await page.goto("/");
+  await page.goto("/dashboard");
   await page.getByRole("link", { name: "آزمون تعیین سطح" }).click();
   await expect(page).toHaveURL("/placement");
   await page.getByRole("button", { name: "شروع آزمون" }).click();
