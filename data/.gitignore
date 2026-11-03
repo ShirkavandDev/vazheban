@@ -1,0 +1,6 @@
+# Raw downloaded inputs: never committed (re-download via scripts)
+sources/*
+!sources/.gitignore
+__pycache__/
+*.py[cod]
+.venv/
