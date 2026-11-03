@@ -92,10 +92,16 @@ SettingsDep = Annotated[Settings, Depends(get_settings_dep)]
 DbDep = Annotated[Session, Depends(get_db)]
 
 
-def current_user(request: Request, db: DbDep, settings: SettingsDep) -> User:
+def optional_user(request: Request, db: DbDep, settings: SettingsDep) -> User | None:
     token = request.cookies.get(settings.cookie_name)
     user_id = read_token(token, settings) if token else None
-    user = db.get(User, user_id) if user_id is not None else None
+    return db.get(User, user_id) if user_id is not None else None
+
+
+OptionalUser = Annotated[User | None, Depends(optional_user)]
+
+
+def current_user(user: OptionalUser) -> User:
     if user is None:
         raise HTTPException(status.HTTP_401_UNAUTHORIZED, "not_authenticated")
     return user

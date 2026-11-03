@@ -4,6 +4,7 @@ from typing import Literal
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 Theme = Literal["system", "light", "dark"]
+StudyBank = Literal["auto", "504", "ngsl"]
 
 
 class RegisterIn(BaseModel):
@@ -28,9 +29,13 @@ class UserOut(BaseModel):
     username: str
     daily_goal: int
     theme: Theme
+    study_bank: StudyBank
+    study_lesson: int | None
     created_at: datetime
 
 
 class MePatch(BaseModel):
     daily_goal: int | None = Field(default=None, ge=1, le=200)
     theme: Theme | None = None
+    study_bank: StudyBank | None = None
+    study_lesson: int | None = Field(default=None, ge=1, le=42)

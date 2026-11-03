@@ -3,8 +3,9 @@ from fastapi import APIRouter, HTTPException, status
 from sqlalchemy import func, select
 
 from app.models import BankWord, Word, WordBank
-from app.schemas.words import BankOut, BankRef, LessonOut, WordBrief, WordOut
+from app.schemas.words import BankOut, LessonOut, WordBrief, WordOut
 from app.services.auth import DbDep
+from app.services.words import word_outs
 
 router = APIRouter(tags=["words"])
 
@@ -50,12 +51,4 @@ def get_word(word_id: int, db: DbDep) -> WordOut:
     word = db.get(Word, word_id)
     if word is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "word_not_found")
-    refs = db.execute(
-        select(WordBank.slug, BankWord.lesson, BankWord.position)
-        .join(WordBank, WordBank.id == BankWord.bank_id)
-        .where(BankWord.word_id == word_id)
-        .order_by(WordBank.id)
-    ).all()
-    fields = {name: getattr(word, name) for name in WordOut.model_fields if name != "banks"}
-    banks = [BankRef(slug=s, lesson=lesson, position=p) for s, lesson, p in refs]
-    return WordOut(**fields, banks=banks)
+    return word_outs(db, [word])[word.id]

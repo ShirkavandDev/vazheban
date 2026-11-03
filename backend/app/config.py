@@ -21,6 +21,7 @@ class Settings(BaseSettings):
     root_path: str = ""  # "/api" behind nginx, which strips the prefix
     words_json: Path = REPO_DIR / "data" / "build" / "words.json"
     audio_dir: Path = REPO_DIR / "data" / "build" / "audio"
+    pseudowords_json: Path = REPO_DIR / "data" / "build" / "pseudowords.json"
     login_rate_per_min: int = 5
 
 

@@ -20,7 +20,7 @@ class UserCard(Base):
     due: Mapped[datetime] = mapped_column(UTCDateTime)
     stability: Mapped[float | None]
     difficulty: Mapped[float | None]
-    state: Mapped[str] = mapped_column(String(16))  # learning | review | relearning
+    state: Mapped[str] = mapped_column(String(16))  # fsrs state: learning | review | relearning
     reps: Mapped[int] = mapped_column(default=0)
     lapses: Mapped[int] = mapped_column(default=0)
     known_from_placement: Mapped[bool] = mapped_column(default=False)
@@ -41,3 +41,5 @@ class ReviewLog(Base):
     rating: Mapped[int]  # 1 again · 2 hard · 3 good · 4 easy
     reviewed_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
     elapsed_ms: Mapped[int | None]
+    stability: Mapped[float | None]  # card state right after this review (for the history chart)
+    difficulty: Mapped[float | None]

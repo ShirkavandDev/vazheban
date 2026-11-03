@@ -6,7 +6,7 @@ from fastapi.staticfiles import StaticFiles
 
 from app.config import Settings, get_settings
 from app.db import make_engine, make_sessionmaker
-from app.routers import auth, banks
+from app.routers import auth, banks, placement, stats, study
 from app.services.auth import RateLimiter
 
 
@@ -33,6 +33,9 @@ def create_app(settings: Settings | None = None) -> FastAPI:
 
     app.include_router(auth.router)
     app.include_router(banks.router)
+    app.include_router(placement.router)
+    app.include_router(study.router)
+    app.include_router(stats.router)
 
     @app.get("/health", tags=["meta"])
     def health() -> dict[str, str]:

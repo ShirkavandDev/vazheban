@@ -311,6 +311,341 @@
         }
       }
     },
+    "/placement/start": {
+      "post": {
+        "tags": [
+          "placement"
+        ],
+        "summary": "Start Placement",
+        "operationId": "start_placement",
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlacementStartOut"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/placement/{session_id}/answers": {
+      "post": {
+        "tags": [
+          "placement"
+        ],
+        "summary": "Placement Answers",
+        "description": "Stage 1: every yes/no answer in one batch. Stage 2: one MC answer per call (option id or\n\"idk\"); each call returns the next question, then the result.",
+        "operationId": "placement_answers",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AnswersIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlacementStep"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "placement_not_found"
+          },
+          "409": {
+            "description": "placement_finished | stage_mismatch"
+          },
+          "422": {
+            "description": "bad_answers"
+          }
+        }
+      }
+    },
+    "/placement/{session_id}/claim": {
+      "post": {
+        "tags": [
+          "placement"
+        ],
+        "summary": "Claim Placement",
+        "description": "Attach a finished guest result to the logged-in user (right after sign-up).",
+        "operationId": "claim_placement",
+        "parameters": [
+          {
+            "name": "session_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Session Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClaimIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PlacementResult"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "placement_not_found"
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "409": {
+            "description": "already_claimed | placement_unfinished"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/study/queue": {
+      "get": {
+        "tags": [
+          "study"
+        ],
+        "summary": "Study Queue",
+        "description": "Due cards (oldest first, due before the end of today) then new words up to the daily goal;\nat most srs.SESSION_CAP items.",
+        "operationId": "study_queue",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/QueueOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          }
+        }
+      }
+    },
+    "/study/review": {
+      "post": {
+        "tags": [
+          "study"
+        ],
+        "summary": "Study Review",
+        "description": "Rate a card (a new word gets its card on its first rating).",
+        "operationId": "study_review",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReviewIn"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReviewOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "404": {
+            "description": "word_not_found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/stats/overview": {
+      "get": {
+        "tags": [
+          "stats"
+        ],
+        "summary": "Stats Overview",
+        "operationId": "stats_overview",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/OverviewOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          }
+        }
+      }
+    },
+    "/stats/memory-field": {
+      "get": {
+        "tags": [
+          "stats"
+        ],
+        "summary": "Memory Field",
+        "description": "Every studied word's recall probability at `at` (default now; later = slider ahead).",
+        "operationId": "memory_field",
+        "parameters": [
+          {
+            "name": "at",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "format": "date-time"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "At"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MemoryFieldOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/cards/{card_id}/history": {
+      "get": {
+        "tags": [
+          "stats"
+        ],
+        "summary": "Card History",
+        "description": "Sawtooth: recall probability between reviews, projected on to max(now, due).",
+        "operationId": "card_history",
+        "parameters": [
+          {
+            "name": "card_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Card Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HistoryOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "404": {
+            "description": "card_not_found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/health": {
       "get": {
         "tags": [
@@ -339,6 +674,72 @@
   },
   "components": {
     "schemas": {
+      "AnswerIn": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "answer": {
+            "type": "string",
+            "maxLength": 16,
+            "title": "Answer"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "answer"
+        ],
+        "title": "AnswerIn"
+      },
+      "AnswersIn": {
+        "properties": {
+          "guest_token": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Guest Token"
+          },
+          "answers": {
+            "items": {
+              "$ref": "#/components/schemas/AnswerIn"
+            },
+            "type": "array",
+            "maxItems": 200,
+            "title": "Answers"
+          }
+        },
+        "type": "object",
+        "required": [
+          "answers"
+        ],
+        "title": "AnswersIn"
+      },
+      "BandOut": {
+        "properties": {
+          "band": {
+            "type": "integer",
+            "title": "Band"
+          },
+          "p": {
+            "type": "number",
+            "title": "P"
+          }
+        },
+        "type": "object",
+        "required": [
+          "band",
+          "p"
+        ],
+        "title": "BandOut"
+      },
       "BankOut": {
         "properties": {
           "slug": {
@@ -405,6 +806,141 @@
         ],
         "title": "BankRef"
       },
+      "ClaimIn": {
+        "properties": {
+          "guest_token": {
+            "type": "string",
+            "maxLength": 64,
+            "title": "Guest Token"
+          }
+        },
+        "type": "object",
+        "required": [
+          "guest_token"
+        ],
+        "title": "ClaimIn"
+      },
+      "CurvePoint": {
+        "properties": {
+          "x": {
+            "type": "number",
+            "title": "X"
+          },
+          "r": {
+            "type": "number",
+            "title": "R"
+          }
+        },
+        "type": "object",
+        "required": [
+          "x",
+          "r"
+        ],
+        "title": "CurvePoint"
+      },
+      "DayCount": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "count": {
+            "type": "integer",
+            "title": "Count"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "count"
+        ],
+        "title": "DayCount"
+      },
+      "EstimatePoint": {
+        "properties": {
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "estimate": {
+            "type": "integer",
+            "title": "Estimate"
+          },
+          "estimate_low": {
+            "type": "integer",
+            "title": "Estimate Low"
+          },
+          "estimate_high": {
+            "type": "integer",
+            "title": "Estimate High"
+          }
+        },
+        "type": "object",
+        "required": [
+          "at",
+          "estimate",
+          "estimate_low",
+          "estimate_high"
+        ],
+        "title": "EstimatePoint"
+      },
+      "FieldPoint": {
+        "properties": {
+          "card_id": {
+            "type": "integer",
+            "title": "Card Id"
+          },
+          "word_id": {
+            "type": "integer",
+            "title": "Word Id"
+          },
+          "lemma": {
+            "type": "string",
+            "title": "Lemma"
+          },
+          "days_since_review": {
+            "type": "number",
+            "title": "Days Since Review"
+          },
+          "retrievability": {
+            "type": "number",
+            "title": "Retrievability"
+          },
+          "stability": {
+            "type": "number",
+            "title": "Stability"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "due",
+              "mastered",
+              "learning",
+              "review"
+            ],
+            "title": "State"
+          },
+          "due": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Due"
+          }
+        },
+        "type": "object",
+        "required": [
+          "card_id",
+          "word_id",
+          "lemma",
+          "days_since_review",
+          "retrievability",
+          "stability",
+          "state",
+          "due"
+        ],
+        "title": "FieldPoint"
+      },
       "HTTPValidationError": {
         "properties": {
           "detail": {
@@ -417,6 +953,100 @@
         },
         "type": "object",
         "title": "HTTPValidationError"
+      },
+      "HistoryOut": {
+        "properties": {
+          "card_id": {
+            "type": "integer",
+            "title": "Card Id"
+          },
+          "word_id": {
+            "type": "integer",
+            "title": "Word Id"
+          },
+          "now": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Now"
+          },
+          "due": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Due"
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/HistoryPoint"
+            },
+            "type": "array",
+            "title": "Points"
+          },
+          "reviews": {
+            "items": {
+              "$ref": "#/components/schemas/ReviewMark"
+            },
+            "type": "array",
+            "title": "Reviews"
+          }
+        },
+        "type": "object",
+        "required": [
+          "card_id",
+          "word_id",
+          "now",
+          "due",
+          "points",
+          "reviews"
+        ],
+        "title": "HistoryOut"
+      },
+      "HistoryPoint": {
+        "properties": {
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "r": {
+            "type": "number",
+            "title": "R"
+          }
+        },
+        "type": "object",
+        "required": [
+          "at",
+          "r"
+        ],
+        "title": "HistoryPoint"
+      },
+      "Intervals": {
+        "properties": {
+          "again": {
+            "type": "integer",
+            "title": "Again"
+          },
+          "hard": {
+            "type": "integer",
+            "title": "Hard"
+          },
+          "good": {
+            "type": "integer",
+            "title": "Good"
+          },
+          "easy": {
+            "type": "integer",
+            "title": "Easy"
+          }
+        },
+        "type": "object",
+        "required": [
+          "again",
+          "hard",
+          "good",
+          "easy"
+        ],
+        "title": "Intervals",
+        "description": "Seconds until the card is due again, for each rating."
       },
       "LessonOut": {
         "properties": {
@@ -463,6 +1093,42 @@
         ],
         "title": "LoginIn"
       },
+      "McQuestion": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "lemma": {
+            "type": "string",
+            "title": "Lemma"
+          },
+          "options": {
+            "items": {
+              "$ref": "#/components/schemas/OptionOut"
+            },
+            "type": "array",
+            "title": "Options"
+          },
+          "number": {
+            "type": "integer",
+            "title": "Number"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "lemma",
+          "options",
+          "number",
+          "total"
+        ],
+        "title": "McQuestion"
+      },
       "MePatch": {
         "properties": {
           "daily_goal": {
@@ -493,10 +1159,400 @@
               }
             ],
             "title": "Theme"
+          },
+          "study_bank": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "auto",
+                  "504",
+                  "ngsl"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Bank"
+          },
+          "study_lesson": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 42.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Lesson"
           }
         },
         "type": "object",
         "title": "MePatch"
+      },
+      "MemoryFieldOut": {
+        "properties": {
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "points": {
+            "items": {
+              "$ref": "#/components/schemas/FieldPoint"
+            },
+            "type": "array",
+            "title": "Points"
+          },
+          "curve": {
+            "items": {
+              "$ref": "#/components/schemas/CurvePoint"
+            },
+            "type": "array",
+            "title": "Curve"
+          }
+        },
+        "type": "object",
+        "required": [
+          "at",
+          "points",
+          "curve"
+        ],
+        "title": "MemoryFieldOut"
+      },
+      "OptionOut": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "text"
+        ],
+        "title": "OptionOut"
+      },
+      "OverviewOut": {
+        "properties": {
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "learning": {
+            "type": "integer",
+            "title": "Learning"
+          },
+          "review": {
+            "type": "integer",
+            "title": "Review"
+          },
+          "mastered": {
+            "type": "integer",
+            "title": "Mastered"
+          },
+          "due_today": {
+            "type": "integer",
+            "title": "Due Today"
+          },
+          "reviews_today": {
+            "type": "integer",
+            "title": "Reviews Today"
+          },
+          "new_today": {
+            "type": "integer",
+            "title": "New Today"
+          },
+          "daily_goal": {
+            "type": "integer",
+            "title": "Daily Goal"
+          },
+          "streak_days": {
+            "type": "integer",
+            "title": "Streak Days"
+          },
+          "activity": {
+            "items": {
+              "$ref": "#/components/schemas/DayCount"
+            },
+            "type": "array",
+            "title": "Activity"
+          },
+          "estimate_history": {
+            "items": {
+              "$ref": "#/components/schemas/EstimatePoint"
+            },
+            "type": "array",
+            "title": "Estimate History"
+          }
+        },
+        "type": "object",
+        "required": [
+          "total",
+          "learning",
+          "review",
+          "mastered",
+          "due_today",
+          "reviews_today",
+          "new_today",
+          "daily_goal",
+          "streak_days",
+          "activity",
+          "estimate_history"
+        ],
+        "title": "OverviewOut"
+      },
+      "PlacementResult": {
+        "properties": {
+          "estimate": {
+            "type": "integer",
+            "title": "Estimate"
+          },
+          "estimate_low": {
+            "type": "integer",
+            "title": "Estimate Low"
+          },
+          "estimate_high": {
+            "type": "integer",
+            "title": "Estimate High"
+          },
+          "level": {
+            "type": "string",
+            "enum": [
+              "beginner",
+              "elementary",
+              "intermediate",
+              "upper_intermediate",
+              "advanced"
+            ],
+            "title": "Level"
+          },
+          "reliable": {
+            "type": "boolean",
+            "title": "Reliable"
+          },
+          "false_alarm_rate": {
+            "type": "number",
+            "title": "False Alarm Rate"
+          },
+          "bands": {
+            "items": {
+              "$ref": "#/components/schemas/BandOut"
+            },
+            "type": "array",
+            "title": "Bands"
+          },
+          "known_words": {
+            "type": "integer",
+            "title": "Known Words"
+          },
+          "cards_added": {
+            "type": "integer",
+            "title": "Cards Added"
+          },
+          "finished_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Finished At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "estimate",
+          "estimate_low",
+          "estimate_high",
+          "level",
+          "reliable",
+          "false_alarm_rate",
+          "bands",
+          "known_words",
+          "cards_added",
+          "finished_at"
+        ],
+        "title": "PlacementResult"
+      },
+      "PlacementStartOut": {
+        "properties": {
+          "session_id": {
+            "type": "integer",
+            "title": "Session Id"
+          },
+          "guest_token": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Guest Token"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/Stage1ItemOut"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "session_id",
+          "guest_token",
+          "items"
+        ],
+        "title": "PlacementStartOut"
+      },
+      "PlacementStep": {
+        "properties": {
+          "stage": {
+            "type": "string",
+            "enum": [
+              "mc",
+              "done"
+            ],
+            "title": "Stage"
+          },
+          "false_alarm_note": {
+            "type": "boolean",
+            "title": "False Alarm Note"
+          },
+          "question": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/McQuestion"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "result": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/PlacementResult"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "stage",
+          "false_alarm_note"
+        ],
+        "title": "PlacementStep"
+      },
+      "QueueItem": {
+        "properties": {
+          "word": {
+            "$ref": "#/components/schemas/WordOut"
+          },
+          "card_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Card Id"
+          },
+          "is_new": {
+            "type": "boolean",
+            "title": "Is New"
+          },
+          "due": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Due"
+          },
+          "state": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "due",
+                  "mastered",
+                  "learning",
+                  "review"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "State"
+          },
+          "intervals": {
+            "$ref": "#/components/schemas/Intervals"
+          }
+        },
+        "type": "object",
+        "required": [
+          "word",
+          "card_id",
+          "is_new",
+          "due",
+          "state",
+          "intervals"
+        ],
+        "title": "QueueItem"
+      },
+      "QueueOut": {
+        "properties": {
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/QueueItem"
+            },
+            "type": "array",
+            "title": "Items"
+          },
+          "due_count": {
+            "type": "integer",
+            "title": "Due Count"
+          },
+          "new_count": {
+            "type": "integer",
+            "title": "New Count"
+          },
+          "new_today": {
+            "type": "integer",
+            "title": "New Today"
+          },
+          "daily_goal": {
+            "type": "integer",
+            "title": "Daily Goal"
+          }
+        },
+        "type": "object",
+        "required": [
+          "items",
+          "due_count",
+          "new_count",
+          "new_today",
+          "daily_goal"
+        ],
+        "title": "QueueOut"
       },
       "RegisterIn": {
         "properties": {
@@ -518,6 +1574,137 @@
           "password"
         ],
         "title": "RegisterIn"
+      },
+      "ReviewIn": {
+        "properties": {
+          "word_id": {
+            "type": "integer",
+            "title": "Word Id"
+          },
+          "rating": {
+            "type": "integer",
+            "maximum": 4.0,
+            "minimum": 1.0,
+            "title": "Rating"
+          },
+          "elapsed_ms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 3600000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Elapsed Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "word_id",
+          "rating"
+        ],
+        "title": "ReviewIn"
+      },
+      "ReviewMark": {
+        "properties": {
+          "at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "At"
+          },
+          "rating": {
+            "type": "integer",
+            "title": "Rating"
+          }
+        },
+        "type": "object",
+        "required": [
+          "at",
+          "rating"
+        ],
+        "title": "ReviewMark"
+      },
+      "ReviewOut": {
+        "properties": {
+          "card_id": {
+            "type": "integer",
+            "title": "Card Id"
+          },
+          "due": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Due"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "due",
+              "mastered",
+              "learning",
+              "review"
+            ],
+            "title": "State"
+          },
+          "stability": {
+            "type": "number",
+            "title": "Stability"
+          },
+          "mastered": {
+            "type": "boolean",
+            "title": "Mastered"
+          },
+          "newly_mastered": {
+            "type": "boolean",
+            "title": "Newly Mastered"
+          },
+          "requeue_in": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Requeue In"
+          },
+          "intervals": {
+            "$ref": "#/components/schemas/Intervals"
+          }
+        },
+        "type": "object",
+        "required": [
+          "card_id",
+          "due",
+          "state",
+          "stability",
+          "mastered",
+          "newly_mastered",
+          "requeue_in",
+          "intervals"
+        ],
+        "title": "ReviewOut"
+      },
+      "Stage1ItemOut": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "text": {
+            "type": "string",
+            "title": "Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "text"
+        ],
+        "title": "Stage1ItemOut"
       },
       "UserOut": {
         "properties": {
@@ -542,6 +1729,26 @@
             ],
             "title": "Theme"
           },
+          "study_bank": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "504",
+              "ngsl"
+            ],
+            "title": "Study Bank"
+          },
+          "study_lesson": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Study Lesson"
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -554,6 +1761,8 @@
           "username",
           "daily_goal",
           "theme",
+          "study_bank",
+          "study_lesson",
           "created_at"
         ],
         "title": "UserOut"

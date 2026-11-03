@@ -25,6 +25,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S0 | ✅ | Setup: skeleton, .gitignores, tools, skills |
 | S1 | ✅ | Data pipeline: words.json (3,000 words), 2,995 mp3s, 60 pseudowords |
 | S2 | ✅ | Backend core: models, migration, seed, auth, banks/words API, 17 tests |
+| S3 | ✅ | SRS + placement engines, study/placement/stats routes, 50 tests |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -56,10 +57,27 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - `uv run python -m app.export_openapi` → backend/openapi.json (committed, for S4's TS client).
 - Not done (by plan): "My words" bank (P1), study/placement routes (S3).
 
+### S3 notes
+- `fsrs` 6.3.2 with **no learning steps and no fuzz**: every rating schedules whole days, and
+  short-term repeats come from `requeue_in` (3–5 positions) in the `/study/review` response.
+  Again re-queues, and so does Hard until a Good/Easy follows the Again. The frontend just obeys.
+- API changes vs PLAN §3.5: `/study/review` takes `word_id` (new words get a card on their first
+  rating). `/placement/{id}/answers` takes Stage 1 as one batch, then **one** MC answer per call
+  (adaptive). Guests send `guest_token` in the body. `/me` has `study_bank`
+  (`auto|504|ngsl`) and `study_lesson` for S6 onboarding.
+- Migration `0002`: those two user columns plus `review_logs.stability/difficulty`.
+- "Today" = Tehran day (+03:30). The queue includes cards due before today's end.
+  `/stats/overview` returns 365 days of `activity` for the S8 heatmap.
+- `/stats/memory-field` also returns `curve` (library R against t/S) so S7 can draw decay curves
+  without the formula. Placement levels are codes (`beginner`…`advanced`); the frontend maps them
+  to Persian.
+
 ## Next session
-S3 — SRS + placement engines (PLAN.md Part 5, prompt "S3")
+S4 — Frontend foundation (PLAN.md Part 5, prompt "S4")
 
 ## Known issues / TODO
+- Some automatic meanings are malformed and now show up as MC options (e.g. «بص ری», «رقابت کن»).
+  S10 cleans the 504 words; NGSL needs a pass in data/curated/ if it bothers you.
 - Starlette warns that TestClient's `httpx` is deprecated in favour of `httpx2`; filtered in
   backend/pyproject.toml. Swap when FastAPI's docs do.
 - Shells started before the S0 PATH fix still find ImageMagick's ffmpeg 4.2.3. Restart the
