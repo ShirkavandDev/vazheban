@@ -1,0 +1,21 @@
+[
+  {"lemma": "abandon", "pos": "verb", "freq_rank": 4000,
+   "banks": [{"slug": "504", "lesson": 1, "position": 1}],
+   "fa_meanings": ["رها کردن", "ترک کردن"], "ipa": "/əˈbæn.dən/", "audio_url": "/audio/abandon.mp3",
+   "family": ["abandoned"]},
+  {"lemma": "keen", "pos": "adjective", "freq_rank": 6000,
+   "banks": [{"slug": "504", "lesson": 1, "position": 2}],
+   "fa_meanings": ["مشتاق"], "family": []},
+  {"lemma": "time", "pos": "noun", "freq_rank": 60,
+   "banks": [{"slug": "ngsl", "lesson": 1, "position": 2}, {"slug": "504", "lesson": 1, "position": 3}],
+   "fa_meanings": ["زمان", "وقت"], "en_definition": "Our own short definition.", "family": ["times"]},
+  {"lemma": "get", "pos": "verb", "freq_rank": 61,
+   "banks": [{"slug": "ngsl", "lesson": 1, "position": 1}],
+   "fa_meanings": ["گرفتن"], "family": ["gets", "got"]},
+  {"lemma": "jealous", "pos": "adjective", "freq_rank": 7000,
+   "banks": [{"slug": "504", "lesson": 2, "position": 1}],
+   "fa_meanings": ["حسود"], "family": []},
+  {"lemma": "suggest", "pos": "verb", "freq_rank": 900,
+   "banks": [{"slug": "ngsl", "lesson": 2, "position": 1}],
+   "fa_meanings": ["پیشنهاد کردن"], "family": ["suggested"]}
+]

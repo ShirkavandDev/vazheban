@@ -24,6 +24,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 |---|---|---|
 | S0 | ✅ | Setup: skeleton, .gitignores, tools, skills |
 | S1 | ✅ | Data pipeline: words.json (3,000 words), 2,995 mp3s, 60 pseudowords |
+| S2 | ✅ | Backend core: models, migration, seed, auth, banks/words API, 17 tests |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -44,10 +45,23 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - Decision: data/build/ (json + ~60 MB of mp3s) is committed, so the VPS needs no foreign downloads.
 - Repo-root pyproject.toml is the data pipeline's uv project (backend/ gets its own in S2).
 
+### S2 notes
+- backend/ is its own uv project. All §3.4 tables + Alembic `0001`; `uv run python -m app.seed`
+  migrates then upserts (3,000 words, 2 banks, 3,159 links); tests run on the real migration.
+- Routes have no `/api` prefix: nginx and the Next dev rewrite must strip it. Set `ROOT_PATH=/api`
+  in production so `/api/docs` works. Error `detail`s are codes (`username_taken`, …) for the
+  frontend to translate. operationIds are the function names (`login`, `bank_words`, …).
+- Login limit is in-memory (one uvicorn process). On the VPS run uvicorn with `--proxy-headers`
+  (and `--forwarded-allow-ips 127.0.0.1`) or every user shares nginx's IP.
+- `uv run python -m app.export_openapi` → backend/openapi.json (committed, for S4's TS client).
+- Not done (by plan): "My words" bank (P1), study/placement routes (S3).
+
 ## Next session
-S2 — Backend core (PLAN.md Part 5, prompt "S2")
+S3 — SRS + placement engines (PLAN.md Part 5, prompt "S3")
 
 ## Known issues / TODO
+- Starlette warns that TestClient's `httpx` is deprecated in favour of `httpx2`; filtered in
+  backend/pyproject.toml. Swap when FastAPI's docs do.
 - Shells started before the S0 PATH fix still find ImageMagick's ffmpeg 4.2.3. Restart the
   terminal and `claude`.
 - An old global node 17.4 was moved to %APPDATA%

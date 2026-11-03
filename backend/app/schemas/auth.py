@@ -1,0 +1,36 @@
+from datetime import datetime
+from typing import Literal
+
+from pydantic import BaseModel, ConfigDict, Field, field_validator
+
+Theme = Literal["system", "light", "dark"]
+
+
+class RegisterIn(BaseModel):
+    username: str = Field(pattern=r"^[A-Za-z0-9_.-]{3,32}$")
+    password: str = Field(min_length=8, max_length=128)
+
+    @field_validator("username")
+    @classmethod
+    def _lower(cls, v: str) -> str:
+        return v.lower()
+
+
+class LoginIn(BaseModel):
+    username: str = Field(max_length=32)
+    password: str = Field(max_length=128)
+
+
+class UserOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    username: str
+    daily_goal: int
+    theme: Theme
+    created_at: datetime
+
+
+class MePatch(BaseModel):
+    daily_goal: int | None = Field(default=None, ge=1, le=200)
+    theme: Theme | None = None
