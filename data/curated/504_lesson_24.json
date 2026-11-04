@@ -1,0 +1,183 @@
+[
+ {
+  "lemma": "fierce",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شدید",
+   "وحشی",
+   "درنده"
+  ],
+  "en_definition": "Angry and ready to attack; also very strong or intense.",
+  "example_en": "There is fierce competition for places at that university.",
+  "example_fa": "برای ورود به آن دانشگاه رقابت شدیدی وجود دارد.",
+  "family": [
+   "fiercely"
+  ]
+ },
+ {
+  "lemma": "detest",
+  "pos": "verb",
+  "fa_meanings": [
+   "متنفر بودن از",
+   "بیزار بودن از"
+  ],
+  "en_definition": "To hate something or someone very much.",
+  "example_en": "I detest waiting in long lines at the bank.",
+  "example_fa": "از ایستادن در صف‌های طولانی بانک متنفرم.",
+  "family": [
+   "detestable"
+  ]
+ },
+ {
+  "lemma": "sneer",
+  "pos": "verb",
+  "fa_meanings": [
+   "پوزخند زدن",
+   "مسخره کردن",
+   "پوزخند"
+  ],
+  "en_definition": "To smile or speak in an unkind way that shows you think someone is not good enough.",
+  "example_en": "He sneered at my old phone.",
+  "example_fa": "به گوشی قدیمی‌ام پوزخند زد.",
+  "family": [
+   "sneering"
+  ]
+ },
+ {
+  "lemma": "scowl",
+  "pos": "noun",
+  "fa_meanings": [
+   "اخم",
+   "اخم کردن",
+   "ترش‌رویی"
+  ],
+  "en_definition": "An angry look on your face; also to look at someone angrily.",
+  "example_en": "The waiter answered with a scowl.",
+  "example_fa": "پیشخدمت با اخم جواب داد.",
+  "family": [
+   "scowling"
+  ]
+ },
+ {
+  "lemma": "encourage",
+  "pos": "verb",
+  "fa_meanings": [
+   "تشویق کردن",
+   "دلگرم کردن",
+   "ترغیب کردن"
+  ],
+  "en_definition": "To give someone confidence or support to do something.",
+  "example_en": "My teacher encouraged me to enter the writing competition.",
+  "example_fa": "معلمم مرا تشویق کرد در مسابقه‌ی نویسندگی شرکت کنم.",
+  "family": [
+   "encouragement",
+   "discourage"
+  ]
+ },
+ {
+  "lemma": "consider",
+  "pos": "verb",
+  "fa_meanings": [
+   "در نظر گرفتن",
+   "فکر کردن درباره‌ی",
+   "به حساب آوردن"
+  ],
+  "en_definition": "To think carefully about something; also to have an opinion about someone or something.",
+  "example_en": "We are considering moving to a smaller apartment.",
+  "example_fa": "داریم به نقل‌مکان به یک آپارتمان کوچک‌تر فکر می‌کنیم.",
+  "family": [
+   "consideration",
+   "considerate"
+  ]
+ },
+ {
+  "lemma": "vermin",
+  "pos": "noun",
+  "fa_meanings": [
+   "جانوران موذی",
+   "آفت",
+   "آدم‌های پست"
+  ],
+  "en_definition": "Small animals or insects, such as rats, that damage crops or carry disease.",
+  "example_en": "The farmer keeps a cat to protect the grain from vermin.",
+  "example_fa": "کشاورز گربه نگه می‌دارد تا غلات را از جانوران موذی حفظ کند.",
+  "family": []
+ },
+ {
+  "lemma": "wail",
+  "pos": "verb",
+  "fa_meanings": [
+   "شیون کردن",
+   "ناله کردن",
+   "زار زدن"
+  ],
+  "en_definition": "To make a long, high cry because you are sad or in pain.",
+  "example_en": "The baby wailed all night because of a toothache.",
+  "example_fa": "بچه تمام شب از دندان‌درد زار زد.",
+  "family": [
+   "wailing"
+  ]
+ },
+ {
+  "lemma": "symbol",
+  "pos": "noun",
+  "fa_meanings": [
+   "نماد",
+   "نشانه",
+   "علامت"
+  ],
+  "en_definition": "A sign, picture or object that represents an idea.",
+  "example_en": "The dove is a symbol of peace.",
+  "example_fa": "کبوتر نماد صلح است.",
+  "family": [
+   "symbolic",
+   "symbolize"
+  ]
+ },
+ {
+  "lemma": "authority",
+  "pos": "noun",
+  "fa_meanings": [
+   "اختیار",
+   "قدرت",
+   "مقامات"
+  ],
+  "en_definition": "The power to make decisions or give orders; also the people or organizations with that power.",
+  "example_en": "Only the manager has the authority to give refunds.",
+  "example_fa": "فقط مدیر اختیار پس دادن پول را دارد.",
+  "family": [
+   "authorities",
+   "authorize"
+  ]
+ },
+ {
+  "lemma": "neutral",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌طرف",
+   "خنثی",
+   "ملایم"
+  ],
+  "en_definition": "Not supporting either side; also (of colors) not strong or bright.",
+  "example_en": "I stayed neutral when my two friends argued.",
+  "example_fa": "وقتی دو دوستم بحثشان شد، بی‌طرف ماندم.",
+  "family": [
+   "neutrality"
+  ]
+ },
+ {
+  "lemma": "trifle",
+  "pos": "noun",
+  "fa_meanings": [
+   "چیز جزئی",
+   "ناچیز",
+   "کمی"
+  ],
+  "en_definition": "Something small and unimportant; \"a trifle\" also means \"a little\".",
+  "example_en": "Don't get angry over such a trifle.",
+  "example_fa": "سر چنین چیز کوچکی عصبانی نشو.",
+  "family": [
+   "trifling"
+  ]
+ }
+]

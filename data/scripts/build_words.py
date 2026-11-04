@@ -45,6 +45,18 @@ def read_banks() -> tuple[dict[str, list[Bank]], dict[str, list[str]]]:
     return banks, forms
 
 
+CURATED_FIELDS = ("pos", "fa_meanings", "en_definition", "example_en", "example_fa", "family")
+
+
+def curated() -> dict[str, dict]:
+    """{lemma: fields} from data/curated/504_lesson_XX.json; these override the automatic ones."""
+    out = {}
+    for f in sorted((fetch.DATA / "curated").glob("504_lesson_*.json")):
+        for e in json.loads(f.read_text("utf-8")):
+            out[e["lemma"]] = {k: e[k] for k in CURATED_FIELDS if k in e}
+    return out
+
+
 POS = "Noun|Verb|Adjective|Adverb|Pronoun|Preposition|Conjunction|Determiner|Interjection|Numeral|Article"
 
 
@@ -76,25 +88,26 @@ def main() -> None:
     lookup = Lookup(fetch.E2P)
     fa = {w: m for w in banks if (m := lookup.meanings(w))}  # no meaning → validate.py lists it
     wiki = fetch.wiktionary(sorted(fa))
+    cur = curated()
     words = []
     for i, lemma in enumerate(sorted(fa, key=lambda w: rank.get(w, 10**6))):
         if i % 250 == 0:
             print(f"audio {i}/{len(fa)} {lemma}", flush=True)
         fields, files = wiki_fields(wiki[lemma])
+        fields |= {"fa_meanings": fa[lemma], "family": [x for x in forms.get(lemma, []) if x != lemma]}
         words.append(Word(
-            lemma=lemma, banks=banks[lemma], fa_meanings=fa[lemma],
+            lemma=lemma, banks=banks[lemma],
             # shortcut: not in wordfreq's top 100k → rank 100001, fine while bands stop at 10k
             freq_rank=rank.get(lemma, 100_001),
             audio_url=fetch.audio(lemma, files),
-            family=[x for x in forms.get(lemma, []) if x != lemma],
-            **fields).model_dump(exclude_none=True))
+            **fields | cur.get(lemma, {})).model_dump(exclude_none=True))
     fetch.BUILD.mkdir(exist_ok=True)
     (fetch.BUILD / "words.json").write_text(json.dumps(words, ensure_ascii=False, indent=1), "utf-8")
     used = {w["audio_url"].rsplit("/", 1)[1] for w in words if "audio_url" in w}
     for mp3 in fetch.AUDIO.glob("*.mp3"):
         if mp3.name not in used:  # e.g. a word added to exclude.txt
             mp3.unlink()
-    print(f"words.json: {len(words)} words")
+    print(f"words.json: {len(words)} words ({len(cur)} curated)")
     make_pseudowords.main(set(banks))
     print("pseudowords.json: done")
 

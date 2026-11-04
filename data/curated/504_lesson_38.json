@@ -1,0 +1,182 @@
+[
+ {
+  "lemma": "biography",
+  "pos": "noun",
+  "fa_meanings": [
+   "زندگی‌نامه",
+   "شرح حال"
+  ],
+  "en_definition": "The story of a person's life written by someone else.",
+  "example_en": "I'm reading a biography of Einstein.",
+  "example_fa": "دارم زندگی‌نامه‌ی اینشتین را می‌خوانم.",
+  "family": [
+   "biographer",
+   "autobiography"
+  ]
+ },
+ {
+  "lemma": "drench",
+  "pos": "verb",
+  "fa_meanings": [
+   "خیس کردن",
+   "خیس آب کردن"
+  ],
+  "en_definition": "To make someone or something completely wet.",
+  "example_en": "We were drenched by the sudden rain.",
+  "example_fa": "باران ناگهانی حسابی خیسمان کرد.",
+  "family": [
+   "drenched"
+  ]
+ },
+ {
+  "lemma": "swarm",
+  "pos": "noun",
+  "fa_meanings": [
+   "دسته",
+   "ازدحام",
+   "هجوم آوردن"
+  ],
+  "en_definition": "A large group of insects flying together; also (as a verb) to move somewhere in a big crowd.",
+  "example_en": "A swarm of bees came out of the old tree.",
+  "example_fa": "دسته‌ای زنبور از درخت کهنه بیرون آمد.",
+  "family": [
+   "swarming"
+  ]
+ },
+ {
+  "lemma": "wobble",
+  "pos": "verb",
+  "fa_meanings": [
+   "لق زدن",
+   "تلوتلو خوردن",
+   "لرزیدن"
+  ],
+  "en_definition": "To move a little from side to side in a way that is not steady.",
+  "example_en": "This table wobbles; put some paper under one leg.",
+  "example_fa": "این میز لق می‌زند؛ یک تکه کاغذ زیر یکی از پایه‌هایش بگذار.",
+  "family": [
+   "wobbly"
+  ]
+ },
+ {
+  "lemma": "tumult",
+  "pos": "noun",
+  "fa_meanings": [
+   "هیاهو",
+   "غوغا",
+   "آشوب"
+  ],
+  "en_definition": "A lot of loud noise and confusion from a crowd.",
+  "example_en": "We couldn't hear the speaker over the tumult of the crowd.",
+  "example_fa": "در هیاهوی جمعیت، صدای سخنران را نمی‌شنیدیم.",
+  "family": [
+   "tumultuous"
+  ]
+ },
+ {
+  "lemma": "kneel",
+  "pos": "verb",
+  "fa_meanings": [
+   "زانو زدن"
+  ],
+  "en_definition": "To go down on your knees.",
+  "example_en": "She knelt down to tie her son's shoes.",
+  "example_fa": "زانو زد تا بند کفش پسرش را ببندد.",
+  "family": [
+   "knelt",
+   "kneeling"
+  ]
+ },
+ {
+  "lemma": "dejected",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دلسرد",
+   "افسرده",
+   "ناامید"
+  ],
+  "en_definition": "Sad and disappointed.",
+  "example_en": "The players looked dejected after losing the final.",
+  "example_fa": "بازیکنان بعد از باختن فینال دلسرد به نظر می‌رسیدند.",
+  "family": [
+   "dejection"
+  ]
+ },
+ {
+  "lemma": "obedient",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مطیع",
+   "فرمان‌بردار",
+   "حرف‌گوش‌کن"
+  ],
+  "en_definition": "Doing what you are told to do.",
+  "example_en": "Our dog is very obedient; it sits when we tell it to.",
+  "example_fa": "سگمان خیلی حرف‌گوش‌کن است؛ هر وقت بگوییم می‌نشیند.",
+  "family": [
+   "obey",
+   "obedience",
+   "disobedient"
+  ]
+ },
+ {
+  "lemma": "recede",
+  "pos": "verb",
+  "fa_meanings": [
+   "عقب نشستن",
+   "فروکش کردن",
+   "کم‌پشت شدن (مو)"
+  ],
+  "en_definition": "To move back or away; also (of hair) to stop growing at the front of the head.",
+  "example_en": "After the storm, the water slowly receded from the streets.",
+  "example_fa": "بعد از طوفان، آب کم‌کم از خیابان‌ها عقب نشست.",
+  "family": [
+   "receding",
+   "recession"
+  ]
+ },
+ {
+  "lemma": "tyrant",
+  "pos": "noun",
+  "fa_meanings": [
+   "ستمگر",
+   "مستبد",
+   "خودکامه"
+  ],
+  "en_definition": "A ruler who uses power in a cruel and unfair way.",
+  "example_en": "In the story, the people finally rose up against the tyrant.",
+  "example_fa": "در داستان، مردم سرانجام علیه آن حاکم ستمگر قیام کردند.",
+  "family": [
+   "tyranny",
+   "tyrannical"
+  ]
+ },
+ {
+  "lemma": "charity",
+  "pos": "noun",
+  "fa_meanings": [
+   "خیریه",
+   "نیکوکاری",
+   "صدقه"
+  ],
+  "en_definition": "An organization that helps people in need; also giving money or help to them.",
+  "example_en": "We gave our old clothes to a charity.",
+  "example_fa": "لباس‌های کهنه‌مان را به یک مؤسسه‌ی خیریه دادیم.",
+  "family": [
+   "charitable"
+  ]
+ },
+ {
+  "lemma": "verdict",
+  "pos": "noun",
+  "fa_meanings": [
+   "حکم",
+   "رأی دادگاه",
+   "نظر"
+  ],
+  "en_definition": "The official decision of a court; also an opinion after thinking about something.",
+  "example_en": "The court will announce its verdict tomorrow.",
+  "example_fa": "دادگاه فردا حکمش را اعلام می‌کند.",
+  "family": []
+ }
+]

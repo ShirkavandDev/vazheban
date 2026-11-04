@@ -1,0 +1,187 @@
+[
+ {
+  "lemma": "commuter",
+  "pos": "noun",
+  "fa_meanings": [
+   "رفت‌وآمدکننده‌ی روزانه",
+   "مسافر هرروزه"
+  ],
+  "en_definition": "A person who travels some distance to work or school every day.",
+  "example_en": "The early train is full of commuters going to Tehran.",
+  "example_fa": "قطار صبح زود پر از کسانی است که هر روز برای کار به تهران رفت‌وآمد می‌کنند.",
+  "family": [
+   "commute"
+  ]
+ },
+ {
+  "lemma": "confine",
+  "pos": "verb",
+  "fa_meanings": [
+   "محدود کردن",
+   "محبوس کردن",
+   "حبس کردن"
+  ],
+  "en_definition": "To keep something within limits; also to keep someone in a closed place.",
+  "example_en": "Please confine your talk to ten minutes.",
+  "example_fa": "لطفاً صحبتتان را به ده دقیقه محدود کنید.",
+  "family": [
+   "confined",
+   "confinement"
+  ]
+ },
+ {
+  "lemma": "idle",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بیکار",
+   "تنبل",
+   "بی‌استفاده"
+  ],
+  "en_definition": "Not working or not being used; also lazy.",
+  "example_en": "I hate being idle; I always need something to do.",
+  "example_fa": "از بیکار بودن متنفرم؛ همیشه باید سرم به کاری گرم باشد.",
+  "family": [
+   "idleness",
+   "idly"
+  ]
+ },
+ {
+  "lemma": "idol",
+  "pos": "noun",
+  "fa_meanings": [
+   "بت",
+   "الگو",
+   "محبوب"
+  ],
+  "en_definition": "A famous person whom people love and admire; also a statue that people worship.",
+  "example_en": "The young singer is the idol of many teenagers.",
+  "example_fa": "این خواننده‌ی جوان بت بسیاری از نوجوان‌هاست.",
+  "family": [
+   "idolize"
+  ]
+ },
+ {
+  "lemma": "jest",
+  "pos": "noun",
+  "fa_meanings": [
+   "شوخی",
+   "مزاح",
+   "شوخی کردن"
+  ],
+  "en_definition": "Something said to be funny, not serious.",
+  "example_en": "I said it in jest, but she took it seriously.",
+  "example_fa": "آن را به شوخی گفتم، اما او جدی گرفت.",
+  "family": [
+   "jester"
+  ]
+ },
+ {
+  "lemma": "patriotic",
+  "pos": "adjective",
+  "fa_meanings": [
+   "میهن‌پرست",
+   "وطن‌دوست",
+   "میهنی"
+  ],
+  "en_definition": "Loving your country and feeling proud of it.",
+  "example_en": "The crowd sang patriotic songs before the match.",
+  "example_fa": "جمعیت قبل از بازی سرودهای میهنی خواندند.",
+  "family": [
+   "patriot",
+   "patriotism"
+  ]
+ },
+ {
+  "lemma": "dispute",
+  "pos": "noun",
+  "fa_meanings": [
+   "اختلاف",
+   "مشاجره",
+   "مناقشه"
+  ],
+  "en_definition": "A serious disagreement or argument.",
+  "example_en": "The neighbors had a dispute about the noise from the party.",
+  "example_fa": "همسایه‌ها سر سروصدای مهمانی با هم اختلاف پیدا کردند.",
+  "family": [
+   "disputed"
+  ]
+ },
+ {
+  "lemma": "valor",
+  "pos": "noun",
+  "fa_meanings": [
+   "دلاوری",
+   "شجاعت",
+   "رشادت"
+  ],
+  "en_definition": "Great bravery, especially in war.",
+  "example_en": "The soldier received a medal for his valor.",
+  "example_fa": "آن سرباز به‌خاطر دلاوری‌اش مدال گرفت.",
+  "family": [
+   "valiant",
+   "valour"
+  ]
+ },
+ {
+  "lemma": "lunatic",
+  "pos": "noun",
+  "fa_meanings": [
+   "دیوانه",
+   "مجنون",
+   "آدم بی‌عقل"
+  ],
+  "en_definition": "A person who behaves in a crazy or dangerous way.",
+  "example_en": "Some lunatic was driving at 200 kilometers an hour on the highway.",
+  "example_fa": "یک دیوانه با سرعت دویست کیلومتر در ساعت در بزرگراه رانندگی می‌کرد.",
+  "family": [
+   "lunacy"
+  ]
+ },
+ {
+  "lemma": "vein",
+  "pos": "noun",
+  "fa_meanings": [
+   "رگ",
+   "سیاهرگ",
+   "حال‌وهوا"
+  ],
+  "en_definition": "A tube in the body that carries blood to the heart; also a style or mood.",
+  "example_en": "The nurse found a vein in my arm and took some blood.",
+  "example_fa": "پرستار رگی در بازویم پیدا کرد و کمی خون گرفت.",
+  "family": [
+   "veins"
+  ]
+ },
+ {
+  "lemma": "uneventful",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌حادثه",
+   "آرام",
+   "یکنواخت"
+  ],
+  "en_definition": "With nothing exciting or unusual happening.",
+  "example_en": "The flight was long but uneventful.",
+  "example_fa": "پرواز طولانی بود، اما بی‌حادثه گذشت.",
+  "family": [
+   "event",
+   "eventful"
+  ]
+ },
+ {
+  "lemma": "fertile",
+  "pos": "adjective",
+  "fa_meanings": [
+   "حاصلخیز",
+   "بارور",
+   "پربار"
+  ],
+  "en_definition": "(Of land) good for growing plants; (of people or animals) able to have babies.",
+  "example_en": "The land near the river is very fertile.",
+  "example_fa": "زمین‌های کنار رودخانه خیلی حاصلخیزند.",
+  "family": [
+   "fertility",
+   "fertilizer"
+  ]
+ }
+]

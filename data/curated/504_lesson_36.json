@@ -1,0 +1,178 @@
+[
+ {
+  "lemma": "prompt",
+  "pos": "adjective",
+  "fa_meanings": [
+   "سریع",
+   "فوری",
+   "به‌موقع"
+  ],
+  "en_definition": "Done quickly or without delay.",
+  "example_en": "Thank you for your prompt reply.",
+  "example_fa": "از پاسخ سریعتان متشکرم.",
+  "family": [
+   "promptly"
+  ]
+ },
+ {
+  "lemma": "hasty",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عجولانه",
+   "شتاب‌زده"
+  ],
+  "en_definition": "Done too quickly, often without enough thought.",
+  "example_en": "We had a hasty breakfast because we were late.",
+  "example_fa": "چون دیرمان شده بود، صبحانه را با عجله خوردیم.",
+  "family": [
+   "haste",
+   "hastily"
+  ]
+ },
+ {
+  "lemma": "scorch",
+  "pos": "verb",
+  "fa_meanings": [
+   "سوزاندن",
+   "سطحی سوختن",
+   "سوختگی"
+  ],
+  "en_definition": "To burn the surface of something slightly.",
+  "example_en": "I scorched my shirt with the iron.",
+  "example_fa": "پیراهنم را با اتو سوزاندم.",
+  "family": [
+   "scorching"
+  ]
+ },
+ {
+  "lemma": "tempest",
+  "pos": "noun",
+  "fa_meanings": [
+   "طوفان",
+   "تندباد"
+  ],
+  "en_definition": "A very strong storm.",
+  "example_en": "The small boat was lost in the tempest.",
+  "example_fa": "قایق کوچک در طوفان گم شد.",
+  "family": [
+   "tempestuous"
+  ]
+ },
+ {
+  "lemma": "soothe",
+  "pos": "verb",
+  "fa_meanings": [
+   "آرام کردن",
+   "تسکین دادن"
+  ],
+  "en_definition": "To make someone calm; also to make pain less.",
+  "example_en": "The mother sang to soothe her crying baby.",
+  "example_fa": "مادر برای آرام کردن بچه‌ی گریانش آواز خواند.",
+  "family": [
+   "soothing"
+  ]
+ },
+ {
+  "lemma": "sympathetic",
+  "pos": "adjective",
+  "fa_meanings": [
+   "همدل",
+   "دلسوز",
+   "موافق"
+  ],
+  "en_definition": "Showing that you understand and care about someone's problems.",
+  "example_en": "My boss was very sympathetic when my father was ill.",
+  "example_fa": "وقتی پدرم بیمار بود، رئیسم خیلی همدلی نشان داد.",
+  "family": [
+   "sympathy",
+   "sympathize"
+  ]
+ },
+ {
+  "lemma": "redeem",
+  "pos": "verb",
+  "fa_meanings": [
+   "جبران کردن",
+   "بازخرید کردن",
+   "استفاده کردن از کوپن"
+  ],
+  "en_definition": "To make up for something bad; also to exchange a coupon for goods or money.",
+  "example_en": "You can redeem this coupon at any of our shops.",
+  "example_fa": "می‌توانید از این کوپن در هر کدام از فروشگاه‌های ما استفاده کنید.",
+  "family": [
+   "redemption"
+  ]
+ },
+ {
+  "lemma": "resume",
+  "pos": "verb",
+  "fa_meanings": [
+   "از سر گرفتن",
+   "دوباره شروع کردن"
+  ],
+  "en_definition": "To start again after a pause.",
+  "example_en": "The game resumed after the rain stopped.",
+  "example_fa": "بعد از قطع شدن باران، بازی از سر گرفته شد.",
+  "family": [
+   "resumption"
+  ]
+ },
+ {
+  "lemma": "harmony",
+  "pos": "noun",
+  "fa_meanings": [
+   "هماهنگی",
+   "سازگاری",
+   "هم‌نوایی"
+  ],
+  "en_definition": "A peaceful situation where people agree; also musical notes that sound good together.",
+  "example_en": "The two families live next door in perfect harmony.",
+  "example_fa": "دو خانواده در کمال صلح و صفا کنار هم زندگی می‌کنند.",
+  "family": [
+   "harmonious"
+  ]
+ },
+ {
+  "lemma": "refrain",
+  "pos": "verb",
+  "fa_meanings": [
+   "خودداری کردن",
+   "پرهیز کردن",
+   "ترجیع‌بند"
+  ],
+  "en_definition": "To stop yourself from doing something; also (as a noun) the part of a song that repeats.",
+  "example_en": "Please refrain from smoking in the car.",
+  "example_fa": "لطفاً در ماشین از کشیدن سیگار خودداری کنید.",
+  "family": []
+ },
+ {
+  "lemma": "illegal",
+  "pos": "adjective",
+  "fa_meanings": [
+   "غیرقانونی",
+   "ممنوع"
+  ],
+  "en_definition": "Not allowed by law.",
+  "example_en": "It's illegal to park in front of a hospital entrance.",
+  "example_fa": "پارک کردن جلوی ورودی بیمارستان غیرقانونی است.",
+  "family": [
+   "legal",
+   "illegally"
+  ]
+ },
+ {
+  "lemma": "narcotic",
+  "pos": "noun",
+  "fa_meanings": [
+   "مواد مخدر",
+   "مخدر",
+   "خواب‌آور"
+  ],
+  "en_definition": "A strong drug that affects the mind and is often illegal; also a medicine that causes sleep.",
+  "example_en": "The police found narcotics hidden in the truck.",
+  "example_fa": "پلیس مواد مخدر پنهان‌شده در کامیون را پیدا کرد.",
+  "family": [
+   "narcotics"
+  ]
+ }
+]

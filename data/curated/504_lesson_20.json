@@ -1,0 +1,185 @@
+[
+ {
+  "lemma": "emerge",
+  "pos": "verb",
+  "fa_meanings": [
+   "بیرون آمدن",
+   "پدیدار شدن",
+   "معلوم شدن"
+  ],
+  "en_definition": "To come out from somewhere and be seen; also to become known.",
+  "example_en": "The sun emerged from behind the clouds.",
+  "example_fa": "خورشید از پشت ابرها بیرون آمد.",
+  "family": [
+   "emergence"
+  ]
+ },
+ {
+  "lemma": "jagged",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دندانه‌دار",
+   "ناهموار",
+   "تیز و ناصاف"
+  ],
+  "en_definition": "With rough, sharp points along the edge.",
+  "example_en": "Be careful, the broken glass has jagged edges.",
+  "example_fa": "مراقب باش، لبه‌های شیشه‌ی شکسته تیز و ناصاف است.",
+  "family": []
+ },
+ {
+  "lemma": "linger",
+  "pos": "verb",
+  "fa_meanings": [
+   "ماندن",
+   "باقی ماندن",
+   "دست‌دست کردن"
+  ],
+  "en_definition": "To stay somewhere longer than usual or expected.",
+  "example_en": "The smell of fried onions lingered in the kitchen all day.",
+  "example_fa": "بوی پیاز داغ تمام روز در آشپزخانه ماند.",
+  "family": [
+   "lingering"
+  ]
+ },
+ {
+  "lemma": "ambush",
+  "pos": "verb",
+  "fa_meanings": [
+   "کمین کردن",
+   "کمین",
+   "غافلگیر کردن"
+  ],
+  "en_definition": "To hide and then attack or surprise someone; also a surprise attack.",
+  "example_en": "The kids hid behind the sofa to ambush their dad with water guns.",
+  "example_fa": "بچه‌ها پشت مبل قایم شدند تا با تفنگ آب‌پاش پدرشان را غافلگیر کنند.",
+  "family": [
+   "ambushed"
+  ]
+ },
+ {
+  "lemma": "crafty",
+  "pos": "adjective",
+  "fa_meanings": [
+   "حیله‌گر",
+   "زیرک",
+   "مکار"
+  ],
+  "en_definition": "Clever at getting what you want, often by tricking people.",
+  "example_en": "The crafty fox found a way into the chicken coop.",
+  "example_fa": "روباه حیله‌گر راهی به داخل مرغدانی پیدا کرد.",
+  "family": [
+   "craftily"
+  ]
+ },
+ {
+  "lemma": "defiant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "سرکش",
+   "نافرمان",
+   "لجباز"
+  ],
+  "en_definition": "Openly refusing to obey someone.",
+  "example_en": "The defiant child refused to eat his vegetables.",
+  "example_fa": "بچه‌ی لجباز حاضر نشد سبزیجاتش را بخورد.",
+  "family": [
+   "defiance",
+   "defy"
+  ]
+ },
+ {
+  "lemma": "vigor",
+  "pos": "noun",
+  "fa_meanings": [
+   "نیرو",
+   "توان",
+   "شور و نشاط"
+  ],
+  "en_definition": "Physical or mental energy and strength.",
+  "example_en": "At eighty, my grandfather still works in his garden with great vigor.",
+  "example_fa": "پدربزرگم در هشتادسالگی هنوز با انرژی زیادی در باغچه‌اش کار می‌کند.",
+  "family": [
+   "vigorous",
+   "vigorously",
+   "vigour"
+  ]
+ },
+ {
+  "lemma": "perish",
+  "pos": "verb",
+  "fa_meanings": [
+   "از بین رفتن",
+   "هلاک شدن",
+   "فاسد شدن"
+  ],
+  "en_definition": "To die, especially in an accident or disaster; also (of food) to go bad.",
+  "example_en": "Many animals perished in the forest fire.",
+  "example_fa": "حیوانات زیادی در آتش‌سوزی جنگل از بین رفتند.",
+  "family": [
+   "perishable"
+  ]
+ },
+ {
+  "lemma": "fragile",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شکستنی",
+   "شکننده",
+   "ظریف"
+  ],
+  "en_definition": "Easily broken or damaged.",
+  "example_en": "Be careful with that box; it has fragile glasses inside.",
+  "example_fa": "مراقب آن جعبه باش؛ داخلش لیوان‌های شکستنی هست.",
+  "family": [
+   "fragility"
+  ]
+ },
+ {
+  "lemma": "captive",
+  "pos": "noun",
+  "fa_meanings": [
+   "اسیر",
+   "زندانی",
+   "در بند"
+  ],
+  "en_definition": "A person or animal that is kept somewhere and cannot escape.",
+  "example_en": "The captives were released after two weeks.",
+  "example_fa": "اسیران بعد از دو هفته آزاد شدند.",
+  "family": [
+   "captivity",
+   "capture"
+  ]
+ },
+ {
+  "lemma": "prosper",
+  "pos": "verb",
+  "fa_meanings": [
+   "رونق گرفتن",
+   "موفق شدن",
+   "کامیاب شدن"
+  ],
+  "en_definition": "To be successful, especially by making money.",
+  "example_en": "Since the new road opened, the village shops have prospered.",
+  "example_fa": "از وقتی جاده‌ی جدید باز شده، مغازه‌های روستا رونق گرفته‌اند.",
+  "family": [
+   "prosperity",
+   "prosperous"
+  ]
+ },
+ {
+  "lemma": "devour",
+  "pos": "verb",
+  "fa_meanings": [
+   "بلعیدن",
+   "با ولع خوردن",
+   "با اشتیاق خواندن"
+  ],
+  "en_definition": "To eat something quickly because you are very hungry; also to read something eagerly.",
+  "example_en": "The hungry boys devoured the whole pizza in five minutes.",
+  "example_fa": "پسرهای گرسنه کل پیتزا را در پنج دقیقه بلعیدند.",
+  "family": [
+   "devoured"
+  ]
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "lemma": "reptile",
+  "pos": "noun",
+  "fa_meanings": [
+   "خزنده",
+   "جانور خزنده"
+  ],
+  "en_definition": "A cold-blooded animal with dry skin, such as a snake or lizard.",
+  "example_en": "Snakes, lizards and turtles are all reptiles.",
+  "example_fa": "مار، مارمولک و لاک‌پشت همه خزنده هستند.",
+  "family": [
+   "reptiles"
+  ]
+ },
+ {
+  "lemma": "rarely",
+  "pos": "adverb",
+  "fa_meanings": [
+   "به‌ندرت",
+   "کم",
+   "گاه‌گاه"
+  ],
+  "en_definition": "Not often.",
+  "example_en": "My brother rarely calls, but he always remembers my birthday.",
+  "example_fa": "برادرم به‌ندرت زنگ می‌زند، اما همیشه تولدم را یادش است.",
+  "family": [
+   "rare",
+   "rarity"
+  ]
+ },
+ {
+  "lemma": "forbid",
+  "pos": "verb",
+  "fa_meanings": [
+   "ممنوع کردن",
+   "منع کردن",
+   "اجازه ندادن"
+  ],
+  "en_definition": "To say that someone must not do something.",
+  "example_en": "My parents forbade me to go out after ten.",
+  "example_fa": "پدر و مادرم اجازه ندادند بعد از ساعت ده بیرون بروم.",
+  "family": [
+   "forbade",
+   "forbidden"
+  ]
+ },
+ {
+  "lemma": "logical",
+  "pos": "adjective",
+  "fa_meanings": [
+   "منطقی",
+   "معقول"
+  ],
+  "en_definition": "Sensible and based on clear reasons.",
+  "example_en": "It's logical to buy a bigger car now that we have three kids.",
+  "example_fa": "حالا که سه بچه داریم، خریدن ماشین بزرگ‌تر منطقی است.",
+  "family": [
+   "logic",
+   "logically",
+   "illogical"
+  ]
+ },
+ {
+  "lemma": "exhibit",
+  "pos": "verb",
+  "fa_meanings": [
+   "به نمایش گذاشتن",
+   "نمایش دادن",
+   "نشان دادن"
+  ],
+  "en_definition": "To show something in public, for example in a museum; also to show a feeling or quality.",
+  "example_en": "The museum is exhibiting old carpets from Kashan.",
+  "example_fa": "موزه فرش‌های قدیمی کاشان را به نمایش گذاشته است.",
+  "family": [
+   "exhibition"
+  ]
+ },
+ {
+  "lemma": "proceed",
+  "pos": "verb",
+  "fa_meanings": [
+   "ادامه دادن",
+   "پیش رفتن",
+   "رفتن"
+  ],
+  "en_definition": "To continue doing something; also to go in a particular direction.",
+  "example_en": "Passengers for the flight to Mashhad should proceed to gate 4.",
+  "example_fa": "مسافران پرواز مشهد لطفاً به گیت ۴ بروند.",
+  "family": [
+   "procedure",
+   "process"
+  ]
+ },
+ {
+  "lemma": "precaution",
+  "pos": "noun",
+  "fa_meanings": [
+   "احتیاط",
+   "اقدام احتیاطی",
+   "پیشگیری"
+  ],
+  "en_definition": "Something you do to stop something bad from happening.",
+  "example_en": "As a precaution, take an umbrella with you.",
+  "example_fa": "برای احتیاط، چتر همراهت ببر.",
+  "family": [
+   "precautionary"
+  ]
+ },
+ {
+  "lemma": "extract",
+  "pos": "verb",
+  "fa_meanings": [
+   "بیرون کشیدن",
+   "استخراج کردن",
+   "عصاره"
+  ],
+  "en_definition": "To take or pull something out, often with effort.",
+  "example_en": "The dentist extracted my bad tooth in a few minutes.",
+  "example_fa": "دندان‌پزشک دندان خرابم را در چند دقیقه کشید.",
+  "family": [
+   "extraction"
+  ]
+ },
+ {
+  "lemma": "prior",
+  "pos": "adjective",
+  "fa_meanings": [
+   "قبلی",
+   "پیشین",
+   "قبل از"
+  ],
+  "en_definition": "Happening or existing before something else.",
+  "example_en": "No prior experience is needed for this job.",
+  "example_fa": "برای این کار به تجربه‌ی قبلی نیازی نیست.",
+  "family": [
+   "priority"
+  ]
+ },
+ {
+  "lemma": "embrace",
+  "pos": "verb",
+  "fa_meanings": [
+   "در آغوش گرفتن",
+   "پذیرفتن",
+   "دربر گرفتن"
+  ],
+  "en_definition": "To hold someone in your arms; also to accept an idea or change happily.",
+  "example_en": "She embraced her son at the airport.",
+  "example_fa": "پسرش را در فرودگاه در آغوش گرفت.",
+  "family": [
+   "embraced"
+  ]
+ },
+ {
+  "lemma": "valiant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دلیر",
+   "شجاع",
+   "دلاورانه"
+  ],
+  "en_definition": "Very brave.",
+  "example_en": "Despite a valiant effort, our team lost in the last minute.",
+  "example_fa": "با وجود تلاشی دلاورانه، تیم ما در دقیقه‌ی آخر باخت.",
+  "family": [
+   "valiantly",
+   "valor"
+  ]
+ },
+ {
+  "lemma": "partial",
+  "pos": "adjective",
+  "fa_meanings": [
+   "جزئی",
+   "ناقص",
+   "طرفدار"
+  ],
+  "en_definition": "Not complete; also unfairly supporting one side.",
+  "example_en": "We only got a partial refund for the cancelled concert.",
+  "example_fa": "برای کنسرت لغوشده فقط بخشی از پول را پس گرفتیم.",
+  "family": [
+   "partially",
+   "impartial"
+  ]
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "lemma": "plea",
+  "pos": "noun",
+  "fa_meanings": [
+   "درخواست",
+   "التماس",
+   "دفاعیه"
+  ],
+  "en_definition": "An emotional request for something; also what someone says in court about whether they are guilty.",
+  "example_en": "The family made a plea for help on social media.",
+  "example_fa": "خانواده در شبکه‌های اجتماعی درخواست کمک کرد.",
+  "family": [
+   "plead"
+  ]
+ },
+ {
+  "lemma": "weary",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خسته",
+   "بی‌حوصله",
+   "بیزار"
+  ],
+  "en_definition": "Very tired; also bored with something.",
+  "example_en": "After the long flight, we were too weary to go out for dinner.",
+  "example_fa": "بعد از پرواز طولانی، خسته‌تر از آن بودیم که برای شام بیرون برویم.",
+  "family": [
+   "weariness",
+   "wearily"
+  ]
+ },
+ {
+  "lemma": "collide",
+  "pos": "verb",
+  "fa_meanings": [
+   "برخورد کردن",
+   "تصادف کردن",
+   "به هم خوردن"
+  ],
+  "en_definition": "To hit something or someone while moving.",
+  "example_en": "Two bikes collided at the corner, but nobody was hurt.",
+  "example_fa": "دو دوچرخه سر کوچه به هم خوردند، اما کسی آسیب ندید.",
+  "family": [
+   "collision"
+  ]
+ },
+ {
+  "lemma": "confirm",
+  "pos": "verb",
+  "fa_meanings": [
+   "تأیید کردن",
+   "قطعی کردن",
+   "تصدیق کردن"
+  ],
+  "en_definition": "To say or show that something is true or definite.",
+  "example_en": "Please call the hotel to confirm our booking.",
+  "example_fa": "لطفاً به هتل زنگ بزن و رزرومان را قطعی کن.",
+  "family": [
+   "confirmation"
+  ]
+ },
+ {
+  "lemma": "verify",
+  "pos": "verb",
+  "fa_meanings": [
+   "تأیید کردن",
+   "راستی‌آزمایی کردن",
+   "بررسی کردن"
+  ],
+  "en_definition": "To check that something is true or correct.",
+  "example_en": "The bank sent a code to verify my phone number.",
+  "example_fa": "بانک یک کد فرستاد تا شماره‌ی تلفنم را تأیید کند.",
+  "family": [
+   "verification"
+  ]
+ },
+ {
+  "lemma": "anticipate",
+  "pos": "verb",
+  "fa_meanings": [
+   "پیش‌بینی کردن",
+   "انتظار داشتن",
+   "پیش‌دستی کردن"
+  ],
+  "en_definition": "To expect something to happen and maybe prepare for it.",
+  "example_en": "We didn't anticipate so much traffic on a Friday.",
+  "example_fa": "انتظار این‌همه ترافیک را در روز جمعه نداشتیم.",
+  "family": [
+   "anticipation"
+  ]
+ },
+ {
+  "lemma": "dilemma",
+  "pos": "noun",
+  "fa_meanings": [
+   "دوراهی",
+   "مخمصه",
+   "وضع دشوار"
+  ],
+  "en_definition": "A situation where you must choose between two difficult options.",
+  "example_en": "I'm in a dilemma: should I take the job or continue my studies?",
+  "example_fa": "سر دوراهی مانده‌ام: کار را قبول کنم یا درسم را ادامه بدهم؟",
+  "family": [
+   "dilemmas"
+  ]
+ },
+ {
+  "lemma": "detour",
+  "pos": "noun",
+  "fa_meanings": [
+   "مسیر انحرافی",
+   "راه فرعی",
+   "دور زدن"
+  ],
+  "en_definition": "A longer way you take because the usual road is closed or to visit somewhere.",
+  "example_en": "The road was closed, so we had to take a detour through the village.",
+  "example_fa": "جاده بسته بود، برای همین مجبور شدیم از مسیر انحرافی داخل روستا برویم.",
+  "family": [
+   "detours"
+  ]
+ },
+ {
+  "lemma": "merit",
+  "pos": "noun",
+  "fa_meanings": [
+   "شایستگی",
+   "لیاقت",
+   "ارزش"
+  ],
+  "en_definition": "The quality of being good and deserving praise or reward.",
+  "example_en": "She got the job on merit, not because she knew the boss.",
+  "example_fa": "او به‌خاطر شایستگی‌اش کار را گرفت، نه به این خاطر که رئیس را می‌شناخت.",
+  "family": [
+   "merits",
+   "meritorious"
+  ]
+ },
+ {
+  "lemma": "transmit",
+  "pos": "verb",
+  "fa_meanings": [
+   "منتقل کردن",
+   "پخش کردن",
+   "فرستادن"
+  ],
+  "en_definition": "To pass something from one person or place to another; also to send out a signal.",
+  "example_en": "Mosquitoes can transmit diseases to people.",
+  "example_fa": "پشه‌ها می‌توانند بیماری‌ها را به انسان منتقل کنند.",
+  "family": [
+   "transmission",
+   "transmitter"
+  ]
+ },
+ {
+  "lemma": "relieve",
+  "pos": "verb",
+  "fa_meanings": [
+   "تسکین دادن",
+   "کاستن از",
+   "خلاص کردن"
+  ],
+  "en_definition": "To make pain or a problem less bad; also to free someone from a duty.",
+  "example_en": "This tea will help relieve your headache.",
+  "example_fa": "این چای به کم شدن سردردت کمک می‌کند.",
+  "family": [
+   "relief",
+   "relieved"
+  ]
+ },
+ {
+  "lemma": "baffle",
+  "pos": "verb",
+  "fa_meanings": [
+   "گیج کردن",
+   "سردرگم کردن",
+   "مات کردن"
+  ],
+  "en_definition": "To confuse someone completely.",
+  "example_en": "The last question in the exam baffled everyone.",
+  "example_fa": "سؤال آخر امتحان همه را گیج کرد.",
+  "family": [
+   "baffling",
+   "baffled"
+  ]
+ }
+]

@@ -32,6 +32,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S7 | ✅ | Memory Field /memory (D3 + SVG, slider, Ebbinghaus, weakest list, card drawer), «حافظه‌ی من» sawtooth tab, demo seed; 16 e2e, 18 unit, 54 backend |
 | S8 | ✅ | Landing `/`, /dashboard (due CTA, counts, vocab trend, Jalali heatmap, bank progress), /settings; 22 e2e, 22 unit, 56 backend |
 | S9 | ✅ | Polish: unslop pass, a11y/responsive audit (axe clean at 360–1280), PWA manifest + icons, smoke e2e, Lighthouse mobile ≥ 90; 24 e2e, 22 unit |
+| S10 | ✅ | Curated 504 data: 42 lesson files (meanings, definition, original example + Persian, family) override automatic fields; validator checks; 56 backend, 5 data tests |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -145,8 +146,19 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - PWA (F15): `app/manifest.ts` + icons, no service worker. `e2e/smoke.spec.ts` covers
   signup → placement → one card → /memory.
 
+### S10 notes
+- `data/curated/504_lesson_XX.json` (42 files, 504 words): lemma, pos, 1–3 fa_meanings,
+  en_definition, one original B1 example_en + example_fa, family. `build_words.py` merges them over
+  the automatic fields (curated wins); words.json reports "504 curated".
+- `validate.py` fails on: lemma not in that 504 lesson, missing field (empty family allowed),
+  example_en without the stem or a family form, Latin/Arabic ي ك ة in Persian, ZWNJ/spacing errors.
+- Authoring: write `‌` escapes, then re-dump with `ensure_ascii=False` (real ZWNJ on disk).
+  Ezafe after ه is «‌ی» (خانه‌ی), matching the app UI.
+- User spot-checked ~180 entries across 6 batches; observant got a third meaning on request.
+  NGSL words still use automatic meanings and have no examples.
+
 ## Next session
-S10 — Curated 504 layer (PLAN.md Part 5, prompt "S10")
+S11: deploy to the VPS (PLAN.md §S11). Needs the VPS bought, Ubuntu 24.04, SSH access.
 
 ## Known issues / TODO
 - Memory Field: a card turns "due" on its whole-day due date while its dot height comes from the
@@ -155,8 +167,8 @@ S10 — Curated 504 layer (PLAN.md Part 5, prompt "S10")
 - Verify by hand once: https://getyarn.io/yarn-find?text=abandon shows clips, and with a VPN the
   YouGlish tab plays a video (both unverifiable from this PC).
 - Run `uv run python -m app.seed` (or restart the backend) on any DB made before S6: migration 0003.
-- Example sentences are empty for every word until S10, so the card back shows meanings,
-  definition and word family only.
+- NGSL words have no example sentences (only the 504 are curated), so their card back shows
+  meanings, definition and family only.
 - e2e: the first run after starting the dev server can time out one test while 6 workers compile
   routes at once; a re-run passes. Raise `timeout` or use fewer workers if it gets annoying.
 - Reloading /placement mid-exam starts over (progress isn't persisted; it's ~4 minutes).
@@ -174,7 +186,7 @@ S10 — Curated 504 layer (PLAN.md Part 5, prompt "S10")
   reset the auth forms on hide.
 - `npm audit` reports advisories in the scaffold's dev dependencies; not reviewed.
 - Some automatic meanings are malformed and now show up as MC options (e.g. «بص ری», «رقابت کن»).
-  S10 cleans the 504 words; NGSL needs a pass in data/curated/ if it bothers you.
+  S10 fixed the 504 words; NGSL still needs a pass in data/curated/ if it bothers you.
 - Starlette warns that TestClient's `httpx` is deprecated in favour of `httpx2`; filtered in
   backend/pyproject.toml. Swap when FastAPI's docs do.
 - Shells started before the S0 PATH fix still find ImageMagick's ffmpeg 4.2.3. Restart the

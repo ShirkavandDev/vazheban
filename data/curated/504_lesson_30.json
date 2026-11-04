@@ -1,0 +1,184 @@
+[
+ {
+  "lemma": "depict",
+  "pos": "verb",
+  "fa_meanings": [
+   "به تصویر کشیدن",
+   "نشان دادن",
+   "توصیف کردن"
+  ],
+  "en_definition": "To show or describe something in a picture, film or story.",
+  "example_en": "The painting depicts a busy bazaar in old Tehran.",
+  "example_fa": "این نقاشی بازاری شلوغ در تهران قدیم را به تصویر می‌کشد.",
+  "family": [
+   "depiction"
+  ]
+ },
+ {
+  "lemma": "mortal",
+  "pos": "adjective",
+  "fa_meanings": [
+   "فانی",
+   "میرا",
+   "کشنده"
+  ],
+  "en_definition": "Not able to live forever; also causing death.",
+  "example_en": "All humans are mortal.",
+  "example_fa": "همه‌ی انسان‌ها فانی هستند.",
+  "family": [
+   "mortality",
+   "immortal"
+  ]
+ },
+ {
+  "lemma": "novel",
+  "pos": "noun",
+  "fa_meanings": [
+   "رمان",
+   "نو",
+   "بدیع"
+  ],
+  "en_definition": "A long written story; as an adjective, new and different.",
+  "example_en": "I read a novel on the bus every morning.",
+  "example_fa": "هر روز صبح در اتوبوس رمان می‌خوانم.",
+  "family": [
+   "novelist",
+   "novelty"
+  ]
+ },
+ {
+  "lemma": "occupant",
+  "pos": "noun",
+  "fa_meanings": [
+   "ساکن",
+   "سرنشین",
+   "مستأجر"
+  ],
+  "en_definition": "A person who lives in a building or is in a room or vehicle.",
+  "example_en": "The previous occupants of the apartment left a lot of furniture.",
+  "example_fa": "ساکنان قبلی آپارتمان کلی اثاثیه جا گذاشته بودند.",
+  "family": [
+   "occupy",
+   "occupation"
+  ]
+ },
+ {
+  "lemma": "appoint",
+  "pos": "verb",
+  "fa_meanings": [
+   "منصوب کردن",
+   "تعیین کردن"
+  ],
+  "en_definition": "To choose someone officially for a job; also to decide a time or place.",
+  "example_en": "The school appointed a new principal this year.",
+  "example_fa": "مدرسه امسال مدیر جدیدی منصوب کرد.",
+  "family": [
+   "appointment"
+  ]
+ },
+ {
+  "lemma": "quarter",
+  "pos": "noun",
+  "fa_meanings": [
+   "یک‌چهارم",
+   "ربع",
+   "محله"
+  ],
+  "en_definition": "One of four equal parts; also fifteen minutes; also a part of a town.",
+  "example_en": "I'll meet you at a quarter past six.",
+  "example_fa": "ساعت شش و ربع می‌بینمت.",
+  "family": [
+   "quarterly"
+  ]
+ },
+ {
+  "lemma": "site",
+  "pos": "noun",
+  "fa_meanings": [
+   "محل",
+   "مکان",
+   "سایت"
+  ],
+  "en_definition": "A place where something is, was or will be; also a website.",
+  "example_en": "This is the site of the new hospital.",
+  "example_fa": "بیمارستان جدید در این محل ساخته می‌شود.",
+  "family": []
+ },
+ {
+  "lemma": "quote",
+  "pos": "verb",
+  "fa_meanings": [
+   "نقل قول کردن",
+   "نقل قول",
+   "قیمت دادن"
+  ],
+  "en_definition": "To repeat the exact words someone else said or wrote; also to give a price.",
+  "example_en": "My father often quotes Hafez at dinner.",
+  "example_fa": "پدرم سر شام اغلب از حافظ شعر نقل می‌کند.",
+  "family": [
+   "quotation"
+  ]
+ },
+ {
+  "lemma": "verse",
+  "pos": "noun",
+  "fa_meanings": [
+   "شعر",
+   "بیت",
+   "بند"
+  ],
+  "en_definition": "Writing in the form of poetry; also one part of a poem or song.",
+  "example_en": "She can recite many verses from the Shahnameh.",
+  "example_fa": "او می‌تواند بیت‌های زیادی از شاهنامه را از بر بخواند.",
+  "family": [
+   "versed"
+  ]
+ },
+ {
+  "lemma": "morality",
+  "pos": "noun",
+  "fa_meanings": [
+   "اخلاق",
+   "اخلاقیات",
+   "درستی"
+  ],
+  "en_definition": "Ideas about what is right and wrong behavior.",
+  "example_en": "The film raises questions about morality and money.",
+  "example_fa": "این فیلم پرسش‌هایی درباره‌ی اخلاق و پول مطرح می‌کند.",
+  "family": [
+   "moral",
+   "immoral"
+  ]
+ },
+ {
+  "lemma": "roam",
+  "pos": "verb",
+  "fa_meanings": [
+   "پرسه زدن",
+   "گشتن",
+   "آواره بودن"
+  ],
+  "en_definition": "To walk or travel around with no clear plan.",
+  "example_en": "We spent the afternoon roaming the streets of the old town.",
+  "example_fa": "بعدازظهر را به پرسه زدن در کوچه‌های شهر قدیمی گذراندیم.",
+  "family": [
+   "roaming"
+  ]
+ },
+ {
+  "lemma": "attract",
+  "pos": "verb",
+  "fa_meanings": [
+   "جذب کردن",
+   "جلب کردن",
+   "به خود کشیدن"
+  ],
+  "en_definition": "To make someone or something come closer or become interested.",
+  "example_en": "The bright lights attract insects at night.",
+  "example_fa": "چراغ‌های روشن شب‌ها حشرات را جذب می‌کنند.",
+  "family": [
+   "attraction",
+   "attractive"
+  ]
+ }
+]

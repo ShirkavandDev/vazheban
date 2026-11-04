@@ -1,0 +1,186 @@
+[
+ {
+  "lemma": "vicinity",
+  "pos": "noun",
+  "fa_meanings": [
+   "حوالی",
+   "مجاورت",
+   "نزدیکی"
+  ],
+  "en_definition": "The area near a place.",
+  "example_en": "Is there a pharmacy in the vicinity of the hotel?",
+  "example_fa": "در حوالی هتل داروخانه هست؟",
+  "family": []
+ },
+ {
+  "lemma": "century",
+  "pos": "noun",
+  "fa_meanings": [
+   "قرن",
+   "سده"
+  ],
+  "en_definition": "A period of one hundred years.",
+  "example_en": "This mosque was built in the seventeenth century.",
+  "example_fa": "این مسجد در قرن هفدهم ساخته شده است.",
+  "family": [
+   "centuries"
+  ]
+ },
+ {
+  "lemma": "rage",
+  "pos": "noun",
+  "fa_meanings": [
+   "خشم",
+   "عصبانیت شدید",
+   "مد روز"
+  ],
+  "en_definition": "Very strong anger; also something that is very popular for a short time.",
+  "example_en": "He shouted in rage when someone scratched his car.",
+  "example_fa": "وقتی کسی ماشینش را خط انداخت، از شدت خشم فریاد زد.",
+  "family": [
+   "enraged",
+   "raging"
+  ]
+ },
+ {
+  "lemma": "document",
+  "pos": "noun",
+  "fa_meanings": [
+   "سند",
+   "مدرک",
+   "پرونده"
+  ],
+  "en_definition": "An official paper or computer file that gives information or proof.",
+  "example_en": "Please bring your ID card and any other important documents.",
+  "example_fa": "لطفاً کارت ملی و سایر مدارک مهمتان را همراه بیاورید.",
+  "family": [
+   "documentary",
+   "documentation"
+  ]
+ },
+ {
+  "lemma": "conclude",
+  "pos": "verb",
+  "fa_meanings": [
+   "نتیجه گرفتن",
+   "به پایان رساندن",
+   "تمام شدن"
+  ],
+  "en_definition": "To decide something after thinking about the facts; also to end something.",
+  "example_en": "After reading the reviews, we concluded that the cheaper phone was better.",
+  "example_fa": "بعد از خواندن نظرها، نتیجه گرفتیم که گوشی ارزان‌تر بهتر است.",
+  "family": [
+   "conclusion",
+   "conclusive"
+  ]
+ },
+ {
+  "lemma": "undeniable",
+  "pos": "adjective",
+  "fa_meanings": [
+   "انکارناپذیر",
+   "غیرقابل‌انکار",
+   "مسلم"
+  ],
+  "en_definition": "So clearly true that nobody can say it is false.",
+  "example_en": "Her talent for music is undeniable.",
+  "example_fa": "استعداد او در موسیقی انکارناپذیر است.",
+  "family": [
+   "deny",
+   "undeniably"
+  ]
+ },
+ {
+  "lemma": "resist",
+  "pos": "verb",
+  "fa_meanings": [
+   "مقاومت کردن",
+   "ایستادگی کردن",
+   "جلوی خود را گرفتن"
+  ],
+  "en_definition": "To fight against something; also to stop yourself from doing something you want to do.",
+  "example_en": "I couldn't resist eating one more piece of cake.",
+  "example_fa": "نتوانستم جلوی خودم را بگیرم و یک تکه کیک دیگر خوردم.",
+  "family": [
+   "resistance",
+   "resistant",
+   "irresistible"
+  ]
+ },
+ {
+  "lemma": "lack",
+  "pos": "noun",
+  "fa_meanings": [
+   "کمبود",
+   "نبود",
+   "نداشتن"
+  ],
+  "en_definition": "The state of not having something, or not having enough of it.",
+  "example_en": "Lack of sleep makes it hard to concentrate in class.",
+  "example_fa": "کمبود خواب تمرکز در کلاس را سخت می‌کند.",
+  "family": [
+   "lacking"
+  ]
+ },
+ {
+  "lemma": "ignore",
+  "pos": "verb",
+  "fa_meanings": [
+   "نادیده گرفتن",
+   "اعتنا نکردن",
+   "محل نگذاشتن"
+  ],
+  "en_definition": "To pay no attention to someone or something.",
+  "example_en": "She ignored my message and didn't reply all day.",
+  "example_fa": "پیامم را نادیده گرفت و تمام روز جواب نداد.",
+  "family": [
+   "ignorance",
+   "ignorant"
+  ]
+ },
+ {
+  "lemma": "challenge",
+  "pos": "noun",
+  "fa_meanings": [
+   "چالش",
+   "کار دشوار",
+   "به مبارزه طلبیدن"
+  ],
+  "en_definition": "Something difficult that tests your skill or strength; also to invite someone to compete.",
+  "example_en": "Learning to drive in Tehran traffic is a real challenge.",
+  "example_fa": "رانندگی یاد گرفتن در ترافیک تهران واقعاً چالش بزرگی است.",
+  "family": [
+   "challenging"
+  ]
+ },
+ {
+  "lemma": "miniature",
+  "pos": "noun",
+  "fa_meanings": [
+   "مینیاتور",
+   "مینیاتوری",
+   "ماکت کوچک"
+  ],
+  "en_definition": "A very small copy of something; also a small, detailed painting.",
+  "example_en": "My son collects miniature cars.",
+  "example_fa": "پسرم ماشین‌های مینیاتوری جمع می‌کند.",
+  "family": [
+   "miniatures"
+  ]
+ },
+ {
+  "lemma": "source",
+  "pos": "noun",
+  "fa_meanings": [
+   "منبع",
+   "سرچشمه",
+   "ریشه"
+  ],
+  "en_definition": "The place, person or thing that something comes from.",
+  "example_en": "Fruit and vegetables are a good source of vitamins.",
+  "example_fa": "میوه و سبزیجات منبع خوبی برای ویتامین‌ها هستند.",
+  "family": [
+   "sources"
+  ]
+ }
+]

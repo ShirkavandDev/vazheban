@@ -1,0 +1,185 @@
+[
+ {
+  "lemma": "ignite",
+  "pos": "verb",
+  "fa_meanings": [
+   "آتش گرفتن",
+   "آتش زدن",
+   "شعله‌ور کردن"
+  ],
+  "en_definition": "To start burning, or to make something start burning.",
+  "example_en": "The dry grass ignited quickly in the summer heat.",
+  "example_fa": "علف‌های خشک در گرمای تابستان زود آتش گرفتند.",
+  "family": [
+   "ignition"
+  ]
+ },
+ {
+  "lemma": "abolish",
+  "pos": "verb",
+  "fa_meanings": [
+   "لغو کردن",
+   "منسوخ کردن",
+   "برچیدن"
+  ],
+  "en_definition": "To officially end a law, rule or system.",
+  "example_en": "The school abolished its strict rule about hair length.",
+  "example_fa": "مدرسه قانون سخت‌گیرانه‌اش درباره‌ی بلندی مو را لغو کرد.",
+  "family": [
+   "abolition"
+  ]
+ },
+ {
+  "lemma": "urban",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شهری"
+  ],
+  "en_definition": "Relating to a town or city.",
+  "example_en": "Urban life is busy, noisy and expensive.",
+  "example_fa": "زندگی شهری شلوغ، پرسروصدا و گران است.",
+  "family": [
+   "urbanization"
+  ]
+ },
+ {
+  "lemma": "population",
+  "pos": "noun",
+  "fa_meanings": [
+   "جمعیت",
+   "ساکنان"
+  ],
+  "en_definition": "The number of people who live in a place.",
+  "example_en": "The population of our town has doubled in twenty years.",
+  "example_fa": "جمعیت شهر ما در بیست سال دو برابر شده است.",
+  "family": [
+   "populate",
+   "populated"
+  ]
+ },
+ {
+  "lemma": "frank",
+  "pos": "adjective",
+  "fa_meanings": [
+   "رک",
+   "صریح",
+   "بی‌پرده"
+  ],
+  "en_definition": "Honest and direct, even when the truth is not pleasant.",
+  "example_en": "To be frank, I didn't enjoy the film at all.",
+  "example_fa": "راستش را بخواهی، اصلاً از فیلم خوشم نیامد.",
+  "family": [
+   "frankly",
+   "frankness"
+  ]
+ },
+ {
+  "lemma": "pollute",
+  "pos": "verb",
+  "fa_meanings": [
+   "آلوده کردن",
+   "آلودن"
+  ],
+  "en_definition": "To make air, water or land dirty and harmful.",
+  "example_en": "Old cars pollute the air in big cities.",
+  "example_fa": "ماشین‌های قدیمی هوای شهرهای بزرگ را آلوده می‌کنند.",
+  "family": [
+   "pollution",
+   "polluted"
+  ]
+ },
+ {
+  "lemma": "reveal",
+  "pos": "verb",
+  "fa_meanings": [
+   "فاش کردن",
+   "آشکار کردن",
+   "نشان دادن"
+  ],
+  "en_definition": "To tell people something secret, or to let something be seen.",
+  "example_en": "The magician never reveals his secrets.",
+  "example_fa": "شعبده‌باز هیچ‌وقت رازهایش را فاش نمی‌کند.",
+  "family": [
+   "revelation",
+   "revealing"
+  ]
+ },
+ {
+  "lemma": "prohibit",
+  "pos": "verb",
+  "fa_meanings": [
+   "ممنوع کردن",
+   "منع کردن",
+   "قدغن کردن"
+  ],
+  "en_definition": "To officially say that something is not allowed.",
+  "example_en": "Smoking is prohibited inside the hospital.",
+  "example_fa": "سیگار کشیدن داخل بیمارستان ممنوع است.",
+  "family": [
+   "prohibition"
+  ]
+ },
+ {
+  "lemma": "urgent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "فوری",
+   "ضروری",
+   "اضطراری"
+  ],
+  "en_definition": "Needing attention or action right away.",
+  "example_en": "I need to talk to you; it's urgent.",
+  "example_fa": "باید با تو حرف بزنم؛ کار فوری است.",
+  "family": [
+   "urgency",
+   "urgently"
+  ]
+ },
+ {
+  "lemma": "adequate",
+  "pos": "adjective",
+  "fa_meanings": [
+   "کافی",
+   "مناسب",
+   "قابل‌قبول"
+  ],
+  "en_definition": "Enough or good enough for a particular need.",
+  "example_en": "The hotel room was small but adequate for one night.",
+  "example_fa": "اتاق هتل کوچک بود، اما برای یک شب کافی بود.",
+  "family": [
+   "adequately",
+   "inadequate"
+  ]
+ },
+ {
+  "lemma": "decrease",
+  "pos": "verb",
+  "fa_meanings": [
+   "کاهش یافتن",
+   "کم کردن",
+   "کاهش"
+  ],
+  "en_definition": "To become smaller in number or amount, or to make something smaller.",
+  "example_en": "The price of tomatoes decreases in summer.",
+  "example_fa": "قیمت گوجه‌فرنگی در تابستان کاهش پیدا می‌کند.",
+  "family": [
+   "decreasing"
+  ]
+ },
+ {
+  "lemma": "audible",
+  "pos": "adjective",
+  "fa_meanings": [
+   "قابل‌شنیدن",
+   "شنیدنی",
+   "رسا"
+  ],
+  "en_definition": "Loud enough to be heard.",
+  "example_en": "Her voice was barely audible over the music.",
+  "example_fa": "صدایش در میان صدای موسیقی به‌سختی شنیده می‌شد.",
+  "family": [
+   "inaudible",
+   "audio"
+  ]
+ }
+]

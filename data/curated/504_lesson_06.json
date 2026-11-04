@@ -1,0 +1,196 @@
+[
+ {
+  "lemma": "approach",
+  "pos": "verb",
+  "fa_meanings": [
+   "نزدیک شدن",
+   "رویکرد",
+   "روش"
+  ],
+  "en_definition": "To come near; also a way of dealing with something.",
+  "example_en": "As we approached the city, the traffic got heavier.",
+  "example_fa": "هرچه به شهر نزدیک‌تر شدیم، ترافیک سنگین‌تر شد.",
+  "family": [
+   "approachable"
+  ]
+ },
+ {
+  "lemma": "detect",
+  "pos": "verb",
+  "fa_meanings": [
+   "تشخیص دادن",
+   "پی بردن",
+   "کشف کردن"
+  ],
+  "en_definition": "To notice or discover something that is hard to see.",
+  "example_en": "This smoke alarm can detect even a small fire.",
+  "example_fa": "این دستگاه هشدار دود حتی آتش کوچک را هم تشخیص می‌دهد.",
+  "family": [
+   "detection",
+   "detective",
+   "detector"
+  ]
+ },
+ {
+  "lemma": "defect",
+  "pos": "noun",
+  "fa_meanings": [
+   "عیب",
+   "نقص",
+   "ایراد"
+  ],
+  "en_definition": "A fault that stops something from being perfect or working well.",
+  "example_en": "I returned the shoes because of a defect in the sole.",
+  "example_fa": "کفش‌ها را به‌خاطر ایرادی در زیره پس دادم.",
+  "family": [
+   "defective"
+  ]
+ },
+ {
+  "lemma": "employee",
+  "pos": "noun",
+  "fa_meanings": [
+   "کارمند",
+   "کارکن",
+   "کارگر"
+  ],
+  "en_definition": "A person who works for a company or another person for money.",
+  "example_en": "The bakery has five employees who start work at four in the morning.",
+  "example_fa": "نانوایی پنج کارگر دارد که ساعت چهار صبح کارشان را شروع می‌کنند.",
+  "family": [
+   "employ",
+   "employer",
+   "employment"
+  ]
+ },
+ {
+  "lemma": "neglect",
+  "pos": "verb",
+  "fa_meanings": [
+   "غفلت کردن",
+   "بی‌توجهی کردن",
+   "کوتاهی"
+  ],
+  "en_definition": "To not give enough care or attention to someone or something.",
+  "example_en": "Don't neglect your plants when you travel; ask a neighbor to water them.",
+  "example_fa": "وقتی به سفر می‌روی از گل‌هایت غافل نشو؛ از همسایه بخواه به آن‌ها آب بدهد.",
+  "family": [
+   "neglected",
+   "neglectful",
+   "negligence"
+  ]
+ },
+ {
+  "lemma": "deceive",
+  "pos": "verb",
+  "fa_meanings": [
+   "فریب دادن",
+   "گول زدن",
+   "فریفتن"
+  ],
+  "en_definition": "To make someone believe something that is not true.",
+  "example_en": "The photos deceived us; the hotel room was much smaller in real life.",
+  "example_fa": "عکس‌ها گولمان زدند؛ اتاق هتل در واقعیت خیلی کوچک‌تر بود.",
+  "family": [
+   "deception",
+   "deceptive",
+   "deceit"
+  ]
+ },
+ {
+  "lemma": "undoubtedly",
+  "pos": "adverb",
+  "fa_meanings": [
+   "بی‌شک",
+   "بدون تردید",
+   "مسلماً"
+  ],
+  "en_definition": "Certainly; without any doubt.",
+  "example_en": "This is undoubtedly the best kebab I have ever eaten.",
+  "example_fa": "این بی‌شک بهترین کبابی است که تا حالا خورده‌ام.",
+  "family": [
+   "undoubted",
+   "doubt"
+  ]
+ },
+ {
+  "lemma": "popular",
+  "pos": "adjective",
+  "fa_meanings": [
+   "محبوب",
+   "پرطرفدار",
+   "مردمی"
+  ],
+  "en_definition": "Liked by many people.",
+  "example_en": "This song is very popular with teenagers right now.",
+  "example_fa": "این آهنگ الان بین نوجوان‌ها خیلی پرطرفدار است.",
+  "family": [
+   "popularity",
+   "unpopular"
+  ]
+ },
+ {
+  "lemma": "thorough",
+  "pos": "adjective",
+  "fa_meanings": [
+   "کامل",
+   "دقیق",
+   "جامع"
+  ],
+  "en_definition": "Careful and complete, not missing any detail.",
+  "example_en": "Before the guests arrived, we gave the house a thorough cleaning.",
+  "example_fa": "قبل از آمدن مهمان‌ها، خانه را حسابی تمیز کردیم.",
+  "family": [
+   "thoroughly",
+   "thoroughness"
+  ]
+ },
+ {
+  "lemma": "client",
+  "pos": "noun",
+  "fa_meanings": [
+   "مشتری",
+   "موکل",
+   "ارباب‌رجوع"
+  ],
+  "en_definition": "A person who pays a professional, such as a lawyer, for a service.",
+  "example_en": "The lawyer meets her clients in a small office near the court.",
+  "example_fa": "وکیل با موکلانش در دفتر کوچکی نزدیک دادگاه دیدار می‌کند.",
+  "family": [
+   "clients",
+   "clientele"
+  ]
+ },
+ {
+  "lemma": "comprehensive",
+  "pos": "adjective",
+  "fa_meanings": [
+   "جامع",
+   "کامل",
+   "همه‌جانبه"
+  ],
+  "en_definition": "Including everything or almost everything.",
+  "example_en": "The guidebook has a comprehensive list of hotels in the city.",
+  "example_fa": "این راهنمای سفر فهرست جامعی از هتل‌های شهر دارد.",
+  "family": [
+   "comprehensively",
+   "comprehend"
+  ]
+ },
+ {
+  "lemma": "defraud",
+  "pos": "verb",
+  "fa_meanings": [
+   "کلاه‌برداری کردن",
+   "سر کسی کلاه گذاشتن",
+   "فریب دادن"
+  ],
+  "en_definition": "To get money from someone by tricking them.",
+  "example_en": "The fake website defrauded hundreds of online shoppers.",
+  "example_fa": "آن وب‌سایت جعلی از صدها خریدار اینترنتی کلاه‌برداری کرد.",
+  "family": [
+   "fraud",
+   "fraudulent"
+  ]
+ }
+]

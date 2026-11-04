@@ -1,0 +1,192 @@
+[
+ {
+  "lemma": "abandon",
+  "pos": "verb",
+  "fa_meanings": [
+   "رها کردن",
+   "ترک کردن",
+   "دست کشیدن از"
+  ],
+  "en_definition": "To leave someone or something and not come back; to give up.",
+  "example_en": "They had to abandon their car in the snow and walk home.",
+  "example_fa": "مجبور شدند ماشینشان را در برف رها کنند و پیاده به خانه بروند.",
+  "family": [
+   "abandoned",
+   "abandonment"
+  ]
+ },
+ {
+  "lemma": "keen",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مشتاق",
+   "علاقه‌مند",
+   "تیز"
+  ],
+  "en_definition": "Very interested in something or eager to do it; also sharp, as in a keen sense of smell.",
+  "example_en": "My little brother is keen on football and plays every afternoon.",
+  "example_fa": "برادر کوچکم به فوتبال علاقه‌ی زیادی دارد و هر روز بعدازظهر بازی می‌کند.",
+  "family": [
+   "keenly",
+   "keenness"
+  ]
+ },
+ {
+  "lemma": "jealous",
+  "pos": "adjective",
+  "fa_meanings": [
+   "حسود",
+   "حسادت‌آمیز",
+   "غیرتی"
+  ],
+  "en_definition": "Unhappy because someone has something you want, or afraid of losing someone you love.",
+  "example_en": "Sara felt jealous when her best friend started spending time with a new classmate.",
+  "example_fa": "وقتی بهترین دوست سارا با یک همکلاسی تازه وقت می‌گذراند، سارا حسودی‌اش شد.",
+  "family": [
+   "jealousy",
+   "jealously"
+  ]
+ },
+ {
+  "lemma": "tact",
+  "pos": "noun",
+  "fa_meanings": [
+   "درایت",
+   "نزاکت",
+   "ملاحظه"
+  ],
+  "en_definition": "The ability to say or do difficult things without upsetting people.",
+  "example_en": "She told him his idea wouldn't work, but she did it with great tact.",
+  "example_fa": "به او گفت ایده‌اش جواب نمی‌دهد، اما این را با درایت کامل گفت.",
+  "family": [
+   "tactful",
+   "tactless",
+   "tactfully"
+  ]
+ },
+ {
+  "lemma": "oath",
+  "pos": "noun",
+  "fa_meanings": [
+   "سوگند",
+   "قسم",
+   "پیمان"
+  ],
+  "en_definition": "A serious, formal promise.",
+  "example_en": "New doctors take an oath to always help their patients.",
+  "example_fa": "پزشکان تازه‌کار سوگند می‌خورند که همیشه به بیمارانشان کمک کنند.",
+  "family": [
+   "oaths"
+  ]
+ },
+ {
+  "lemma": "vacant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خالی",
+   "اشغال‌نشده",
+   "بی‌حالت"
+  ],
+  "en_definition": "Empty; not being used by anyone. A vacant look shows no thought or feeling.",
+  "example_en": "Is this seat vacant, or are you waiting for someone?",
+  "example_fa": "این صندلی خالی است یا منتظر کسی هستید؟",
+  "family": [
+   "vacancy",
+   "vacantly"
+  ]
+ },
+ {
+  "lemma": "hardship",
+  "pos": "noun",
+  "fa_meanings": [
+   "سختی",
+   "تنگنا",
+   "مشقت"
+  ],
+  "en_definition": "A situation that makes life difficult, such as not having enough money.",
+  "example_en": "After he lost his job, his family went through a period of financial hardship.",
+  "example_fa": "بعد از اینکه کارش را از دست داد، خانواده‌اش مدتی در تنگنای مالی بودند.",
+  "family": [
+   "hardships"
+  ]
+ },
+ {
+  "lemma": "gallant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دلیر",
+   "شجاع",
+   "جوانمرد"
+  ],
+  "en_definition": "Brave; also very polite and kind, especially a man toward women.",
+  "example_en": "The firefighters made a gallant effort to save the old house.",
+  "example_fa": "آتش‌نشان‌ها تلاشی دلیرانه برای نجات خانه‌ی قدیمی کردند.",
+  "family": [
+   "gallantly",
+   "gallantry"
+  ]
+ },
+ {
+  "lemma": "data",
+  "pos": "noun",
+  "fa_meanings": [
+   "داده‌ها",
+   "اطلاعات"
+  ],
+  "en_definition": "Facts or numbers that are collected to be studied or used by a computer.",
+  "example_en": "The app collects data about how many steps you walk each day.",
+  "example_fa": "این برنامه درباره‌ی تعداد قدم‌هایی که هر روز راه می‌روید داده جمع می‌کند.",
+  "family": [
+   "database",
+   "datum"
+  ]
+ },
+ {
+  "lemma": "unaccustomed",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عادت‌نکرده",
+   "ناآشنا",
+   "غیرعادی"
+  ],
+  "en_definition": "Not used to something; also not usual.",
+  "example_en": "Unaccustomed to the cold, the visitors from the south wore three jackets each.",
+  "example_fa": "مهمان‌هایی که از جنوب آمده بودند به سرما عادت نداشتند و هرکدام سه کاپشن پوشیده بودند.",
+  "family": [
+   "accustomed",
+   "accustom"
+  ]
+ },
+ {
+  "lemma": "bachelor",
+  "pos": "noun",
+  "fa_meanings": [
+   "مرد مجرد",
+   "عزب",
+   "لیسانس"
+  ],
+  "en_definition": "A man who has never been married; also a first university degree.",
+  "example_en": "My uncle stayed a bachelor until he was forty.",
+  "example_fa": "عمویم تا چهل‌سالگی مجرد ماند.",
+  "family": [
+   "bachelorhood"
+  ]
+ },
+ {
+  "lemma": "qualify",
+  "pos": "verb",
+  "fa_meanings": [
+   "واجد شرایط شدن",
+   "صلاحیت پیدا کردن",
+   "مدرک گرفتن"
+  ],
+  "en_definition": "To have the skills or meet the rules needed for something.",
+  "example_en": "If your order is over fifty dollars, you qualify for free delivery.",
+  "example_fa": "اگر سفارشتان بیشتر از پنجاه دلار باشد، ارسال رایگان شامل حالتان می‌شود.",
+  "family": [
+   "qualified",
+   "qualification",
+   "unqualified"
+  ]
+ }
+]

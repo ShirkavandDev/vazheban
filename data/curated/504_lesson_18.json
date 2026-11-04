@@ -1,0 +1,184 @@
+[
+ {
+  "lemma": "tragedy",
+  "pos": "noun",
+  "fa_meanings": [
+   "فاجعه",
+   "مصیبت",
+   "تراژدی"
+  ],
+  "en_definition": "A very sad event; also a serious play with a sad ending.",
+  "example_en": "It was a tragedy when the old library burned down.",
+  "example_fa": "سوختن کتابخانه‌ی قدیمی یک فاجعه بود.",
+  "family": [
+   "tragic"
+  ]
+ },
+ {
+  "lemma": "pedestrian",
+  "pos": "noun",
+  "fa_meanings": [
+   "عابر پیاده",
+   "پیاده",
+   "پیش‌پاافتاده"
+  ],
+  "en_definition": "A person who is walking in the street; as an adjective, also boring and ordinary.",
+  "example_en": "Drivers must stop for pedestrians at the crossing.",
+  "example_fa": "راننده‌ها باید جلوی خط عابر بایستند تا عابران پیاده رد شوند.",
+  "family": [
+   "pedestrians"
+  ]
+ },
+ {
+  "lemma": "glance",
+  "pos": "verb",
+  "fa_meanings": [
+   "نگاهی انداختن",
+   "نگاه سریع",
+   "نیم‌نگاه"
+  ],
+  "en_definition": "To look at something quickly; also a quick look.",
+  "example_en": "She glanced at her phone and smiled.",
+  "example_fa": "نگاهی به گوشی‌اش انداخت و لبخند زد.",
+  "family": [
+   "glances"
+  ]
+ },
+ {
+  "lemma": "budget",
+  "pos": "noun",
+  "fa_meanings": [
+   "بودجه",
+   "بودجه‌بندی کردن"
+  ],
+  "en_definition": "The amount of money you have or plan to spend on something.",
+  "example_en": "Our budget for the trip is very small this year.",
+  "example_fa": "بودجه‌ی سفرمان امسال خیلی کم است.",
+  "family": [
+   "budgeting"
+  ]
+ },
+ {
+  "lemma": "nimble",
+  "pos": "adjective",
+  "fa_meanings": [
+   "چابک",
+   "فرز",
+   "تیزهوش"
+  ],
+  "en_definition": "Able to move quickly and easily; also quick to think.",
+  "example_en": "The nimble cat jumped onto the high wall.",
+  "example_fa": "گربه‌ی فرز روی دیوار بلند پرید.",
+  "family": [
+   "nimbly"
+  ]
+ },
+ {
+  "lemma": "manipulate",
+  "pos": "verb",
+  "fa_meanings": [
+   "دستکاری کردن",
+   "فریب دادن و کنترل کردن",
+   "با دست جابه‌جا کردن"
+  ],
+  "en_definition": "To control someone or something in a clever, often unfair way; also to move something with your hands.",
+  "example_en": "He manipulates his younger brother into doing his chores.",
+  "example_fa": "با زرنگی برادر کوچکش را وادار می‌کند کارهای او را انجام دهد.",
+  "family": [
+   "manipulation",
+   "manipulative"
+  ]
+ },
+ {
+  "lemma": "reckless",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌پروا",
+   "بی‌احتیاط",
+   "بی‌ملاحظه"
+  ],
+  "en_definition": "Not caring about danger or about what might happen.",
+  "example_en": "Reckless driving causes many accidents on this road.",
+  "example_fa": "رانندگی بی‌پروا باعث تصادف‌های زیادی در این جاده می‌شود.",
+  "family": [
+   "recklessly"
+  ]
+ },
+ {
+  "lemma": "horrid",
+  "pos": "adjective",
+  "fa_meanings": [
+   "وحشتناک",
+   "نفرت‌انگیز",
+   "بدجنس"
+  ],
+  "en_definition": "Very unpleasant or unkind.",
+  "example_en": "The medicine had a horrid taste.",
+  "example_fa": "دارو مزه‌ی وحشتناکی داشت.",
+  "family": [
+   "horror",
+   "horrible"
+  ]
+ },
+ {
+  "lemma": "rave",
+  "pos": "verb",
+  "fa_meanings": [
+   "با شور تعریف کردن",
+   "هذیان گفتن",
+   "داد و فریاد کردن"
+  ],
+  "en_definition": "To talk about something with great excitement and praise; also to talk wildly or angrily.",
+  "example_en": "Everyone is raving about the new pizza place.",
+  "example_fa": "همه از پیتزافروشی جدید تعریف می‌کنند.",
+  "family": [
+   "raving"
+  ]
+ },
+ {
+  "lemma": "economical",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مقرون‌به‌صرفه",
+   "باصرفه",
+   "صرفه‌جو"
+  ],
+  "en_definition": "Not using much money, fuel or other things.",
+  "example_en": "A small car is more economical for city driving.",
+  "example_fa": "ماشین کوچک برای رانندگی در شهر مقرون‌به‌صرفه‌تر است.",
+  "family": [
+   "economy",
+   "economic"
+  ]
+ },
+ {
+  "lemma": "lubricate",
+  "pos": "verb",
+  "fa_meanings": [
+   "روغن‌کاری کردن",
+   "روان کردن",
+   "چرب کردن"
+  ],
+  "en_definition": "To put oil on the parts of a machine so they move easily.",
+  "example_en": "You should lubricate your bike chain once a month.",
+  "example_fa": "زنجیر دوچرخه‌تان را باید ماهی یک بار روغن‌کاری کنید.",
+  "family": [
+   "lubricant"
+  ]
+ },
+ {
+  "lemma": "ingenious",
+  "pos": "adjective",
+  "fa_meanings": [
+   "هوشمندانه",
+   "مبتکرانه",
+   "خلاق"
+  ],
+  "en_definition": "Very clever and new; good at inventing things.",
+  "example_en": "My dad found an ingenious way to keep the cat off the table.",
+  "example_fa": "پدرم راه هوشمندانه‌ای پیدا کرد تا گربه را از روی میز دور نگه دارد.",
+  "family": [
+   "ingenuity"
+  ]
+ }
+]

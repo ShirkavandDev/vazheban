@@ -1,0 +1,183 @@
+[
+ {
+  "lemma": "possible",
+  "pos": "adjective",
+  "fa_meanings": [
+   "ممکن",
+   "شدنی",
+   "امکان‌پذیر"
+  ],
+  "en_definition": "Able to happen or be done.",
+  "example_en": "Is it possible to change my ticket to next week?",
+  "example_fa": "امکان دارد بلیتم را به هفته‌ی بعد تغییر بدهم؟",
+  "family": [
+   "possibility",
+   "possibly",
+   "impossible"
+  ]
+ },
+ {
+  "lemma": "compel",
+  "pos": "verb",
+  "fa_meanings": [
+   "مجبور کردن",
+   "وادار کردن"
+  ],
+  "en_definition": "To force someone to do something.",
+  "example_en": "The heavy snow compelled us to stay one more night.",
+  "example_fa": "برف سنگین ما را مجبور کرد یک شب دیگر بمانیم.",
+  "family": [
+   "compulsory",
+   "compelling"
+  ]
+ },
+ {
+  "lemma": "awkward",
+  "pos": "adjective",
+  "fa_meanings": [
+   "ناجور",
+   "معذب",
+   "دست‌وپاچلفتی"
+  ],
+  "en_definition": "Making you feel uncomfortable or embarrassed; also not moving easily.",
+  "example_en": "There was an awkward silence after he told the joke.",
+  "example_fa": "بعد از اینکه جوکش را گفت، سکوتی ناجور برقرار شد.",
+  "family": [
+   "awkwardly",
+   "awkwardness"
+  ]
+ },
+ {
+  "lemma": "venture",
+  "pos": "noun",
+  "fa_meanings": [
+   "کار مخاطره‌آمیز",
+   "سرمایه‌گذاری پرخطر",
+   "جرئت کردن"
+  ],
+  "en_definition": "A new and risky project, especially in business; also to go somewhere risky.",
+  "example_en": "Opening a café with his friends was his first business venture.",
+  "example_fa": "باز کردن کافه با دوستانش اولین تجربه‌ی کسب‌وکارش بود.",
+  "family": [
+   "adventure"
+  ]
+ },
+ {
+  "lemma": "awesome",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شگفت‌انگیز",
+   "باشکوه",
+   "فوق‌العاده"
+  ],
+  "en_definition": "Very impressive and making you feel respect or a little fear; in everyday speech, very good.",
+  "example_en": "The view from the top of Damavand was awesome.",
+  "example_fa": "منظره از قله‌ی دماوند شگفت‌انگیز بود.",
+  "family": [
+   "awe"
+  ]
+ },
+ {
+  "lemma": "guide",
+  "pos": "noun",
+  "fa_meanings": [
+   "راهنما",
+   "راهنمایی کردن",
+   "کتاب راهنما"
+  ],
+  "en_definition": "A person who shows visitors around; also a book of information; also to show someone the way.",
+  "example_en": "Our guide showed us the oldest parts of the palace.",
+  "example_fa": "راهنمای ما قدیمی‌ترین بخش‌های کاخ را نشانمان داد.",
+  "family": [
+   "guidance",
+   "guided"
+  ]
+ },
+ {
+  "lemma": "quench",
+  "pos": "verb",
+  "fa_meanings": [
+   "رفع کردن تشنگی",
+   "خاموش کردن",
+   "فرو نشاندن"
+  ],
+  "en_definition": "To stop your thirst by drinking; also to put out a fire.",
+  "example_en": "A glass of cold doogh quenched my thirst.",
+  "example_fa": "یک لیوان دوغ خنک تشنگی‌ام را برطرف کرد.",
+  "family": []
+ },
+ {
+  "lemma": "betray",
+  "pos": "verb",
+  "fa_meanings": [
+   "خیانت کردن به",
+   "لو دادن",
+   "فاش کردن"
+  ],
+  "en_definition": "To hurt someone who trusts you, for example by telling their secrets.",
+  "example_en": "He betrayed my trust by telling everyone my secret.",
+  "example_fa": "با گفتن رازم به همه، به اعتمادم خیانت کرد.",
+  "family": [
+   "betrayal"
+  ]
+ },
+ {
+  "lemma": "utter",
+  "pos": "adjective",
+  "fa_meanings": [
+   "کامل",
+   "محض",
+   "به زبان آوردن"
+  ],
+  "en_definition": "Complete or total; also (as a verb) to say something.",
+  "example_en": "The party was an utter disaster.",
+  "example_fa": "مهمانی یک فاجعه‌ی تمام‌عیار بود.",
+  "family": [
+   "utterly"
+  ]
+ },
+ {
+  "lemma": "pacify",
+  "pos": "verb",
+  "fa_meanings": [
+   "آرام کردن",
+   "ساکت کردن",
+   "دلجویی کردن"
+  ],
+  "en_definition": "To make someone who is angry or upset calm.",
+  "example_en": "She gave the crying baby a toy to pacify him.",
+  "example_fa": "به بچه‌ی گریان اسباب‌بازی داد تا آرامش کند.",
+  "family": [
+   "pacifier"
+  ]
+ },
+ {
+  "lemma": "respond",
+  "pos": "verb",
+  "fa_meanings": [
+   "پاسخ دادن",
+   "واکنش نشان دادن"
+  ],
+  "en_definition": "To answer; also to react to something.",
+  "example_en": "She hasn't responded to my email yet.",
+  "example_fa": "هنوز به ایمیلم جواب نداده است.",
+  "family": [
+   "response",
+   "responsive"
+  ]
+ },
+ {
+  "lemma": "beckon",
+  "pos": "verb",
+  "fa_meanings": [
+   "با اشاره صدا زدن",
+   "اشاره کردن"
+  ],
+  "en_definition": "To move your hand to tell someone to come closer.",
+  "example_en": "The teacher beckoned me to come to the front of the class.",
+  "example_fa": "معلم با اشاره صدایم زد که جلوی کلاس بروم.",
+  "family": [
+   "beckoned"
+  ]
+ }
+]

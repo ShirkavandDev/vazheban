@@ -1,11 +1,38 @@
 """Check data/build/*.json, print coverage, write data/build/missing.txt. Exit 1 on failure."""
 import json
+import re
 import sys
 from collections import Counter
 
-from build_words import excluded, read_banks
+from build_words import CURATED_FIELDS, excluded, read_banks
+from fa import ZWNJ
 from fetch import BUILD, DATA, SOURCES
 from schema import Word
+
+
+def curated_errors(banks: dict) -> tuple[list[str], int]:
+    """Problems in data/curated/504_lesson_XX.json (wrong lesson, missing field, bad Persian)."""
+    errors, n = [], 0
+    for f in sorted((DATA / "curated").glob("504_lesson_*.json")):
+        lesson = int(f.stem.rsplit("_", 1)[1])
+        for e in json.loads(f.read_text("utf-8")):
+            n += 1
+            lemma = e.get("lemma", "?")
+            where = f"{f.name} {lemma}:"
+            if not any(b.slug == "504" and b.lesson == lesson for b in banks.get(lemma, [])):
+                errors.append(f"{where} not a lesson-{lesson} 504 word")
+            if missing := [k for k in CURATED_FIELDS if not e.get(k) and not (k == "family" and k in e)]:
+                errors.append(f"{where} missing {missing}")
+            stem = lemma[:-1] if len(lemma) > 4 and lemma[-1] in "ey" else lemma
+            forms = [stem, *e.get("family", [])]
+            if not any(re.search(rf"\b{re.escape(x)}", e.get("example_en", ""), re.I) for x in forms):
+                errors.append(f"{where} example_en doesn't use the word")
+            for text in [*e.get("fa_meanings", []), e.get("example_fa", "")]:
+                if re.search(r"[A-Za-zيكة]", text):
+                    errors.append(f"{where} Latin or Arabic letters in «{text}»")
+                if re.search(rf"(?<!\S)(ن?می) |{ZWNJ}{{2}}| {ZWNJ}|{ZWNJ} | (ها|های|تر|ترین)(?!\S)", text):
+                    errors.append(f"{where} ZWNJ/spacing in «{text}»")
+    return errors, n
 
 
 def main() -> None:
@@ -31,6 +58,8 @@ def main() -> None:
         (not set(json.loads((BUILD / "pseudowords.json").read_text("utf-8"))) & set(banks),
          "a pseudoword is a real bank word"),
     ] if not ok]
+    cur_errors, n_curated = curated_errors(banks)
+    errors += cur_errors
 
     missing = []
     for lemma in sorted(banks):
@@ -48,6 +77,7 @@ def main() -> None:
     print(f"IPA:                {pct(lambda w: w.ipa):.1f}%")
     print(f"audio:              {pct(lambda w: w.audio_url):.1f}%")
     print(f"part of speech:     {pct(lambda w: w.pos != 'unknown'):.1f}%")
+    print(f"curated 504 entries: {n_curated} of 504")
     print(f"missing.txt: {len(missing)} lemmas with a gap")
     for e in errors:
         print("FAIL:", e)

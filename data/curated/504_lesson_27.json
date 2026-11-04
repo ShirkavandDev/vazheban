@@ -1,0 +1,182 @@
+[
+ {
+  "lemma": "despite",
+  "pos": "preposition",
+  "fa_meanings": [
+   "با وجود",
+   "با اینکه",
+   "علی‌رغم"
+  ],
+  "en_definition": "Even though something happens or is true.",
+  "example_en": "Despite the rain, we went for a walk.",
+  "example_fa": "با وجود باران، به پیاده‌روی رفتیم.",
+  "family": []
+ },
+ {
+  "lemma": "disrupt",
+  "pos": "verb",
+  "fa_meanings": [
+   "مختل کردن",
+   "به هم زدن"
+  ],
+  "en_definition": "To stop something from continuing normally.",
+  "example_en": "The strike disrupted train services across the country.",
+  "example_fa": "اعتصاب حرکت قطارها را در سراسر کشور مختل کرد.",
+  "family": [
+   "disruption",
+   "disruptive"
+  ]
+ },
+ {
+  "lemma": "rash",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عجولانه",
+   "سنجیده‌نشده",
+   "جوش پوستی"
+  ],
+  "en_definition": "Done too quickly without thinking; also (as a noun) red spots on the skin.",
+  "example_en": "Don't make a rash decision; think about it overnight.",
+  "example_fa": "تصمیم عجولانه نگیر؛ یک شب درباره‌اش فکر کن.",
+  "family": [
+   "rashly"
+  ]
+ },
+ {
+  "lemma": "rapid",
+  "pos": "adjective",
+  "fa_meanings": [
+   "سریع",
+   "تند"
+  ],
+  "en_definition": "Happening very quickly.",
+  "example_en": "The city has seen rapid growth in the last ten years.",
+  "example_fa": "شهر در ده سال گذشته رشد سریعی داشته است.",
+  "family": [
+   "rapidly"
+  ]
+ },
+ {
+  "lemma": "exhaust",
+  "pos": "verb",
+  "fa_meanings": [
+   "از پا انداختن",
+   "تمام کردن",
+   "اگزوز"
+  ],
+  "en_definition": "To make someone very tired; also to use something up completely.",
+  "example_en": "The long hike exhausted us.",
+  "example_fa": "کوه‌پیمایی طولانی حسابی خسته‌مان کرد.",
+  "family": [
+   "exhausted",
+   "exhaustion"
+  ]
+ },
+ {
+  "lemma": "severity",
+  "pos": "noun",
+  "fa_meanings": [
+   "شدت",
+   "سختی",
+   "سخت‌گیری"
+  ],
+  "en_definition": "How serious or bad something is; also strictness.",
+  "example_en": "Doctors were surprised by the severity of his injuries.",
+  "example_fa": "پزشکان از شدت جراحت‌های او تعجب کردند.",
+  "family": [
+   "severe",
+   "severely"
+  ]
+ },
+ {
+  "lemma": "feeble",
+  "pos": "adjective",
+  "fa_meanings": [
+   "ضعیف",
+   "ناتوان",
+   "سست"
+  ],
+  "en_definition": "Very weak.",
+  "example_en": "My grandmother's voice was feeble after her illness.",
+  "example_fa": "صدای مادربزرگم بعد از بیماری ضعیف شده بود.",
+  "family": [
+   "feebly"
+  ]
+ },
+ {
+  "lemma": "unite",
+  "pos": "verb",
+  "fa_meanings": [
+   "متحد کردن",
+   "یکی شدن",
+   "گرد هم آوردن"
+  ],
+  "en_definition": "To join together, or to bring people together, for a shared purpose.",
+  "example_en": "The football match united the whole country for one night.",
+  "example_fa": "آن مسابقه‌ی فوتبال یک شب همه‌ی کشور را یکدل کرد.",
+  "family": [
+   "unity",
+   "united"
+  ]
+ },
+ {
+  "lemma": "cease",
+  "pos": "verb",
+  "fa_meanings": [
+   "متوقف شدن",
+   "دست کشیدن",
+   "پایان دادن"
+  ],
+  "en_definition": "To stop (a formal word).",
+  "example_en": "The noise finally ceased at midnight.",
+  "example_fa": "سروصدا بالاخره نیمه‌شب قطع شد.",
+  "family": [
+   "ceaseless"
+  ]
+ },
+ {
+  "lemma": "thrifty",
+  "pos": "adjective",
+  "fa_meanings": [
+   "صرفه‌جو",
+   "مقتصد",
+   "قناعت‌پیشه"
+  ],
+  "en_definition": "Careful with money and not wasting it.",
+  "example_en": "My thrifty aunt reuses every plastic bag.",
+  "example_fa": "خاله‌ی صرفه‌جویم هر کیسه‌ی پلاستیکی را دوباره استفاده می‌کند.",
+  "family": [
+   "thrift"
+  ]
+ },
+ {
+  "lemma": "miserly",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خسیس",
+   "ناخن‌خشک",
+   "تنگ‌نظر"
+  ],
+  "en_definition": "Hating to spend money, even when it is needed.",
+  "example_en": "The miserly old man never turned on the heater.",
+  "example_fa": "پیرمرد خسیس هیچ‌وقت بخاری را روشن نمی‌کرد.",
+  "family": [
+   "miser"
+  ]
+ },
+ {
+  "lemma": "monarch",
+  "pos": "noun",
+  "fa_meanings": [
+   "پادشاه",
+   "فرمانروا",
+   "ملکه"
+  ],
+  "en_definition": "A king or queen.",
+  "example_en": "The monarch waved to the crowd from the balcony.",
+  "example_fa": "پادشاه از بالکن برای جمعیت دست تکان داد.",
+  "family": [
+   "monarchy"
+  ]
+ }
+]

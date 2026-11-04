@@ -1,0 +1,185 @@
+[
+ {
+  "lemma": "unruly",
+  "pos": "adjective",
+  "fa_meanings": [
+   "سرکش",
+   "بی‌انضباط",
+   "نامرتب"
+  ],
+  "en_definition": "Difficult to control; also (of hair) messy.",
+  "example_en": "The teacher could not control the unruly class.",
+  "example_fa": "معلم نمی‌توانست کلاس شلوغ و بی‌انضباط را کنترل کند.",
+  "family": [
+   "unruliness"
+  ]
+ },
+ {
+  "lemma": "rival",
+  "pos": "noun",
+  "fa_meanings": [
+   "رقیب",
+   "حریف",
+   "رقابت کردن"
+  ],
+  "en_definition": "A person or group that tries to do better than another.",
+  "example_en": "The two rival cafés on our street both sell great cake.",
+  "example_fa": "دو کافه‌ی رقیب در خیابان ما هر دو کیک عالی می‌فروشند.",
+  "family": [
+   "rivalry"
+  ]
+ },
+ {
+  "lemma": "violent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خشن",
+   "شدید",
+   "تند"
+  ],
+  "en_definition": "Using force to hurt people; also very strong, like a violent storm.",
+  "example_en": "I don't let my children watch violent movies.",
+  "example_fa": "اجازه نمی‌دهم بچه‌هایم فیلم‌های خشن ببینند.",
+  "family": [
+   "violence",
+   "violently"
+  ]
+ },
+ {
+  "lemma": "brutal",
+  "pos": "adjective",
+  "fa_meanings": [
+   "وحشیانه",
+   "بی‌رحمانه",
+   "طاقت‌فرسا"
+  ],
+  "en_definition": "Very cruel; also very hard to bear.",
+  "example_en": "The brutal heat of August kept everyone indoors.",
+  "example_fa": "گرمای طاقت‌فرسای مرداد همه را در خانه نگه داشت.",
+  "family": [
+   "brutality",
+   "brutally"
+  ]
+ },
+ {
+  "lemma": "opponent",
+  "pos": "noun",
+  "fa_meanings": [
+   "حریف",
+   "رقیب",
+   "مخالف"
+  ],
+  "en_definition": "A person you play or fight against; also someone who disagrees with an idea.",
+  "example_en": "My opponent in the chess match was only ten years old.",
+  "example_fa": "حریفم در مسابقه‌ی شطرنج فقط ده سال داشت.",
+  "family": [
+   "oppose",
+   "opposition"
+  ]
+ },
+ {
+  "lemma": "brawl",
+  "pos": "noun",
+  "fa_meanings": [
+   "دعوا",
+   "زدوخورد",
+   "کتک‌کاری"
+  ],
+  "en_definition": "A noisy, rough fight between people, often in a public place.",
+  "example_en": "A brawl broke out between fans after the match.",
+  "example_fa": "بعد از بازی، بین هواداران زدوخورد درگرفت.",
+  "family": [
+   "brawls"
+  ]
+ },
+ {
+  "lemma": "duplicate",
+  "pos": "noun",
+  "fa_meanings": [
+   "نسخه‌ی دوم",
+   "رونوشت",
+   "تکثیر کردن"
+  ],
+  "en_definition": "An exact copy of something; also to make such a copy.",
+  "example_en": "I gave my neighbor a duplicate of my house key.",
+  "example_fa": "یک کلید یدک خانه‌ام را به همسایه دادم.",
+  "family": [
+   "duplication"
+  ]
+ },
+ {
+  "lemma": "vicious",
+  "pos": "adjective",
+  "fa_meanings": [
+   "وحشی و خطرناک",
+   "بدجنس",
+   "بی‌رحمانه"
+  ],
+  "en_definition": "Violent and dangerous; also cruel and meant to hurt.",
+  "example_en": "The neighbor's dog looks vicious, but it's actually very friendly.",
+  "example_fa": "سگ همسایه خطرناک به نظر می‌رسد، اما در واقع خیلی مهربان است.",
+  "family": [
+   "viciously"
+  ]
+ },
+ {
+  "lemma": "whirling",
+  "pos": "adjective",
+  "fa_meanings": [
+   "چرخان",
+   "چرخ‌زنان",
+   "در حال چرخش"
+  ],
+  "en_definition": "Turning around and around very fast.",
+  "example_en": "The whirling fan made a soft noise all night.",
+  "example_fa": "پنکه‌ی چرخان تمام شب صدای آرامی می‌داد.",
+  "family": [
+   "whirl",
+   "whirlwind"
+  ]
+ },
+ {
+  "lemma": "underdog",
+  "pos": "noun",
+  "fa_meanings": [
+   "طرف ضعیف‌تر",
+   "تیم ضعیف‌تر",
+   "بازنده‌ی احتمالی"
+  ],
+  "en_definition": "The person or team that most people expect to lose.",
+  "example_en": "Everyone was cheering for the underdog in the final.",
+  "example_fa": "در فینال همه طرفدار تیم ضعیف‌تر بودند.",
+  "family": []
+ },
+ {
+  "lemma": "thrust",
+  "pos": "verb",
+  "fa_meanings": [
+   "فرو کردن",
+   "هل دادن",
+   "نیروی پیش‌رانش"
+  ],
+  "en_definition": "To push something suddenly and strongly; also the main idea of something.",
+  "example_en": "He thrust his hands into his pockets because of the cold.",
+  "example_fa": "به‌خاطر سرما دست‌هایش را توی جیبش فرو برد.",
+  "family": [
+   "thrusting"
+  ]
+ },
+ {
+  "lemma": "bewildered",
+  "pos": "adjective",
+  "fa_meanings": [
+   "گیج",
+   "سردرگم",
+   "مبهوت"
+  ],
+  "en_definition": "Very confused and not sure what to do.",
+  "example_en": "The tourist looked bewildered by the map of the metro.",
+  "example_fa": "توریست با دیدن نقشه‌ی مترو گیج به نظر می‌رسید.",
+  "family": [
+   "bewilder",
+   "bewildering"
+  ]
+ }
+]

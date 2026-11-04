@@ -1,0 +1,191 @@
+[
+ {
+  "lemma": "corpse",
+  "pos": "noun",
+  "fa_meanings": [
+   "جسد",
+   "جنازه",
+   "نعش"
+  ],
+  "en_definition": "A dead body, usually of a person.",
+  "example_en": "In the film, the detective finds a corpse in the garden.",
+  "example_fa": "در فیلم، کارآگاه جسدی را در باغ پیدا می‌کند.",
+  "family": [
+   "corpses"
+  ]
+ },
+ {
+  "lemma": "conceal",
+  "pos": "verb",
+  "fa_meanings": [
+   "پنهان کردن",
+   "مخفی کردن",
+   "کتمان کردن"
+  ],
+  "en_definition": "To hide something or keep it secret.",
+  "example_en": "He tried to conceal his disappointment, but his face showed it.",
+  "example_fa": "سعی کرد ناامیدی‌اش را پنهان کند، اما چهره‌اش آن را لو داد.",
+  "family": [
+   "concealed",
+   "concealment"
+  ]
+ },
+ {
+  "lemma": "dismal",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دلگیر",
+   "غم‌انگیز",
+   "افتضاح"
+  ],
+  "en_definition": "Sad and without hope; also very bad.",
+  "example_en": "It was a dismal, rainy Monday, and nobody wanted to leave the house.",
+  "example_fa": "دوشنبه‌ای دلگیر و بارانی بود و هیچ‌کس دلش نمی‌خواست از خانه بیرون برود.",
+  "family": [
+   "dismally"
+  ]
+ },
+ {
+  "lemma": "frigid",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بسیار سرد",
+   "یخ‌زده",
+   "سرد و بی‌احساس"
+  ],
+  "en_definition": "Extremely cold; also not friendly or warm in feeling.",
+  "example_en": "We stayed inside all day because of the frigid wind.",
+  "example_fa": "به‌خاطر باد سرد و سوزناک، تمام روز در خانه ماندیم.",
+  "family": [
+   "frigidly"
+  ]
+ },
+ {
+  "lemma": "inhabit",
+  "pos": "verb",
+  "fa_meanings": [
+   "ساکن بودن در",
+   "زندگی کردن در",
+   "سکونت داشتن"
+  ],
+  "en_definition": "To live in a place.",
+  "example_en": "Many kinds of birds inhabit the forests near our village.",
+  "example_fa": "گونه‌های زیادی از پرندگان در جنگل‌های نزدیک روستای ما زندگی می‌کنند.",
+  "family": [
+   "inhabitant",
+   "inhabited",
+   "uninhabited"
+  ]
+ },
+ {
+  "lemma": "numb",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌حس",
+   "کرخت",
+   "مات‌ومبهوت"
+  ],
+  "en_definition": "Unable to feel anything in a part of your body; also unable to react because of shock.",
+  "example_en": "After an hour in the snow, my fingers were completely numb.",
+  "example_fa": "بعد از یک ساعت در برف، انگشت‌هایم کاملاً بی‌حس شده بودند.",
+  "family": [
+   "numbness",
+   "numbly"
+  ]
+ },
+ {
+  "lemma": "peril",
+  "pos": "noun",
+  "fa_meanings": [
+   "خطر",
+   "مخاطره",
+   "خطر جدی"
+  ],
+  "en_definition": "Serious danger.",
+  "example_en": "The sailors were in great peril when the storm hit their boat.",
+  "example_fa": "وقتی طوفان به قایقشان رسید، جان ملوان‌ها در خطر جدی بود.",
+  "family": [
+   "perilous",
+   "perilously"
+  ]
+ },
+ {
+  "lemma": "recline",
+  "pos": "verb",
+  "fa_meanings": [
+   "لم دادن",
+   "به عقب تکیه دادن",
+   "خواباندن پشتی صندلی"
+  ],
+  "en_definition": "To lean or lie back in a relaxed way.",
+  "example_en": "You can recline your seat once the plane has taken off.",
+  "example_fa": "بعد از بلند شدن هواپیما می‌توانید پشتی صندلی‌تان را بخوابانید.",
+  "family": [
+   "reclining",
+   "recliner"
+  ]
+ },
+ {
+  "lemma": "shriek",
+  "pos": "verb",
+  "fa_meanings": [
+   "جیغ کشیدن",
+   "جیغ",
+   "فریاد"
+  ],
+  "en_definition": "To make a short, loud, high sound because you are scared, excited or laughing.",
+  "example_en": "The children shrieked with joy when they saw the puppy.",
+  "example_fa": "بچه‌ها وقتی توله‌سگ را دیدند از خوشحالی جیغ کشیدند.",
+  "family": [
+   "shrieks",
+   "shrieked"
+  ]
+ },
+ {
+  "lemma": "sinister",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شوم",
+   "بدشگون",
+   "تهدیدآمیز"
+  ],
+  "en_definition": "Seeming evil or dangerous.",
+  "example_en": "There was something sinister about the man who kept watching our house.",
+  "example_fa": "در مردی که مدام خانه‌مان را می‌پایید چیزی شوم و نگران‌کننده بود.",
+  "family": [
+   "sinisterly"
+  ]
+ },
+ {
+  "lemma": "tempt",
+  "pos": "verb",
+  "fa_meanings": [
+   "وسوسه کردن",
+   "ترغیب کردن",
+   "فریفتن"
+  ],
+  "en_definition": "To make someone want to do or have something, especially something they shouldn't.",
+  "example_en": "The smell of fresh bread tempted me to buy more than I needed.",
+  "example_fa": "بوی نان تازه وسوسه‌ام کرد بیشتر از نیازم بخرم.",
+  "family": [
+   "temptation",
+   "tempting"
+  ]
+ },
+ {
+  "lemma": "wager",
+  "pos": "noun",
+  "fa_meanings": [
+   "شرط",
+   "شرط‌بندی",
+   "شرط بستن"
+  ],
+  "en_definition": "An agreement to risk money or something else on the result of an event; a bet.",
+  "example_en": "My friend made a wager that it would snow before the end of the week.",
+  "example_fa": "دوستم شرط بست که تا آخر هفته برف می‌بارد.",
+  "family": [
+   "wagers",
+   "wagered"
+  ]
+ }
+]

@@ -1,0 +1,186 @@
+[
+ {
+  "lemma": "excel",
+  "pos": "verb",
+  "fa_meanings": [
+   "عالی بودن",
+   "برتری داشتن",
+   "درخشیدن"
+  ],
+  "en_definition": "To be extremely good at something.",
+  "example_en": "She excels at math but finds history boring.",
+  "example_fa": "او در ریاضی می‌درخشد، اما تاریخ به نظرش خسته‌کننده است.",
+  "family": [
+   "excellent",
+   "excellence"
+  ]
+ },
+ {
+  "lemma": "feminine",
+  "pos": "adjective",
+  "fa_meanings": [
+   "زنانه",
+   "مؤنث"
+  ],
+  "en_definition": "Having qualities that people think of as typical of women.",
+  "example_en": "Her handwriting is neat and feminine.",
+  "example_fa": "دست‌خطش مرتب و زنانه است.",
+  "family": [
+   "femininity",
+   "female"
+  ]
+ },
+ {
+  "lemma": "mount",
+  "pos": "verb",
+  "fa_meanings": [
+   "نصب کردن",
+   "سوار شدن",
+   "بالا رفتن"
+  ],
+  "en_definition": "To fix something onto a wall or stand; also to get on a horse or bike, or to go up.",
+  "example_en": "We mounted the TV on the wall above the sofa.",
+  "example_fa": "تلویزیون را روی دیوار بالای مبل نصب کردیم.",
+  "family": [
+   "mounted"
+  ]
+ },
+ {
+  "lemma": "compete",
+  "pos": "verb",
+  "fa_meanings": [
+   "رقابت کردن",
+   "مسابقه دادن",
+   "شرکت کردن"
+  ],
+  "en_definition": "To try to win against others in a game, race or business.",
+  "example_en": "Ten teams will compete in the school football tournament.",
+  "example_fa": "ده تیم در مسابقات فوتبال مدرسه رقابت خواهند کرد.",
+  "family": [
+   "competition",
+   "competitor",
+   "competitive"
+  ]
+ },
+ {
+  "lemma": "dread",
+  "pos": "verb",
+  "fa_meanings": [
+   "وحشت داشتن از",
+   "ترسیدن از",
+   "ترس"
+  ],
+  "en_definition": "To be very afraid of something that will or might happen.",
+  "example_en": "I dread going to the dentist.",
+  "example_fa": "از رفتن به دندان‌پزشکی وحشت دارم.",
+  "family": [
+   "dreadful"
+  ]
+ },
+ {
+  "lemma": "masculine",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مردانه",
+   "مذکر"
+  ],
+  "en_definition": "Having qualities that people think of as typical of men.",
+  "example_en": "He has a deep, masculine voice.",
+  "example_fa": "صدایی بم و مردانه دارد.",
+  "family": [
+   "masculinity",
+   "male"
+  ]
+ },
+ {
+  "lemma": "menace",
+  "pos": "noun",
+  "fa_meanings": [
+   "تهدید",
+   "خطر",
+   "مایه‌ی دردسر"
+  ],
+  "en_definition": "Someone or something that is dangerous or causes trouble.",
+  "example_en": "Speeding drivers are a menace to children near schools.",
+  "example_fa": "راننده‌هایی که با سرعت زیاد می‌رانند، برای بچه‌های اطراف مدرسه‌ها خطر جدی هستند.",
+  "family": [
+   "menacing"
+  ]
+ },
+ {
+  "lemma": "tendency",
+  "pos": "noun",
+  "fa_meanings": [
+   "گرایش",
+   "تمایل",
+   "عادت"
+  ],
+  "en_definition": "Something that a person or thing often does or is likely to do.",
+  "example_en": "My brother has a tendency to talk too much when he is nervous.",
+  "example_fa": "برادرم وقتی مضطرب است، معمولاً زیادی حرف می‌زند.",
+  "family": [
+   "tend"
+  ]
+ },
+ {
+  "lemma": "underestimate",
+  "pos": "verb",
+  "fa_meanings": [
+   "دست‌کم گرفتن",
+   "کم برآورد کردن"
+  ],
+  "en_definition": "To think something is smaller, easier or weaker than it really is.",
+  "example_en": "Don't underestimate how long the drive to the north will take.",
+  "example_fa": "مدت رانندگی تا شمال را دست‌کم نگیر.",
+  "family": [
+   "estimate",
+   "overestimate"
+  ]
+ },
+ {
+  "lemma": "victorious",
+  "pos": "adjective",
+  "fa_meanings": [
+   "پیروز",
+   "فاتح",
+   "موفق"
+  ],
+  "en_definition": "Having won a game, competition or war.",
+  "example_en": "The victorious team danced on the field after the final.",
+  "example_fa": "تیم پیروز بعد از فینال در زمین رقصید.",
+  "family": [
+   "victory"
+  ]
+ },
+ {
+  "lemma": "numerous",
+  "pos": "adjective",
+  "fa_meanings": [
+   "متعدد",
+   "پرشمار",
+   "بسیار"
+  ],
+  "en_definition": "Many.",
+  "example_en": "I have called him numerous times, but he never answers.",
+  "example_fa": "بارها به او زنگ زده‌ام، اما هیچ‌وقت جواب نمی‌دهد.",
+  "family": [
+   "number"
+  ]
+ },
+ {
+  "lemma": "flexible",
+  "pos": "adjective",
+  "fa_meanings": [
+   "انعطاف‌پذیر",
+   "منعطف",
+   "خم‌شو"
+  ],
+  "en_definition": "Able to bend easily; also able to change to suit new situations.",
+  "example_en": "My new job has flexible hours, so I can start late on Mondays.",
+  "example_fa": "ساعت کار شغل جدیدم انعطاف‌پذیر است، پس دوشنبه‌ها می‌توانم دیرتر شروع کنم.",
+  "family": [
+   "flexibility",
+   "inflexible"
+  ]
+ }
+]

@@ -1,0 +1,191 @@
+[
+ {
+  "lemma": "vapor",
+  "pos": "noun",
+  "fa_meanings": [
+   "بخار",
+   "مه",
+   "دمه"
+  ],
+  "en_definition": "Tiny drops of water or another liquid in the air, like steam.",
+  "example_en": "Vapor rose from my cup of hot tea.",
+  "example_fa": "از فنجان چای داغم بخار بلند می‌شد.",
+  "family": [
+   "vapour",
+   "vaporize",
+   "evaporate"
+  ]
+ },
+ {
+  "lemma": "eliminate",
+  "pos": "verb",
+  "fa_meanings": [
+   "حذف کردن",
+   "از بین بردن",
+   "کنار گذاشتن"
+  ],
+  "en_definition": "To remove or get rid of something completely.",
+  "example_en": "The doctor told me to eliminate sugar from my diet.",
+  "example_fa": "دکتر گفت قند را از رژیم غذایی‌ام حذف کنم.",
+  "family": [
+   "elimination"
+  ]
+ },
+ {
+  "lemma": "villain",
+  "pos": "noun",
+  "fa_meanings": [
+   "شخصیت منفی",
+   "تبهکار",
+   "آدم بدجنس"
+  ],
+  "en_definition": "A bad person, especially the main bad character in a story or film.",
+  "example_en": "The villain in this movie is more interesting than the hero.",
+  "example_fa": "شخصیت منفی این فیلم از قهرمانش جذاب‌تر است.",
+  "family": [
+   "villainous",
+   "villainy"
+  ]
+ },
+ {
+  "lemma": "dense",
+  "pos": "adjective",
+  "fa_meanings": [
+   "انبوه",
+   "متراکم",
+   "غلیظ"
+  ],
+  "en_definition": "Thick; with things or people very close together.",
+  "example_en": "We got lost for an hour in the dense forest.",
+  "example_fa": "یک ساعت در جنگل انبوه گم شدیم.",
+  "family": [
+   "density",
+   "densely"
+  ]
+ },
+ {
+  "lemma": "utilize",
+  "pos": "verb",
+  "fa_meanings": [
+   "استفاده کردن از",
+   "به کار بردن",
+   "بهره گرفتن از"
+  ],
+  "en_definition": "To use something for a practical purpose.",
+  "example_en": "We can utilize the empty room as a small office.",
+  "example_fa": "می‌توانیم از اتاق خالی به‌عنوان یک دفتر کوچک استفاده کنیم.",
+  "family": [
+   "utilization",
+   "utility"
+  ]
+ },
+ {
+  "lemma": "humid",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مرطوب",
+   "شرجی",
+   "نمناک"
+  ],
+  "en_definition": "(Of air or weather) warm and wet.",
+  "example_en": "Summers in the south of Iran are hot and humid.",
+  "example_fa": "تابستان‌های جنوب ایران گرم و شرجی است.",
+  "family": [
+   "humidity"
+  ]
+ },
+ {
+  "lemma": "theory",
+  "pos": "noun",
+  "fa_meanings": [
+   "نظریه",
+   "تئوری",
+   "فرضیه"
+  ],
+  "en_definition": "An idea that tries to explain something; also the ideas behind a subject, not the practice.",
+  "example_en": "I have a theory about why my cat wakes me up at five every morning.",
+  "example_fa": "یک نظریه دارم درباره‌ی اینکه چرا گربه‌ام هر روز ساعت پنج صبح بیدارم می‌کند.",
+  "family": [
+   "theoretical",
+   "theorize"
+  ]
+ },
+ {
+  "lemma": "descend",
+  "pos": "verb",
+  "fa_meanings": [
+   "پایین آمدن",
+   "فرود آمدن",
+   "نزول کردن"
+  ],
+  "en_definition": "To go or come down.",
+  "example_en": "Hold the rail while you descend the stairs.",
+  "example_fa": "موقع پایین آمدن از پله‌ها، نرده را بگیرید.",
+  "family": [
+   "descent",
+   "descendant"
+  ]
+ },
+ {
+  "lemma": "circulate",
+  "pos": "verb",
+  "fa_meanings": [
+   "جریان داشتن",
+   "دست‌به‌دست شدن",
+   "پخش شدن"
+  ],
+  "en_definition": "To move around inside a place or system; to pass from person to person.",
+  "example_en": "Open the window so the fresh air can circulate.",
+  "example_fa": "پنجره را باز کن تا هوای تازه جریان پیدا کند.",
+  "family": [
+   "circulation"
+  ]
+ },
+ {
+  "lemma": "enormous",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عظیم",
+   "بسیار بزرگ",
+   "هنگفت"
+  ],
+  "en_definition": "Very large.",
+  "example_en": "They ordered an enormous pizza and couldn't finish it.",
+  "example_fa": "یک پیتزای خیلی بزرگ سفارش دادند و نتوانستند تمامش کنند.",
+  "family": [
+   "enormously"
+  ]
+ },
+ {
+  "lemma": "predict",
+  "pos": "verb",
+  "fa_meanings": [
+   "پیش‌بینی کردن",
+   "پیشگویی کردن"
+  ],
+  "en_definition": "To say what will happen in the future.",
+  "example_en": "The weather app predicts rain for tomorrow afternoon.",
+  "example_fa": "برنامه‌ی هواشناسی برای فردا بعدازظهر باران پیش‌بینی کرده است.",
+  "family": [
+   "prediction",
+   "predictable",
+   "unpredictable"
+  ]
+ },
+ {
+  "lemma": "vanish",
+  "pos": "verb",
+  "fa_meanings": [
+   "ناپدید شدن",
+   "غیب شدن",
+   "از بین رفتن"
+  ],
+  "en_definition": "To disappear suddenly.",
+  "example_en": "My keys seem to vanish every time I'm in a hurry.",
+  "example_fa": "انگار هر بار که عجله دارم، کلیدهایم غیب می‌شوند.",
+  "family": [
+   "vanished",
+   "vanishing"
+  ]
+ }
+]

@@ -1,0 +1,194 @@
+[
+ {
+  "lemma": "typical",
+  "pos": "adjective",
+  "fa_meanings": [
+   "معمولی",
+   "عادی",
+   "نمونه‌وار"
+  ],
+  "en_definition": "Normal; showing the usual qualities of a person or thing.",
+  "example_en": "A typical day for me starts with tea and the news.",
+  "example_fa": "یک روز معمولی برای من با چای و اخبار شروع می‌شود.",
+  "family": [
+   "typically",
+   "type"
+  ]
+ },
+ {
+  "lemma": "minimum",
+  "pos": "noun",
+  "fa_meanings": [
+   "حداقل",
+   "کمینه",
+   "کمترین"
+  ],
+  "en_definition": "The smallest amount that is possible or allowed.",
+  "example_en": "You need a minimum of six hours of sleep to feel rested.",
+  "example_fa": "برای اینکه سرحال باشید، دست‌کم به شش ساعت خواب نیاز دارید.",
+  "family": [
+   "minimal",
+   "minimize"
+  ]
+ },
+ {
+  "lemma": "scarce",
+  "pos": "adjective",
+  "fa_meanings": [
+   "کمیاب",
+   "نایاب",
+   "اندک"
+  ],
+  "en_definition": "Not enough; hard to find.",
+  "example_en": "Fresh fruit was scarce in the village during the winter.",
+  "example_fa": "در زمستان، میوه‌ی تازه در روستا کمیاب بود.",
+  "family": [
+   "scarcely",
+   "scarcity"
+  ]
+ },
+ {
+  "lemma": "annual",
+  "pos": "adjective",
+  "fa_meanings": [
+   "سالانه",
+   "سالیانه",
+   "یک‌ساله"
+  ],
+  "en_definition": "Happening once every year.",
+  "example_en": "The annual book fair in Tehran attracts thousands of visitors.",
+  "example_fa": "نمایشگاه سالانه‌ی کتاب تهران هزاران بازدیدکننده را جذب می‌کند.",
+  "family": [
+   "annually"
+  ]
+ },
+ {
+  "lemma": "persuade",
+  "pos": "verb",
+  "fa_meanings": [
+   "متقاعد کردن",
+   "راضی کردن",
+   "قانع کردن"
+  ],
+  "en_definition": "To make someone agree to do something by giving them good reasons.",
+  "example_en": "I finally persuaded my dad to try the new restaurant.",
+  "example_fa": "بالاخره پدرم را راضی کردم که رستوران جدید را امتحان کند.",
+  "family": [
+   "persuasion",
+   "persuasive"
+  ]
+ },
+ {
+  "lemma": "essential",
+  "pos": "adjective",
+  "fa_meanings": [
+   "ضروری",
+   "اساسی",
+   "لازم"
+  ],
+  "en_definition": "Completely necessary; very important.",
+  "example_en": "Water is essential when you go hiking in summer.",
+  "example_fa": "آب برای کوه‌پیمایی در تابستان ضروری است.",
+  "family": [
+   "essentially",
+   "essence",
+   "essentials"
+  ]
+ },
+ {
+  "lemma": "blend",
+  "pos": "verb",
+  "fa_meanings": [
+   "مخلوط کردن",
+   "ترکیب کردن",
+   "آمیزه"
+  ],
+  "en_definition": "To mix things together; also a mixture.",
+  "example_en": "Blend the bananas with milk and a little honey.",
+  "example_fa": "موزها را با شیر و کمی عسل مخلوط کنید.",
+  "family": [
+   "blender",
+   "blended"
+  ]
+ },
+ {
+  "lemma": "visible",
+  "pos": "adjective",
+  "fa_meanings": [
+   "قابل‌دیدن",
+   "پیدا",
+   "آشکار"
+  ],
+  "en_definition": "Able to be seen.",
+  "example_en": "On a clear day, the mountains are visible from my window.",
+  "example_fa": "در روزهای صاف، کوه‌ها از پنجره‌ی اتاقم دیده می‌شوند.",
+  "family": [
+   "visibility",
+   "visibly",
+   "invisible"
+  ]
+ },
+ {
+  "lemma": "expensive",
+  "pos": "adjective",
+  "fa_meanings": [
+   "گران",
+   "گران‌قیمت",
+   "پرهزینه"
+  ],
+  "en_definition": "Costing a lot of money.",
+  "example_en": "This phone is too expensive for a student like me.",
+  "example_fa": "این گوشی برای دانشجویی مثل من خیلی گران است.",
+  "family": [
+   "expense",
+   "inexpensive",
+   "expensively"
+  ]
+ },
+ {
+  "lemma": "talent",
+  "pos": "noun",
+  "fa_meanings": [
+   "استعداد",
+   "قریحه",
+   "آدم بااستعداد"
+  ],
+  "en_definition": "A natural ability to do something well.",
+  "example_en": "She has a real talent for drawing faces.",
+  "example_fa": "او در کشیدن چهره استعداد واقعی دارد.",
+  "family": [
+   "talented"
+  ]
+ },
+ {
+  "lemma": "devise",
+  "pos": "verb",
+  "fa_meanings": [
+   "طراحی کردن",
+   "ابداع کردن",
+   "تدبیر کردن"
+  ],
+  "en_definition": "To invent or plan a new way of doing something.",
+  "example_en": "We devised a simple plan to share the housework fairly.",
+  "example_fa": "برنامه‌ی ساده‌ای ریختیم تا کارهای خانه را منصفانه تقسیم کنیم.",
+  "family": [
+   "devised",
+   "devising"
+  ]
+ },
+ {
+  "lemma": "wholesale",
+  "pos": "noun",
+  "fa_meanings": [
+   "عمده‌فروشی",
+   "عمده",
+   "کلی و گسترده"
+  ],
+  "en_definition": "The selling of goods in large amounts to shops; also done on a large scale.",
+  "example_en": "My uncle buys rice wholesale and sells it in his small shop.",
+  "example_fa": "عمویم برنج را عمده می‌خرد و در مغازه‌ی کوچکش می‌فروشد.",
+  "family": [
+   "wholesaler"
+  ]
+ }
+]

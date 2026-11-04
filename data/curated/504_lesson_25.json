@@ -1,0 +1,178 @@
+[
+ {
+  "lemma": "architect",
+  "pos": "noun",
+  "fa_meanings": [
+   "معمار",
+   "طراح"
+  ],
+  "en_definition": "A person whose job is to design buildings.",
+  "example_en": "The architect designed a house with big windows facing the garden.",
+  "example_fa": "معمار خانه‌ای با پنجره‌های بزرگ رو به باغ طراحی کرد.",
+  "family": [
+   "architecture",
+   "architectural"
+  ]
+ },
+ {
+  "lemma": "matrimony",
+  "pos": "noun",
+  "fa_meanings": [
+   "ازدواج",
+   "زناشویی",
+   "پیوند زناشویی"
+  ],
+  "en_definition": "The state of being married (a formal word).",
+  "example_en": "After forty years of matrimony, my grandparents still hold hands.",
+  "example_fa": "پدربزرگ و مادربزرگم بعد از چهل سال زندگی زناشویی هنوز دست هم را می‌گیرند.",
+  "family": [
+   "matrimonial"
+  ]
+ },
+ {
+  "lemma": "baggage",
+  "pos": "noun",
+  "fa_meanings": [
+   "بار سفر",
+   "چمدان",
+   "بار و بنه"
+  ],
+  "en_definition": "The bags and suitcases you take with you when you travel.",
+  "example_en": "Each passenger can take twenty kilos of baggage.",
+  "example_fa": "هر مسافر می‌تواند بیست کیلو بار همراه داشته باشد.",
+  "family": []
+ },
+ {
+  "lemma": "squander",
+  "pos": "verb",
+  "fa_meanings": [
+   "هدر دادن",
+   "تلف کردن",
+   "بر باد دادن"
+  ],
+  "en_definition": "To waste money, time or a chance in a foolish way.",
+  "example_en": "He squandered all his savings on a car he didn't need.",
+  "example_fa": "همه‌ی پس‌اندازش را برای ماشینی که لازم نداشت هدر داد.",
+  "family": [
+   "squandered"
+  ]
+ },
+ {
+  "lemma": "abroad",
+  "pos": "adverb",
+  "fa_meanings": [
+   "خارج از کشور",
+   "در خارج"
+  ],
+  "en_definition": "In or to a foreign country.",
+  "example_en": "Many young people want to study abroad.",
+  "example_fa": "بسیاری از جوانان می‌خواهند در خارج از کشور درس بخوانند.",
+  "family": []
+ },
+ {
+  "lemma": "fugitive",
+  "pos": "noun",
+  "fa_meanings": [
+   "فراری",
+   "متواری",
+   "گریزان"
+  ],
+  "en_definition": "A person who is running away, especially from the police.",
+  "example_en": "The police finally caught the fugitive at the border.",
+  "example_fa": "پلیس بالاخره فرد فراری را در مرز دستگیر کرد.",
+  "family": [
+   "fugitives"
+  ]
+ },
+ {
+  "lemma": "calamity",
+  "pos": "noun",
+  "fa_meanings": [
+   "فاجعه",
+   "بلا",
+   "مصیبت"
+  ],
+  "en_definition": "A terrible event that causes a lot of damage or suffering.",
+  "example_en": "Losing the house keys felt like a calamity, but our neighbor had a spare.",
+  "example_fa": "گم کردن کلیدهای خانه مثل یک فاجعه بود، اما همسایه‌مان یک کلید یدک داشت.",
+  "family": [
+   "calamitous"
+  ]
+ },
+ {
+  "lemma": "pauper",
+  "pos": "noun",
+  "fa_meanings": [
+   "فقیر",
+   "بینوا",
+   "تهیدست"
+  ],
+  "en_definition": "A very poor person.",
+  "example_en": "He was born a pauper but became one of the richest men in the city.",
+  "example_fa": "فقیر به دنیا آمد، اما یکی از ثروتمندترین مردان شهر شد.",
+  "family": [
+   "paupers"
+  ]
+ },
+ {
+  "lemma": "envy",
+  "pos": "noun",
+  "fa_meanings": [
+   "حسادت",
+   "غبطه",
+   "حسادت کردن"
+  ],
+  "en_definition": "The feeling of wanting something that someone else has.",
+  "example_en": "Her new bike was the envy of all her friends.",
+  "example_fa": "همه‌ی دوستانش به دوچرخه‌ی جدیدش حسودی می‌کردند.",
+  "family": [
+   "envious",
+   "enviable"
+  ]
+ },
+ {
+  "lemma": "collapse",
+  "pos": "verb",
+  "fa_meanings": [
+   "فرو ریختن",
+   "از حال رفتن",
+   "از هم پاشیدن"
+  ],
+  "en_definition": "To fall down suddenly; also (of a person) to fall down because of illness or tiredness.",
+  "example_en": "The old bridge collapsed after the heavy rain.",
+  "example_fa": "پل قدیمی بعد از باران شدید فرو ریخت.",
+  "family": [
+   "collapsed"
+  ]
+ },
+ {
+  "lemma": "prosecute",
+  "pos": "verb",
+  "fa_meanings": [
+   "تحت پیگرد قرار دادن",
+   "تعقیب قضایی کردن",
+   "اقامه‌ی دعوا کردن"
+  ],
+  "en_definition": "To officially accuse someone of a crime in a court of law.",
+  "example_en": "Shoplifters will be prosecuted.",
+  "example_fa": "با سارقان فروشگاه برخورد قانونی می‌شود.",
+  "family": [
+   "prosecution",
+   "prosecutor"
+  ]
+ },
+ {
+  "lemma": "bigamy",
+  "pos": "noun",
+  "fa_meanings": [
+   "دوهمسری",
+   "ازدواج دوم غیرقانونی"
+  ],
+  "en_definition": "The crime of marrying someone while you are still married to someone else.",
+  "example_en": "In many countries, bigamy is a crime.",
+  "example_fa": "در بسیاری از کشورها، دوهمسری جرم است.",
+  "family": [
+   "bigamist"
+  ]
+ }
+]

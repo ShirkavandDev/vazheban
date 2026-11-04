@@ -1,0 +1,183 @@
+[
+ {
+  "lemma": "warden",
+  "pos": "noun",
+  "fa_meanings": [
+   "نگهبان",
+   "سرپرست",
+   "رئیس زندان"
+  ],
+  "en_definition": "A person who is in charge of a place, such as a park or a prison.",
+  "example_en": "The park warden told us not to feed the ducks.",
+  "example_fa": "نگهبان پارک گفت به اردک‌ها غذا ندهیم.",
+  "family": [
+   "wardens"
+  ]
+ },
+ {
+  "lemma": "acknowledge",
+  "pos": "verb",
+  "fa_meanings": [
+   "پذیرفتن",
+   "اعتراف کردن",
+   "قدردانی کردن"
+  ],
+  "en_definition": "To accept that something is true; also to show that you have noticed or are thankful for something.",
+  "example_en": "He finally acknowledged that he had made a mistake.",
+  "example_fa": "بالاخره پذیرفت که اشتباه کرده است.",
+  "family": [
+   "acknowledgment"
+  ]
+ },
+ {
+  "lemma": "justice",
+  "pos": "noun",
+  "fa_meanings": [
+   "عدالت",
+   "انصاف",
+   "دادگستری"
+  ],
+  "en_definition": "Fair treatment of people; also the legal system.",
+  "example_en": "The family of the victim only wanted justice.",
+  "example_fa": "خانواده‌ی قربانی فقط عدالت می‌خواستند.",
+  "family": [
+   "just",
+   "injustice"
+  ]
+ },
+ {
+  "lemma": "delinquent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بزهکار",
+   "خلافکار",
+   "معوق"
+  ],
+  "en_definition": "Breaking the law, especially in small ways (used about young people); also (of a debt) not paid on time.",
+  "example_en": "The program helps delinquent teenagers find jobs.",
+  "example_fa": "این برنامه به نوجوانان بزهکار کمک می‌کند کار پیدا کنند.",
+  "family": [
+   "delinquency"
+  ]
+ },
+ {
+  "lemma": "reject",
+  "pos": "verb",
+  "fa_meanings": [
+   "رد کردن",
+   "نپذیرفتن",
+   "کنار گذاشتن"
+  ],
+  "en_definition": "To refuse to accept or agree to something.",
+  "example_en": "The university rejected my first application.",
+  "example_fa": "دانشگاه اولین درخواستم را رد کرد.",
+  "family": [
+   "rejection"
+  ]
+ },
+ {
+  "lemma": "deprive",
+  "pos": "verb",
+  "fa_meanings": [
+   "محروم کردن",
+   "گرفتن از"
+  ],
+  "en_definition": "To take something important away from someone.",
+  "example_en": "The noise from the street deprived us of sleep all night.",
+  "example_fa": "سروصدای خیابان تمام شب خواب را از ما گرفت.",
+  "family": [
+   "deprivation",
+   "deprived"
+  ]
+ },
+ {
+  "lemma": "spouse",
+  "pos": "noun",
+  "fa_meanings": [
+   "همسر",
+   "زوج"
+  ],
+  "en_definition": "A husband or wife.",
+  "example_en": "Employees can bring their spouses to the company dinner.",
+  "example_fa": "کارمندان می‌توانند همسرانشان را به شام شرکت بیاورند.",
+  "family": [
+   "spouses"
+  ]
+ },
+ {
+  "lemma": "vocation",
+  "pos": "noun",
+  "fa_meanings": [
+   "شغل",
+   "حرفه",
+   "رسالت"
+  ],
+  "en_definition": "A job, especially one you feel you were born to do.",
+  "example_en": "Teaching is not just a job for her; it's a vocation.",
+  "example_fa": "معلمی برای او فقط یک شغل نیست؛ رسالت اوست.",
+  "family": [
+   "vocational"
+  ]
+ },
+ {
+  "lemma": "unstable",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌ثبات",
+   "ناپایدار",
+   "لق"
+  ],
+  "en_definition": "Likely to move, fall or change suddenly.",
+  "example_en": "Don't stand on that chair; it's unstable.",
+  "example_fa": "روی آن صندلی نایست؛ لق است.",
+  "family": [
+   "stable",
+   "instability"
+  ]
+ },
+ {
+  "lemma": "homicide",
+  "pos": "noun",
+  "fa_meanings": [
+   "قتل",
+   "آدم‌کشی"
+  ],
+  "en_definition": "The crime of killing a person.",
+  "example_en": "The police are treating his death as a homicide.",
+  "example_fa": "پلیس مرگ او را قتل می‌داند و درباره‌اش تحقیق می‌کند.",
+  "family": [
+   "homicidal"
+  ]
+ },
+ {
+  "lemma": "penalize",
+  "pos": "verb",
+  "fa_meanings": [
+   "جریمه کردن",
+   "تنبیه کردن",
+   "مجازات کردن"
+  ],
+  "en_definition": "To punish someone, often by making them pay money, for breaking a rule.",
+  "example_en": "The library penalizes members who return books late.",
+  "example_fa": "کتابخانه اعضایی را که کتاب‌ها را دیر برمی‌گردانند جریمه می‌کند.",
+  "family": [
+   "penalty"
+  ]
+ },
+ {
+  "lemma": "beneficiary",
+  "pos": "noun",
+  "fa_meanings": [
+   "ذی‌نفع",
+   "بهره‌مند",
+   "وارث"
+  ],
+  "en_definition": "A person who gets money or another advantage from something, such as a will.",
+  "example_en": "Her son is the only beneficiary of her will.",
+  "example_fa": "پسرش تنها وارث وصیت‌نامه‌ی اوست.",
+  "family": [
+   "benefit",
+   "beneficial"
+  ]
+ }
+]

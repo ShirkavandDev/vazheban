@@ -1,0 +1,176 @@
+[
+ {
+  "lemma": "heir",
+  "pos": "noun",
+  "fa_meanings": [
+   "وارث",
+   "جانشین"
+  ],
+  "en_definition": "A person who will receive the money, property or title of someone after they die.",
+  "example_en": "The king's oldest son was the heir to the throne.",
+  "example_fa": "پسر بزرگ پادشاه وارث تاج‌وتخت بود.",
+  "family": [
+   "heiress",
+   "inherit"
+  ]
+ },
+ {
+  "lemma": "majestic",
+  "pos": "adjective",
+  "fa_meanings": [
+   "باشکوه",
+   "پرابهت",
+   "مجلل"
+  ],
+  "en_definition": "Very beautiful, big and impressive.",
+  "example_en": "From the window we could see majestic Mount Damavand.",
+  "example_fa": "از پنجره کوه باشکوه دماوند را می‌دیدیم.",
+  "family": [
+   "majesty"
+  ]
+ },
+ {
+  "lemma": "dwindle",
+  "pos": "verb",
+  "fa_meanings": [
+   "کم‌کم کم شدن",
+   "رو به کاهش گذاشتن",
+   "ته کشیدن"
+  ],
+  "en_definition": "To become smaller or fewer little by little.",
+  "example_en": "Our savings dwindled while I was looking for a job.",
+  "example_fa": "وقتی دنبال کار می‌گشتم، پس‌اندازمان کم‌کم ته کشید.",
+  "family": [
+   "dwindling"
+  ]
+ },
+ {
+  "lemma": "surplus",
+  "pos": "noun",
+  "fa_meanings": [
+   "مازاد",
+   "اضافه"
+  ],
+  "en_definition": "An amount that is more than what is needed.",
+  "example_en": "The farm sells its surplus vegetables at the local market.",
+  "example_fa": "مزرعه سبزیجات اضافه‌اش را در بازار محلی می‌فروشد.",
+  "family": []
+ },
+ {
+  "lemma": "traitor",
+  "pos": "noun",
+  "fa_meanings": [
+   "خائن",
+   "وطن‌فروش"
+  ],
+  "en_definition": "A person who is not loyal to their friends or country and helps their enemies.",
+  "example_en": "In the film, the hero discovers that his best friend is a traitor.",
+  "example_fa": "در فیلم، قهرمان می‌فهمد که بهترین دوستش خائن است.",
+  "family": [
+   "treason",
+   "traitorous"
+  ]
+ },
+ {
+  "lemma": "deliberate",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عمدی",
+   "آگاهانه",
+   "سنجیده"
+  ],
+  "en_definition": "Done on purpose, not by accident; also slow and careful.",
+  "example_en": "I'm sure it was deliberate; he broke my phone on purpose.",
+  "example_fa": "مطمئنم عمدی بود؛ او گوشی‌ام را از عمد شکست.",
+  "family": [
+   "deliberately",
+   "deliberation"
+  ]
+ },
+ {
+  "lemma": "vandal",
+  "pos": "noun",
+  "fa_meanings": [
+   "خرابکار",
+   "تخریب‌گر اموال عمومی"
+  ],
+  "en_definition": "A person who damages public or other people's property on purpose.",
+  "example_en": "Vandals broke all the lights in the park last night.",
+  "example_fa": "دیشب خرابکارها همه‌ی چراغ‌های پارک را شکستند.",
+  "family": [
+   "vandalism",
+   "vandalize"
+  ]
+ },
+ {
+  "lemma": "drought",
+  "pos": "noun",
+  "fa_meanings": [
+   "خشکسالی",
+   "کم‌آبی"
+  ],
+  "en_definition": "A long period with little or no rain.",
+  "example_en": "Because of the long drought, many farmers lost their crops.",
+  "example_fa": "به‌خاطر خشکسالی طولانی، بسیاری از کشاورزان محصولشان را از دست دادند.",
+  "family": []
+ },
+ {
+  "lemma": "abide",
+  "pos": "verb",
+  "fa_meanings": [
+   "رعایت کردن",
+   "پایبند بودن",
+   "تحمل کردن"
+  ],
+  "en_definition": "To follow a rule or decision (abide by); also to accept or bear something.",
+  "example_en": "Everyone must abide by the rules of the game.",
+  "example_fa": "همه باید قوانین بازی را رعایت کنند.",
+  "family": [
+   "abiding",
+   "law-abiding"
+  ]
+ },
+ {
+  "lemma": "unify",
+  "pos": "verb",
+  "fa_meanings": [
+   "متحد کردن",
+   "یکپارچه کردن"
+  ],
+  "en_definition": "To join people or things together so they become one.",
+  "example_en": "The national team's win unified the whole country for a night.",
+  "example_fa": "برد تیم ملی یک شب کل کشور را متحد کرد.",
+  "family": [
+   "unity",
+   "unification"
+  ]
+ },
+ {
+  "lemma": "summit",
+  "pos": "noun",
+  "fa_meanings": [
+   "قله",
+   "اوج",
+   "اجلاس سران"
+  ],
+  "en_definition": "The top of a mountain; also a meeting of leaders of countries.",
+  "example_en": "After six hours of climbing, we finally reached the summit.",
+  "example_fa": "بعد از شش ساعت کوهنوردی، بالاخره به قله رسیدیم.",
+  "family": []
+ },
+ {
+  "lemma": "heed",
+  "pos": "verb",
+  "fa_meanings": [
+   "توجه کردن",
+   "گوش دادن به",
+   "اعتنا کردن"
+  ],
+  "en_definition": "To pay attention to advice or a warning.",
+  "example_en": "He didn't heed my advice and lost all his money.",
+  "example_fa": "به نصیحتم توجه نکرد و همه‌ی پولش را از دست داد.",
+  "family": [
+   "heedless"
+  ]
+ }
+]

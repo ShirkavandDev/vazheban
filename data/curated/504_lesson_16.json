@@ -1,0 +1,186 @@
+[
+ {
+  "lemma": "slender",
+  "pos": "adjective",
+  "fa_meanings": [
+   "باریک",
+   "لاغراندام",
+   "ناچیز"
+  ],
+  "en_definition": "Thin in an attractive way; also small, as in a slender chance.",
+  "example_en": "A slender cat squeezed through the gap in the fence.",
+  "example_fa": "گربه‌ای باریک‌اندام از لای شکاف نرده رد شد.",
+  "family": [
+   "slenderness"
+  ]
+ },
+ {
+  "lemma": "surpass",
+  "pos": "verb",
+  "fa_meanings": [
+   "فراتر رفتن از",
+   "پیشی گرفتن از",
+   "بهتر بودن از"
+  ],
+  "en_definition": "To be better or greater than someone or something.",
+  "example_en": "The film surpassed all my expectations.",
+  "example_fa": "فیلم از همه‌ی انتظاراتم فراتر رفت.",
+  "family": [
+   "unsurpassed"
+  ]
+ },
+ {
+  "lemma": "vast",
+  "pos": "adjective",
+  "fa_meanings": [
+   "پهناور",
+   "وسیع",
+   "عظیم"
+  ],
+  "en_definition": "Extremely large.",
+  "example_en": "We drove for hours across the vast desert.",
+  "example_fa": "ساعت‌ها در کویر پهناور رانندگی کردیم.",
+  "family": [
+   "vastly"
+  ]
+ },
+ {
+  "lemma": "doubt",
+  "pos": "verb",
+  "fa_meanings": [
+   "شک داشتن",
+   "تردید",
+   "شک"
+  ],
+  "en_definition": "To think that something is probably not true; also a feeling of not being sure.",
+  "example_en": "I doubt that the shop is open this late.",
+  "example_fa": "شک دارم مغازه این وقت شب باز باشد.",
+  "family": [
+   "doubtful",
+   "undoubtedly"
+  ]
+ },
+ {
+  "lemma": "capacity",
+  "pos": "noun",
+  "fa_meanings": [
+   "ظرفیت",
+   "گنجایش",
+   "توانایی"
+  ],
+  "en_definition": "The amount something can hold; also the ability to do something.",
+  "example_en": "The stadium has a capacity of eighty thousand people.",
+  "example_fa": "ورزشگاه ظرفیت هشتاد هزار نفر را دارد.",
+  "family": [
+   "capable"
+  ]
+ },
+ {
+  "lemma": "penetrate",
+  "pos": "verb",
+  "fa_meanings": [
+   "نفوذ کردن",
+   "رخنه کردن",
+   "رد شدن از"
+  ],
+  "en_definition": "To go into or through something, especially with difficulty.",
+  "example_en": "The sunlight could not penetrate the thick curtains.",
+  "example_fa": "نور خورشید نمی‌توانست از پرده‌های ضخیم رد شود.",
+  "family": [
+   "penetration"
+  ]
+ },
+ {
+  "lemma": "pierce",
+  "pos": "verb",
+  "fa_meanings": [
+   "سوراخ کردن",
+   "فرو رفتن در",
+   "شکافتن"
+  ],
+  "en_definition": "To make a hole in something with a sharp point.",
+  "example_en": "She had her ears pierced on her tenth birthday.",
+  "example_fa": "در تولد ده‌سالگی‌اش گوش‌هایش را سوراخ کرد.",
+  "family": [
+   "piercing"
+  ]
+ },
+ {
+  "lemma": "accurate",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دقیق",
+   "درست",
+   "صحیح"
+  ],
+  "en_definition": "Correct and exact, with no mistakes.",
+  "example_en": "Is your watch accurate? Mine says it's ten past four.",
+  "example_fa": "ساعتت دقیق است؟ ساعت من چهار و ده دقیقه را نشان می‌دهد.",
+  "family": [
+   "accuracy",
+   "accurately",
+   "inaccurate"
+  ]
+ },
+ {
+  "lemma": "microscope",
+  "pos": "noun",
+  "fa_meanings": [
+   "میکروسکوپ",
+   "ریزبین"
+  ],
+  "en_definition": "A tool that makes very small things look much bigger.",
+  "example_en": "We looked at a drop of pond water under the microscope.",
+  "example_fa": "یک قطره آب برکه را زیر میکروسکوپ نگاه کردیم.",
+  "family": [
+   "microscopic"
+  ]
+ },
+ {
+  "lemma": "grateful",
+  "pos": "adjective",
+  "fa_meanings": [
+   "سپاسگزار",
+   "ممنون",
+   "قدردان"
+  ],
+  "en_definition": "Feeling or showing thanks.",
+  "example_en": "I'm grateful to my neighbors for watering my plants.",
+  "example_fa": "از همسایه‌هایم ممنونم که به گل‌هایم آب دادند.",
+  "family": [
+   "gratitude"
+  ]
+ },
+ {
+  "lemma": "cautious",
+  "pos": "adjective",
+  "fa_meanings": [
+   "محتاط",
+   "مراقب",
+   "بااحتیاط"
+  ],
+  "en_definition": "Careful to avoid danger or mistakes.",
+  "example_en": "Be cautious when you cross this busy street.",
+  "example_fa": "وقتی از این خیابان شلوغ رد می‌شوی، احتیاط کن.",
+  "family": [
+   "caution",
+   "cautiously"
+  ]
+ },
+ {
+  "lemma": "confident",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مطمئن",
+   "دارای اعتمادبه‌نفس",
+   "خاطرجمع"
+  ],
+  "en_definition": "Sure of yourself and your abilities; also sure that something will happen.",
+  "example_en": "After a lot of practice, I felt confident before the interview.",
+  "example_fa": "بعد از کلی تمرین، قبل از مصاحبه اعتمادبه‌نفس داشتم.",
+  "family": [
+   "confidence",
+   "confidently"
+  ]
+ }
+]

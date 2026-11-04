@@ -1,0 +1,189 @@
+[
+ {
+  "lemma": "appeal",
+  "pos": "noun",
+  "fa_meanings": [
+   "درخواست",
+   "جذابیت",
+   "تجدیدنظرخواهی"
+  ],
+  "en_definition": "A serious request for help; also the quality that makes something attractive.",
+  "example_en": "The police made an appeal for information about the missing boy.",
+  "example_fa": "پلیس از مردم خواست هر اطلاعاتی درباره‌ی پسر گمشده دارند اعلام کنند.",
+  "family": [
+   "appealing"
+  ]
+ },
+ {
+  "lemma": "addict",
+  "pos": "noun",
+  "fa_meanings": [
+   "معتاد",
+   "شیفته",
+   "عاشق"
+  ],
+  "en_definition": "A person who cannot stop taking a drug; also someone who likes something very much.",
+  "example_en": "My cousin is a coffee addict; he drinks six cups a day.",
+  "example_fa": "پسرعمه‌ام معتاد قهوه است؛ روزی شش فنجان می‌خورد.",
+  "family": [
+   "addiction",
+   "addictive",
+   "addicted"
+  ]
+ },
+ {
+  "lemma": "wary",
+  "pos": "adjective",
+  "fa_meanings": [
+   "محتاط",
+   "بدگمان",
+   "گوش‌به‌زنگ"
+  ],
+  "en_definition": "Careful because you think something might be dangerous or dishonest.",
+  "example_en": "Be wary of emails that ask for your password.",
+  "example_fa": "به ایمیل‌هایی که رمزتان را می‌خواهند بدگمان باشید.",
+  "family": [
+   "warily"
+  ]
+ },
+ {
+  "lemma": "aware",
+  "pos": "adjective",
+  "fa_meanings": [
+   "آگاه",
+   "باخبر",
+   "مطلع"
+  ],
+  "en_definition": "Knowing that something exists or is happening.",
+  "example_en": "Are you aware that the bank is closed tomorrow?",
+  "example_fa": "خبر داری که فردا بانک تعطیل است؟",
+  "family": [
+   "awareness",
+   "unaware"
+  ]
+ },
+ {
+  "lemma": "misfortune",
+  "pos": "noun",
+  "fa_meanings": [
+   "بدشانسی",
+   "بدبختی",
+   "مصیبت"
+  ],
+  "en_definition": "Bad luck, or something bad that happens to you.",
+  "example_en": "He had the misfortune to lose his wallet on the first day of his trip.",
+  "example_fa": "بدشانسی آورد و روز اول سفر کیف پولش را گم کرد.",
+  "family": [
+   "fortune",
+   "unfortunate"
+  ]
+ },
+ {
+  "lemma": "avoid",
+  "pos": "verb",
+  "fa_meanings": [
+   "دوری کردن از",
+   "اجتناب کردن",
+   "پرهیز کردن"
+  ],
+  "en_definition": "To stay away from someone or something; to try not to do something.",
+  "example_en": "I leave home early to avoid the traffic.",
+  "example_fa": "زود از خانه بیرون می‌روم تا به ترافیک نخورم.",
+  "family": [
+   "avoidance",
+   "unavoidable"
+  ]
+ },
+ {
+  "lemma": "wretched",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بدبخت",
+   "بیچاره",
+   "افتضاح"
+  ],
+  "en_definition": "Very unhappy or ill; also very bad.",
+  "example_en": "I felt wretched all week because of the flu.",
+  "example_fa": "تمام هفته به‌خاطر آنفولانزا حالم افتضاح بود.",
+  "family": [
+   "wretchedness"
+  ]
+ },
+ {
+  "lemma": "keg",
+  "pos": "noun",
+  "fa_meanings": [
+   "بشکه‌ی کوچک",
+   "چلیک"
+  ],
+  "en_definition": "A small barrel.",
+  "example_en": "The restaurant keeps its pickles in a wooden keg.",
+  "example_fa": "رستوران ترشی‌هایش را در یک بشکه‌ی چوبی کوچک نگه می‌دارد.",
+  "family": [
+   "kegs"
+  ]
+ },
+ {
+  "lemma": "nourish",
+  "pos": "verb",
+  "fa_meanings": [
+   "تغذیه کردن",
+   "پروردن",
+   "تقویت کردن"
+  ],
+  "en_definition": "To give a person, animal or plant the food it needs to grow and stay healthy.",
+  "example_en": "A good breakfast nourishes your body for the whole morning.",
+  "example_fa": "یک صبحانه‌ی خوب بدنتان را برای تمام صبح تغذیه می‌کند.",
+  "family": [
+   "nourishment",
+   "nourishing"
+  ]
+ },
+ {
+  "lemma": "harsh",
+  "pos": "adjective",
+  "fa_meanings": [
+   "تند",
+   "خشن",
+   "سخت‌گیرانه"
+  ],
+  "en_definition": "Unkind or too strict; also unpleasant and difficult, like harsh weather.",
+  "example_en": "The coach's words were harsh, but they helped us improve.",
+  "example_fa": "حرف‌های مربی تند بود، اما کمکمان کرد بهتر شویم.",
+  "family": [
+   "harshly",
+   "harshness"
+  ]
+ },
+ {
+  "lemma": "quantity",
+  "pos": "noun",
+  "fa_meanings": [
+   "مقدار",
+   "کمیت",
+   "تعداد"
+  ],
+  "en_definition": "An amount or number of something.",
+  "example_en": "Restaurants buy vegetables in large quantities.",
+  "example_fa": "رستوران‌ها سبزیجات را به مقدار زیاد می‌خرند.",
+  "family": [
+   "quantities"
+  ]
+ },
+ {
+  "lemma": "opt",
+  "pos": "verb",
+  "fa_meanings": [
+   "انتخاب کردن",
+   "ترجیح دادن",
+   "برگزیدن"
+  ],
+  "en_definition": "To choose one thing instead of another.",
+  "example_en": "We opted for the train because flights were too expensive.",
+  "example_fa": "قطار را انتخاب کردیم، چون بلیت هواپیما خیلی گران بود.",
+  "family": [
+   "option",
+   "optional"
+  ]
+ }
+]

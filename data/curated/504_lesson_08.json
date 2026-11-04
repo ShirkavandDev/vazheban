@@ -1,0 +1,192 @@
+[
+ {
+  "lemma": "exaggerate",
+  "pos": "verb",
+  "fa_meanings": [
+   "اغراق کردن",
+   "بزرگ‌نمایی کردن",
+   "مبالغه کردن"
+  ],
+  "en_definition": "To make something sound bigger, better or worse than it really is.",
+  "example_en": "Don't exaggerate; the fish wasn't that big!",
+  "example_fa": "اغراق نکن؛ ماهی آن‌قدرها هم بزرگ نبود!",
+  "family": [
+   "exaggeration",
+   "exaggerated"
+  ]
+ },
+ {
+  "lemma": "amateur",
+  "pos": "noun",
+  "fa_meanings": [
+   "آماتور",
+   "غیرحرفه‌ای",
+   "تفننی"
+  ],
+  "en_definition": "A person who does something for fun, not as a paid job.",
+  "example_en": "My father is an amateur photographer who takes pictures of birds.",
+  "example_fa": "پدرم عکاس آماتوری است که از پرنده‌ها عکس می‌گیرد.",
+  "family": [
+   "amateurish"
+  ]
+ },
+ {
+  "lemma": "mediocre",
+  "pos": "adjective",
+  "fa_meanings": [
+   "متوسط",
+   "معمولی",
+   "نه‌چندان خوب"
+  ],
+  "en_definition": "Not very good; only average.",
+  "example_en": "The food was mediocre, but the view from the restaurant was amazing.",
+  "example_fa": "غذا معمولی بود، اما منظره‌ی رستوران فوق‌العاده بود.",
+  "family": [
+   "mediocrity"
+  ]
+ },
+ {
+  "lemma": "variety",
+  "pos": "noun",
+  "fa_meanings": [
+   "تنوع",
+   "گوناگونی",
+   "نوع"
+  ],
+  "en_definition": "Many different kinds of things; also one kind of something.",
+  "example_en": "This shop sells a wide variety of teas.",
+  "example_fa": "این مغازه انواع بسیار متنوعی چای می‌فروشد.",
+  "family": [
+   "various",
+   "vary",
+   "varied"
+  ]
+ },
+ {
+  "lemma": "valid",
+  "pos": "adjective",
+  "fa_meanings": [
+   "معتبر",
+   "قابل‌قبول",
+   "درست"
+  ],
+  "en_definition": "Officially acceptable and not out of date; also based on good reasons.",
+  "example_en": "Your passport must be valid for at least six months.",
+  "example_fa": "گذرنامه‌ی شما باید دست‌کم شش ماه اعتبار داشته باشد.",
+  "family": [
+   "validity",
+   "validate",
+   "invalid"
+  ]
+ },
+ {
+  "lemma": "survive",
+  "pos": "verb",
+  "fa_meanings": [
+   "زنده ماندن",
+   "جان سالم به در بردن",
+   "دوام آوردن"
+  ],
+  "en_definition": "To stay alive or keep existing after a difficult or dangerous time.",
+  "example_en": "Only a few plants survived the hot summer in our garden.",
+  "example_fa": "در باغچه‌ی ما فقط چند گیاه از تابستان داغ جان سالم به در بردند.",
+  "family": [
+   "survival",
+   "survivor"
+  ]
+ },
+ {
+  "lemma": "weird",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عجیب",
+   "عجیب و غریب",
+   "غیرعادی"
+  ],
+  "en_definition": "Very strange or unusual.",
+  "example_en": "I heard a weird noise coming from the kitchen at midnight.",
+  "example_fa": "نیمه‌شب صدای عجیبی از آشپزخانه شنیدم.",
+  "family": [
+   "weirdly",
+   "weirdness"
+  ]
+ },
+ {
+  "lemma": "prominent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "برجسته",
+   "سرشناس",
+   "بارز"
+  ],
+  "en_definition": "Well known and important; also easy to see.",
+  "example_en": "A prominent writer gave a speech at our school.",
+  "example_fa": "یک نویسنده‌ی سرشناس در مدرسه‌ی ما سخنرانی کرد.",
+  "family": [
+   "prominence",
+   "prominently"
+  ]
+ },
+ {
+  "lemma": "security",
+  "pos": "noun",
+  "fa_meanings": [
+   "امنیت",
+   "ایمنی",
+   "حراست"
+  ],
+  "en_definition": "Protection from danger or crime; also the people who give this protection.",
+  "example_en": "Airport security checked every bag carefully.",
+  "example_fa": "مأموران امنیتی فرودگاه همه‌ی کیف‌ها را با دقت بازرسی کردند.",
+  "family": [
+   "secure",
+   "insecurity"
+  ]
+ },
+ {
+  "lemma": "bulky",
+  "pos": "adjective",
+  "fa_meanings": [
+   "حجیم",
+   "جاگیر",
+   "گنده"
+  ],
+  "en_definition": "Big and difficult to carry or move.",
+  "example_en": "The sofa was too bulky to fit through the door.",
+  "example_fa": "مبل آن‌قدر حجیم بود که از در رد نمی‌شد.",
+  "family": [
+   "bulk"
+  ]
+ },
+ {
+  "lemma": "reluctant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌میل",
+   "بی‌رغبت",
+   "مردد"
+  ],
+  "en_definition": "Not wanting to do something.",
+  "example_en": "She was reluctant to lend her new car to her brother.",
+  "example_fa": "دلش نمی‌خواست ماشین نویش را به برادرش قرض بدهد.",
+  "family": [
+   "reluctance",
+   "reluctantly"
+  ]
+ },
+ {
+  "lemma": "obvious",
+  "pos": "adjective",
+  "fa_meanings": [
+   "آشکار",
+   "واضح",
+   "بدیهی"
+  ],
+  "en_definition": "Easy to see or understand.",
+  "example_en": "It was obvious from his smile that he had passed the test.",
+  "example_fa": "از لبخندش معلوم بود که در امتحان قبول شده است.",
+  "family": [
+   "obviously"
+  ]
+ }
+]

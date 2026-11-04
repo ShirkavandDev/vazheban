@@ -1,0 +1,170 @@
+[
+ {
+  "lemma": "epidemic",
+  "pos": "noun",
+  "fa_meanings": [
+   "همه‌گیری",
+   "اپیدمی",
+   "شیوع"
+  ],
+  "en_definition": "A disease that spreads quickly to many people in one area.",
+  "example_en": "During the flu epidemic, many schools were closed.",
+  "example_fa": "در دوران همه‌گیری آنفولانزا، بسیاری از مدرسه‌ها تعطیل شدند.",
+  "family": []
+ },
+ {
+  "lemma": "obesity",
+  "pos": "noun",
+  "fa_meanings": [
+   "چاقی",
+   "فربهی"
+  ],
+  "en_definition": "The state of being very fat in a way that is bad for your health.",
+  "example_en": "Fast food is one of the causes of obesity in children.",
+  "example_fa": "فست‌فود یکی از علت‌های چاقی در کودکان است.",
+  "family": [
+   "obese"
+  ]
+ },
+ {
+  "lemma": "magnify",
+  "pos": "verb",
+  "fa_meanings": [
+   "بزرگ‌نمایی کردن",
+   "بزرگ کردن",
+   "اغراق کردن"
+  ],
+  "en_definition": "To make something look bigger than it is; also to make a problem seem more serious.",
+  "example_en": "Use a magnifying glass to read the small print.",
+  "example_fa": "برای خواندن نوشته‌های ریز از ذره‌بین استفاده کن.",
+  "family": [
+   "magnifying glass",
+   "magnification"
+  ]
+ },
+ {
+  "lemma": "chiropractor",
+  "pos": "noun",
+  "fa_meanings": [
+   "کایروپراکتور",
+   "متخصص درمان دستی ستون فقرات"
+  ],
+  "en_definition": "A person who treats pain by pressing and moving the bones of the back and joints.",
+  "example_en": "My back hurt so much that I went to a chiropractor.",
+  "example_fa": "کمرم آن‌قدر درد می‌کرد که پیش کایروپراکتور رفتم.",
+  "family": [
+   "chiropractic"
+  ]
+ },
+ {
+  "lemma": "obstacle",
+  "pos": "noun",
+  "fa_meanings": [
+   "مانع",
+   "سد",
+   "دست‌انداز"
+  ],
+  "en_definition": "Something that stops you from moving forward or doing something.",
+  "example_en": "Lack of money was the biggest obstacle to his education.",
+  "example_fa": "نداشتن پول بزرگ‌ترین مانع تحصیلش بود.",
+  "family": []
+ },
+ {
+  "lemma": "ventilate",
+  "pos": "verb",
+  "fa_meanings": [
+   "تهویه کردن",
+   "هوا دادن"
+  ],
+  "en_definition": "To let fresh air into a room or building.",
+  "example_en": "Open the windows to ventilate the room after painting.",
+  "example_fa": "بعد از رنگ‌کاری، پنجره‌ها را باز کن تا هوای اتاق عوض شود.",
+  "family": [
+   "ventilation"
+  ]
+ },
+ {
+  "lemma": "jeopardize",
+  "pos": "verb",
+  "fa_meanings": [
+   "به خطر انداختن"
+  ],
+  "en_definition": "To put something in danger of being harmed or lost.",
+  "example_en": "Don't jeopardize your health by working all night.",
+  "example_fa": "با کار کردن تمام شب، سلامتت را به خطر نینداز.",
+  "family": [
+   "jeopardy"
+  ]
+ },
+ {
+  "lemma": "negative",
+  "pos": "adjective",
+  "fa_meanings": [
+   "منفی",
+   "بدبینانه"
+  ],
+  "en_definition": "Bad or harmful; also (of a medical test) showing that something is not there.",
+  "example_en": "The test result was negative, so I don't have the virus.",
+  "example_fa": "جواب آزمایش منفی بود، پس ویروس را ندارم.",
+  "family": [
+   "negatively"
+  ]
+ },
+ {
+  "lemma": "pension",
+  "pos": "noun",
+  "fa_meanings": [
+   "حقوق بازنشستگی",
+   "مستمری"
+  ],
+  "en_definition": "Money paid regularly to someone after they stop working because of age.",
+  "example_en": "My grandfather lives on his pension.",
+  "example_fa": "پدربزرگم با حقوق بازنشستگی‌اش زندگی می‌کند.",
+  "family": [
+   "pensioner"
+  ]
+ },
+ {
+  "lemma": "vital",
+  "pos": "adjective",
+  "fa_meanings": [
+   "حیاتی",
+   "ضروری",
+   "سرزنده"
+  ],
+  "en_definition": "Extremely important or necessary; also full of energy.",
+  "example_en": "Water is vital for all living things.",
+  "example_fa": "آب برای همه‌ی موجودات زنده حیاتی است.",
+  "family": [
+   "vitality"
+  ]
+ },
+ {
+  "lemma": "municipal",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شهری",
+   "مربوط به شهرداری"
+  ],
+  "en_definition": "Belonging to or run by the government of a city or town.",
+  "example_en": "The municipal library is open until 8 p.m.",
+  "example_fa": "کتابخانه‌ی شهرداری تا ساعت هشت شب باز است.",
+  "family": [
+   "municipality"
+  ]
+ },
+ {
+  "lemma": "oral",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شفاهی",
+   "دهانی"
+  ],
+  "en_definition": "Spoken, not written; also related to the mouth.",
+  "example_en": "We have an oral exam in English next week.",
+  "example_fa": "هفته‌ی بعد امتحان شفاهی انگلیسی داریم.",
+  "family": [
+   "orally"
+  ]
+ }
+]

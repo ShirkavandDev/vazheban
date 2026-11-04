@@ -1,0 +1,181 @@
+[
+ {
+  "lemma": "volunteer",
+  "pos": "noun",
+  "fa_meanings": [
+   "داوطلب",
+   "داوطلب شدن"
+  ],
+  "en_definition": "A person who offers to do something without being paid or forced.",
+  "example_en": "Several volunteers helped clean the beach on Friday.",
+  "example_fa": "چند داوطلب روز جمعه به تمیز کردن ساحل کمک کردند.",
+  "family": [
+   "voluntary"
+  ]
+ },
+ {
+  "lemma": "prejudice",
+  "pos": "noun",
+  "fa_meanings": [
+   "پیش‌داوری",
+   "تعصب",
+   "تبعیض"
+  ],
+  "en_definition": "An unfair opinion about someone that is not based on facts.",
+  "example_en": "We should judge people by their actions, not by prejudice.",
+  "example_fa": "باید آدم‌ها را بر اساس کارهایشان قضاوت کنیم، نه بر اساس پیش‌داوری.",
+  "family": [
+   "prejudiced"
+  ]
+ },
+ {
+  "lemma": "shrill",
+  "pos": "adjective",
+  "fa_meanings": [
+   "گوش‌خراش",
+   "تیز",
+   "زیر"
+  ],
+  "en_definition": "(Of a sound) very high and unpleasant.",
+  "example_en": "The shrill sound of the alarm woke everyone up.",
+  "example_fa": "صدای گوش‌خراش زنگ هشدار همه را بیدار کرد.",
+  "family": [
+   "shrilly"
+  ]
+ },
+ {
+  "lemma": "jolly",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شاد",
+   "سرحال",
+   "خوش‌مشرب"
+  ],
+  "en_definition": "Happy and cheerful.",
+  "example_en": "Our jolly neighbor always says hello with a big smile.",
+  "example_fa": "همسایه‌ی خوش‌مشربمان همیشه با لبخندی بزرگ سلام می‌کند.",
+  "family": [
+   "jollity"
+  ]
+ },
+ {
+  "lemma": "witty",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بذله‌گو",
+   "شوخ‌طبع",
+   "نکته‌سنج"
+  ],
+  "en_definition": "Clever and funny in what you say.",
+  "example_en": "Her witty comments made the whole class laugh.",
+  "example_fa": "حرف‌های بامزه‌اش همه‌ی کلاس را خنداند.",
+  "family": [
+   "wit",
+   "wittily"
+  ]
+ },
+ {
+  "lemma": "hinder",
+  "pos": "verb",
+  "fa_meanings": [
+   "مانع شدن",
+   "کند کردن",
+   "سد راه شدن"
+  ],
+  "en_definition": "To make it difficult for someone to do something or for something to happen.",
+  "example_en": "The heavy snow hindered the rescue workers.",
+  "example_fa": "برف سنگین کار امدادگران را کند کرد.",
+  "family": [
+   "hindrance"
+  ]
+ },
+ {
+  "lemma": "lecture",
+  "pos": "noun",
+  "fa_meanings": [
+   "سخنرانی",
+   "درس",
+   "موعظه کردن"
+  ],
+  "en_definition": "A talk to teach people about a subject, especially at a university; also a long angry talk.",
+  "example_en": "The professor's lecture on climate change was very interesting.",
+  "example_fa": "سخنرانی استاد درباره‌ی تغییرات اقلیمی خیلی جالب بود.",
+  "family": [
+   "lecturer"
+  ]
+ },
+ {
+  "lemma": "abuse",
+  "pos": "noun",
+  "fa_meanings": [
+   "سوءاستفاده",
+   "بدرفتاری",
+   "سوءمصرف"
+  ],
+  "en_definition": "Wrong or harmful use of something; also cruel treatment of a person or animal.",
+  "example_en": "Drug abuse is a serious problem among young people.",
+  "example_fa": "سوءمصرف مواد مخدر مشکل جدی‌ای میان جوانان است.",
+  "family": [
+   "abusive"
+  ]
+ },
+ {
+  "lemma": "mumble",
+  "pos": "verb",
+  "fa_meanings": [
+   "زیر لب حرف زدن",
+   "من‌ومن کردن"
+  ],
+  "en_definition": "To speak quietly and not clearly.",
+  "example_en": "Don't mumble; I can't understand what you're saying.",
+  "example_fa": "زیر لب حرف نزن؛ نمی‌فهمم چه می‌گویی.",
+  "family": [
+   "mumbling"
+  ]
+ },
+ {
+  "lemma": "mute",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بی‌صدا",
+   "لال",
+   "صدا را قطع کردن"
+  ],
+  "en_definition": "Silent or not able to speak; also (as a verb) to turn off the sound.",
+  "example_en": "Please mute your microphone during the online class.",
+  "example_fa": "لطفاً در کلاس آنلاین میکروفونتان را بی‌صدا کنید.",
+  "family": [
+   "muted"
+  ]
+ },
+ {
+  "lemma": "wad",
+  "pos": "noun",
+  "fa_meanings": [
+   "دسته",
+   "لوله",
+   "توده"
+  ],
+  "en_definition": "A thick pile of paper or money, or a small soft lump of something.",
+  "example_en": "He pulled a wad of cash out of his pocket.",
+  "example_fa": "یک دسته اسکناس از جیبش بیرون آورد.",
+  "family": [
+   "wads"
+  ]
+ },
+ {
+  "lemma": "retain",
+  "pos": "verb",
+  "fa_meanings": [
+   "حفظ کردن",
+   "نگه داشتن",
+   "به خاطر سپردن"
+  ],
+  "en_definition": "To keep something; also to remember information.",
+  "example_en": "Children retain new words easily.",
+  "example_fa": "بچه‌ها کلمات تازه را راحت به خاطر می‌سپارند.",
+  "family": [
+   "retention"
+  ]
+ }
+]

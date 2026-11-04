@@ -1,0 +1,185 @@
+[
+ {
+  "lemma": "journalist",
+  "pos": "noun",
+  "fa_meanings": [
+   "روزنامه‌نگار",
+   "خبرنگار"
+  ],
+  "en_definition": "A person whose job is to collect and write news for newspapers, websites, radio or TV.",
+  "example_en": "The journalist asked the mayor about the new metro line.",
+  "example_fa": "خبرنگار درباره‌ی خط جدید مترو از شهردار سؤال کرد.",
+  "family": [
+   "journalism",
+   "journal"
+  ]
+ },
+ {
+  "lemma": "famine",
+  "pos": "noun",
+  "fa_meanings": [
+   "قحطی",
+   "گرسنگی همگانی",
+   "کمبود شدید"
+  ],
+  "en_definition": "A time when there is not enough food for many people in a place.",
+  "example_en": "The long drought caused a terrible famine in the region.",
+  "example_fa": "خشکسالی طولانی قحطی وحشتناکی در آن منطقه به وجود آورد.",
+  "family": [
+   "famines"
+  ]
+ },
+ {
+  "lemma": "revive",
+  "pos": "verb",
+  "fa_meanings": [
+   "احیا کردن",
+   "سرحال آوردن",
+   "به هوش آوردن"
+  ],
+  "en_definition": "To make someone or something strong, healthy or popular again.",
+  "example_en": "A cup of strong tea always revives me in the afternoon.",
+  "example_fa": "یک فنجان چای پررنگ همیشه عصرها سرحالم می‌آورد.",
+  "family": [
+   "revival"
+  ]
+ },
+ {
+  "lemma": "commence",
+  "pos": "verb",
+  "fa_meanings": [
+   "آغاز شدن",
+   "شروع کردن"
+  ],
+  "en_definition": "To begin (a formal word).",
+  "example_en": "The concert will commence at eight o'clock sharp.",
+  "example_fa": "کنسرت رأس ساعت هشت آغاز می‌شود.",
+  "family": [
+   "commencement"
+  ]
+ },
+ {
+  "lemma": "observant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "تیزبین",
+   "هوشیار",
+   "پایبند به آداب دینی"
+  ],
+  "en_definition": "Good at noticing things; also careful to follow religious rules.",
+  "example_en": "An observant child noticed that the shop sign was spelled wrong.",
+  "example_fa": "کودکی تیزبین متوجه شد که تابلوی مغازه غلط املایی دارد.",
+  "family": [
+   "observe",
+   "observation"
+  ]
+ },
+ {
+  "lemma": "identify",
+  "pos": "verb",
+  "fa_meanings": [
+   "تشخیص دادن",
+   "شناسایی کردن",
+   "هویت را مشخص کردن"
+  ],
+  "en_definition": "To recognize someone or something and say who or what they are.",
+  "example_en": "Can you identify this bird from its song?",
+  "example_fa": "می‌توانی این پرنده را از روی آوازش تشخیص بدهی؟",
+  "family": [
+   "identification",
+   "identity"
+  ]
+ },
+ {
+  "lemma": "migrate",
+  "pos": "verb",
+  "fa_meanings": [
+   "مهاجرت کردن",
+   "کوچ کردن"
+  ],
+  "en_definition": "To move from one place or country to another, often with the seasons.",
+  "example_en": "Every autumn, these birds migrate to warmer countries.",
+  "example_fa": "این پرنده‌ها هر پاییز به کشورهای گرم‌تر کوچ می‌کنند.",
+  "family": [
+   "migration",
+   "migrant"
+  ]
+ },
+ {
+  "lemma": "vessel",
+  "pos": "noun",
+  "fa_meanings": [
+   "کشتی",
+   "ظرف",
+   "رگ"
+  ],
+  "en_definition": "A ship or large boat; also a container for liquid, or a tube in the body that carries blood.",
+  "example_en": "A large vessel was waiting in the port to carry the cars.",
+  "example_fa": "کشتی بزرگی در بندر منتظر بود تا ماشین‌ها را ببرد.",
+  "family": [
+   "vessels"
+  ]
+ },
+ {
+  "lemma": "persist",
+  "pos": "verb",
+  "fa_meanings": [
+   "ادامه داشتن",
+   "اصرار کردن",
+   "پافشاری کردن"
+  ],
+  "en_definition": "To continue to exist; also to keep doing something even when it is difficult.",
+  "example_en": "If the pain persists, go and see a doctor.",
+  "example_fa": "اگر درد ادامه پیدا کرد، به پزشک مراجعه کنید.",
+  "family": [
+   "persistent",
+   "persistence"
+  ]
+ },
+ {
+  "lemma": "hazy",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مه‌آلود",
+   "مبهم",
+   "تار"
+  ],
+  "en_definition": "Not clear because of smoke, dust or mist; also not clearly remembered.",
+  "example_en": "The sky was hazy, so we couldn't see the mountains.",
+  "example_fa": "آسمان مه‌آلود بود، برای همین نتوانستیم کوه‌ها را ببینیم.",
+  "family": [
+   "haze"
+  ]
+ },
+ {
+  "lemma": "gleam",
+  "pos": "noun",
+  "fa_meanings": [
+   "برق",
+   "درخشش",
+   "برق زدن"
+  ],
+  "en_definition": "A small, bright light that shines for a moment; also to shine like this.",
+  "example_en": "I saw a gleam of excitement in her eyes.",
+  "example_fa": "برقی از هیجان در چشم‌هایش دیدم.",
+  "family": [
+   "gleaming"
+  ]
+ },
+ {
+  "lemma": "editor",
+  "pos": "noun",
+  "fa_meanings": [
+   "ویراستار",
+   "سردبیر",
+   "ویرایشگر"
+  ],
+  "en_definition": "A person who checks and corrects writing, or who is in charge of a newspaper or magazine.",
+  "example_en": "The editor asked me to make my article shorter.",
+  "example_fa": "ویراستار از من خواست مقاله‌ام را کوتاه‌تر کنم.",
+  "family": [
+   "edit",
+   "edition"
+  ]
+ }
+]

@@ -1,0 +1,184 @@
+[
+ {
+  "lemma": "refer",
+  "pos": "verb",
+  "fa_meanings": [
+   "ارجاع دادن",
+   "اشاره کردن",
+   "مراجعه کردن"
+  ],
+  "en_definition": "To send someone to another person or place for help; also to mention or look at something.",
+  "example_en": "My doctor referred me to a specialist.",
+  "example_fa": "پزشکم مرا به یک متخصص ارجاع داد.",
+  "family": [
+   "reference",
+   "referral"
+  ]
+ },
+ {
+  "lemma": "distress",
+  "pos": "noun",
+  "fa_meanings": [
+   "پریشانی",
+   "ناراحتی شدید",
+   "گرفتاری"
+  ],
+  "en_definition": "A feeling of great worry or pain; also a situation of serious danger.",
+  "example_en": "The lost child was in great distress.",
+  "example_fa": "بچه‌ی گمشده بسیار پریشان بود.",
+  "family": [
+   "distressed",
+   "distressing"
+  ]
+ },
+ {
+  "lemma": "diminish",
+  "pos": "verb",
+  "fa_meanings": [
+   "کم شدن",
+   "کاهش یافتن",
+   "کم کردن"
+  ],
+  "en_definition": "To become smaller or less, or to make something smaller or less.",
+  "example_en": "The pain diminished after I took the medicine.",
+  "example_fa": "بعد از خوردن دارو، درد کم شد.",
+  "family": [
+   "diminished"
+  ]
+ },
+ {
+  "lemma": "maximum",
+  "pos": "noun",
+  "fa_meanings": [
+   "حداکثر",
+   "بیشینه",
+   "بیشترین"
+  ],
+  "en_definition": "The largest amount that is possible or allowed.",
+  "example_en": "The maximum speed on this road is 80 kilometers an hour.",
+  "example_fa": "حداکثر سرعت در این جاده هشتاد کیلومتر در ساعت است.",
+  "family": [
+   "maximize",
+   "maximal"
+  ]
+ },
+ {
+  "lemma": "flee",
+  "pos": "verb",
+  "fa_meanings": [
+   "فرار کردن",
+   "گریختن"
+  ],
+  "en_definition": "To run away from danger.",
+  "example_en": "Many families had to flee their homes because of the flood.",
+  "example_fa": "بسیاری از خانواده‌ها به‌خاطر سیل مجبور شدند از خانه‌هایشان بگریزند.",
+  "family": [
+   "fled"
+  ]
+ },
+ {
+  "lemma": "vulnerable",
+  "pos": "adjective",
+  "fa_meanings": [
+   "آسیب‌پذیر",
+   "بی‌دفاع"
+  ],
+  "en_definition": "Easily hurt or harmed, physically or emotionally.",
+  "example_en": "Old people are more vulnerable to the flu.",
+  "example_fa": "سالمندان در برابر آنفولانزا آسیب‌پذیرترند.",
+  "family": [
+   "vulnerability"
+  ]
+ },
+ {
+  "lemma": "signify",
+  "pos": "verb",
+  "fa_meanings": [
+   "نشانه‌ی چیزی بودن",
+   "معنی دادن",
+   "حاکی بودن از"
+  ],
+  "en_definition": "To be a sign of something; to mean.",
+  "example_en": "Dark clouds usually signify rain.",
+  "example_fa": "ابرهای تیره معمولاً نشانه‌ی باران‌اند.",
+  "family": [
+   "significance",
+   "significant"
+  ]
+ },
+ {
+  "lemma": "mythology",
+  "pos": "noun",
+  "fa_meanings": [
+   "اساطیر",
+   "اسطوره‌شناسی"
+  ],
+  "en_definition": "The old traditional stories of a culture.",
+  "example_en": "Rostam is the most famous hero in Persian mythology.",
+  "example_fa": "رستم مشهورترین قهرمان اساطیر ایرانی است.",
+  "family": [
+   "myth",
+   "mythological"
+  ]
+ },
+ {
+  "lemma": "provide",
+  "pos": "verb",
+  "fa_meanings": [
+   "فراهم کردن",
+   "تأمین کردن",
+   "تهیه کردن"
+  ],
+  "en_definition": "To give someone something they need.",
+  "example_en": "The hotel provides free breakfast for all guests.",
+  "example_fa": "هتل برای همه‌ی مهمان‌ها صبحانه‌ی رایگان فراهم می‌کند.",
+  "family": [
+   "provision",
+   "provider"
+  ]
+ },
+ {
+  "lemma": "colleague",
+  "pos": "noun",
+  "fa_meanings": [
+   "همکار"
+  ],
+  "en_definition": "A person you work with.",
+  "example_en": "I usually have lunch with my colleagues.",
+  "example_fa": "معمولاً با همکارانم ناهار می‌خورم.",
+  "family": [
+   "colleagues"
+  ]
+ },
+ {
+  "lemma": "torment",
+  "pos": "noun",
+  "fa_meanings": [
+   "عذاب",
+   "شکنجه",
+   "آزار دادن"
+  ],
+  "en_definition": "Great pain or worry; also to make someone suffer.",
+  "example_en": "Waiting for the exam results was a torment.",
+  "example_fa": "انتظار برای نتیجه‌ی امتحان عذاب‌آور بود.",
+  "family": [
+   "tormented"
+  ]
+ },
+ {
+  "lemma": "loyalty",
+  "pos": "noun",
+  "fa_meanings": [
+   "وفاداری",
+   "صداقت",
+   "تعهد"
+  ],
+  "en_definition": "Strong and lasting support for a person, group or idea.",
+  "example_en": "Dogs are known for their loyalty to their owners.",
+  "example_fa": "سگ‌ها به وفاداری به صاحبانشان معروف‌اند.",
+  "family": [
+   "loyal",
+   "disloyal"
+  ]
+ }
+]

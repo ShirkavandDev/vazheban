@@ -1,0 +1,183 @@
+[
+ {
+  "lemma": "toil",
+  "pos": "verb",
+  "fa_meanings": [
+   "زحمت کشیدن",
+   "جان کندن",
+   "رنج"
+  ],
+  "en_definition": "To work very hard for a long time, usually at tiring physical work.",
+  "example_en": "Farmers toil in the fields from morning until night.",
+  "example_fa": "کشاورزان از صبح تا شب در مزرعه زحمت می‌کشند.",
+  "family": [
+   "toiling"
+  ]
+ },
+ {
+  "lemma": "blunder",
+  "pos": "noun",
+  "fa_meanings": [
+   "اشتباه بزرگ",
+   "گاف",
+   "خبط"
+  ],
+  "en_definition": "A stupid or careless mistake.",
+  "example_en": "Sending the email to the wrong person was a big blunder.",
+  "example_fa": "فرستادن ایمیل به آدم اشتباه گاف بزرگی بود.",
+  "family": [
+   "blundered"
+  ]
+ },
+ {
+  "lemma": "daze",
+  "pos": "noun",
+  "fa_meanings": [
+   "گیجی",
+   "منگی",
+   "گیج کردن"
+  ],
+  "en_definition": "A state of not being able to think clearly, often after a shock.",
+  "example_en": "After the accident, he walked around in a daze.",
+  "example_fa": "بعد از تصادف، گیج و منگ این طرف و آن طرف می‌رفت.",
+  "family": [
+   "dazed"
+  ]
+ },
+ {
+  "lemma": "mourn",
+  "pos": "verb",
+  "fa_meanings": [
+   "عزادار بودن",
+   "سوگواری کردن",
+   "غصه خوردن"
+  ],
+  "en_definition": "To feel very sad because someone has died or something is lost.",
+  "example_en": "The whole village mourned the death of the old teacher.",
+  "example_fa": "همه‌ی روستا در مرگ معلم پیر عزادار بودند.",
+  "family": [
+   "mourning",
+   "mourner"
+  ]
+ },
+ {
+  "lemma": "subside",
+  "pos": "verb",
+  "fa_meanings": [
+   "فروکش کردن",
+   "آرام شدن",
+   "نشست کردن"
+  ],
+  "en_definition": "To become less strong or loud; also (of ground) to sink lower.",
+  "example_en": "We waited in the car until the storm subsided.",
+  "example_fa": "در ماشین منتظر ماندیم تا طوفان فروکش کند.",
+  "family": [
+   "subsidence"
+  ]
+ },
+ {
+  "lemma": "maim",
+  "pos": "verb",
+  "fa_meanings": [
+   "معلول کردن",
+   "ناقص کردن"
+  ],
+  "en_definition": "To injure someone so badly that part of their body is damaged for life.",
+  "example_en": "Landmines still maim people years after a war ends.",
+  "example_fa": "مین‌ها سال‌ها بعد از پایان جنگ هنوز مردم را معلول می‌کنند.",
+  "family": [
+   "maimed"
+  ]
+ },
+ {
+  "lemma": "comprehend",
+  "pos": "verb",
+  "fa_meanings": [
+   "درک کردن",
+   "فهمیدن"
+  ],
+  "en_definition": "To understand something fully.",
+  "example_en": "I couldn't comprehend why he was so angry.",
+  "example_fa": "نمی‌توانستم بفهمم چرا این‌قدر عصبانی است.",
+  "family": [
+   "comprehension",
+   "comprehensible"
+  ]
+ },
+ {
+  "lemma": "commend",
+  "pos": "verb",
+  "fa_meanings": [
+   "تحسین کردن",
+   "ستودن",
+   "توصیه کردن"
+  ],
+  "en_definition": "To praise someone formally or in public.",
+  "example_en": "The manager commended her for her hard work.",
+  "example_fa": "مدیر او را به‌خاطر سخت‌کوشی‌اش تحسین کرد.",
+  "family": [
+   "commendable"
+  ]
+ },
+ {
+  "lemma": "final",
+  "pos": "adjective",
+  "fa_meanings": [
+   "آخرین",
+   "نهایی",
+   "فینال"
+  ],
+  "en_definition": "Coming at the end; last. As a noun, the last game of a competition.",
+  "example_en": "This is your final chance to register for the course.",
+  "example_fa": "این آخرین فرصت شما برای ثبت‌نام در دوره است.",
+  "family": [
+   "finally",
+   "finalize"
+  ]
+ },
+ {
+  "lemma": "exempt",
+  "pos": "adjective",
+  "fa_meanings": [
+   "معاف",
+   "معاف کردن"
+  ],
+  "en_definition": "Not having to do or pay something that others must.",
+  "example_en": "Students are exempt from the entrance fee on Mondays.",
+  "example_fa": "دانشجویان دوشنبه‌ها از پرداخت ورودیه معاف‌اند.",
+  "family": [
+   "exemption"
+  ]
+ },
+ {
+  "lemma": "vain",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بیهوده",
+   "خودپسند",
+   "مغرور"
+  ],
+  "en_definition": "Too proud of your looks or abilities; \"in vain\" means without success.",
+  "example_en": "We tried in vain to start the car.",
+  "example_fa": "بیهوده تلاش کردیم ماشین را روشن کنیم.",
+  "family": [
+   "vanity",
+   "vainly"
+  ]
+ },
+ {
+  "lemma": "repetition",
+  "pos": "noun",
+  "fa_meanings": [
+   "تکرار",
+   "بازگویی"
+  ],
+  "en_definition": "Doing or saying something again and again.",
+  "example_en": "Repetition is the key to learning new words.",
+  "example_fa": "تکرار کلید یادگیری واژه‌های تازه است.",
+  "family": [
+   "repeat",
+   "repetitive"
+  ]
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "lemma": "complacent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "از خودراضی",
+   "بی‌خیال",
+   "سهل‌انگار"
+  ],
+  "en_definition": "Too pleased with yourself, so you stop trying hard.",
+  "example_en": "After three wins, the team became complacent and lost the fourth game.",
+  "example_fa": "تیم بعد از سه برد بی‌خیال شد و بازی چهارم را باخت.",
+  "family": [
+   "complacency"
+  ]
+ },
+ {
+  "lemma": "wasp",
+  "pos": "noun",
+  "fa_meanings": [
+   "زنبور",
+   "زنبور سرخ"
+  ],
+  "en_definition": "A flying insect with yellow and black stripes that can sting.",
+  "example_en": "A wasp stung me on the arm.",
+  "example_fa": "زنبوری بازویم را نیش زد.",
+  "family": []
+ },
+ {
+  "lemma": "rehabilitate",
+  "pos": "verb",
+  "fa_meanings": [
+   "توان‌بخشی کردن",
+   "بازپروری کردن",
+   "بازسازی کردن"
+  ],
+  "en_definition": "To help someone get healthy or live a normal life again after illness, injury or prison.",
+  "example_en": "After the accident, he spent months rehabilitating his leg.",
+  "example_fa": "بعد از تصادف، ماه‌ها برای توان‌بخشی پایش وقت گذاشت.",
+  "family": [
+   "rehabilitation"
+  ]
+ },
+ {
+  "lemma": "parole",
+  "pos": "noun",
+  "fa_meanings": [
+   "آزادی مشروط"
+  ],
+  "en_definition": "Letting a prisoner leave prison early if they promise to behave well.",
+  "example_en": "The prisoner was released on parole after five years.",
+  "example_fa": "زندانی بعد از پنج سال با آزادی مشروط آزاد شد.",
+  "family": []
+ },
+ {
+  "lemma": "vertical",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عمودی"
+  ],
+  "en_definition": "Going straight up and down.",
+  "example_en": "Draw a vertical line down the middle of the page.",
+  "example_fa": "یک خط عمودی وسط صفحه بکش.",
+  "family": [
+   "vertically"
+  ]
+ },
+ {
+  "lemma": "multitude",
+  "pos": "noun",
+  "fa_meanings": [
+   "انبوه",
+   "تعداد زیاد",
+   "جمعیت"
+  ],
+  "en_definition": "A very large number of people or things.",
+  "example_en": "The new phone has a multitude of features.",
+  "example_fa": "گوشی جدید امکانات بسیار زیادی دارد.",
+  "family": []
+ },
+ {
+  "lemma": "nominate",
+  "pos": "verb",
+  "fa_meanings": [
+   "نامزد کردن",
+   "معرفی کردن",
+   "منصوب کردن"
+  ],
+  "en_definition": "To officially suggest someone for a prize or job.",
+  "example_en": "Her film was nominated for three awards.",
+  "example_fa": "فیلمش نامزد سه جایزه شد.",
+  "family": [
+   "nomination",
+   "nominee"
+  ]
+ },
+ {
+  "lemma": "potential",
+  "pos": "noun",
+  "fa_meanings": [
+   "استعداد",
+   "توانایی بالقوه",
+   "بالقوه"
+  ],
+  "en_definition": "Abilities that can develop in the future; also (as an adjective) possible.",
+  "example_en": "This young player has great potential.",
+  "example_fa": "این بازیکن جوان استعداد زیادی دارد.",
+  "family": [
+   "potentially"
+  ]
+ },
+ {
+  "lemma": "morgue",
+  "pos": "noun",
+  "fa_meanings": [
+   "سردخانه‌ی اجساد",
+   "پزشکی قانونی"
+  ],
+  "en_definition": "A building or room where dead bodies are kept before they are buried.",
+  "example_en": "The police took the body to the morgue.",
+  "example_fa": "پلیس جسد را به سردخانه‌ی پزشکی قانونی برد.",
+  "family": []
+ },
+ {
+  "lemma": "preoccupied",
+  "pos": "adjective",
+  "fa_meanings": [
+   "درگیر",
+   "مشغول",
+   "غرق در فکر"
+  ],
+  "en_definition": "Thinking so much about one thing that you don't notice other things.",
+  "example_en": "She was preoccupied with her exams and forgot my birthday.",
+  "example_fa": "آن‌قدر ذهنش درگیر امتحان‌هایش بود که تولدم را فراموش کرد.",
+  "family": [
+   "preoccupation"
+  ]
+ },
+ {
+  "lemma": "upholstery",
+  "pos": "noun",
+  "fa_meanings": [
+   "رویه‌ی مبل",
+   "روکش"
+  ],
+  "en_definition": "The soft cover and filling on chairs and sofas.",
+  "example_en": "The upholstery of our old sofa is torn.",
+  "example_fa": "رویه‌ی مبل قدیمی‌مان پاره شده است.",
+  "family": [
+   "upholster"
+  ]
+ },
+ {
+  "lemma": "indifference",
+  "pos": "noun",
+  "fa_meanings": [
+   "بی‌تفاوتی",
+   "بی‌اعتنایی"
+  ],
+  "en_definition": "A lack of interest or care about something.",
+  "example_en": "His indifference to his family's problems surprised me.",
+  "example_fa": "بی‌تفاوتی‌اش به مشکلات خانواده‌اش مرا متعجب کرد.",
+  "family": [
+   "indifferent"
+  ]
+ }
+]

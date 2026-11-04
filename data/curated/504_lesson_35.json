@@ -1,0 +1,176 @@
+[
+ {
+  "lemma": "vague",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مبهم",
+   "نامشخص",
+   "گنگ"
+  ],
+  "en_definition": "Not clear or exact.",
+  "example_en": "He gave me a vague answer, so I still don't know when he'll come.",
+  "example_fa": "جواب مبهمی داد، برای همین هنوز نمی‌دانم کی می‌آید.",
+  "family": [
+   "vaguely"
+  ]
+ },
+ {
+  "lemma": "elevate",
+  "pos": "verb",
+  "fa_meanings": [
+   "بالا بردن",
+   "بلند کردن",
+   "ارتقا دادن"
+  ],
+  "en_definition": "To lift something to a higher position; also to give someone a more important position.",
+  "example_en": "Keep your leg elevated to reduce the swelling.",
+  "example_fa": "پایت را بالا نگه دار تا ورمش کم شود.",
+  "family": [
+   "elevator",
+   "elevation"
+  ]
+ },
+ {
+  "lemma": "lottery",
+  "pos": "noun",
+  "fa_meanings": [
+   "بخت‌آزمایی",
+   "قرعه‌کشی"
+  ],
+  "en_definition": "A game in which people buy tickets and winners are chosen by chance.",
+  "example_en": "My uncle has bought a lottery ticket every week for years.",
+  "example_fa": "عمویم سال‌هاست هر هفته بلیت بخت‌آزمایی می‌خرد.",
+  "family": []
+ },
+ {
+  "lemma": "finance",
+  "pos": "noun",
+  "fa_meanings": [
+   "امور مالی",
+   "پول",
+   "تأمین مالی کردن"
+  ],
+  "en_definition": "The management of money; also to give money for a project.",
+  "example_en": "She studied finance at university and now works in a bank.",
+  "example_fa": "او در دانشگاه مالی خواند و حالا در بانک کار می‌کند.",
+  "family": [
+   "financial"
+  ]
+ },
+ {
+  "lemma": "obtain",
+  "pos": "verb",
+  "fa_meanings": [
+   "به دست آوردن",
+   "گرفتن",
+   "کسب کردن"
+  ],
+  "en_definition": "To get something, often with effort.",
+  "example_en": "You need to obtain a visa before you travel.",
+  "example_fa": "قبل از سفر باید ویزا بگیرید.",
+  "family": [
+   "obtainable"
+  ]
+ },
+ {
+  "lemma": "cinema",
+  "pos": "noun",
+  "fa_meanings": [
+   "سینما"
+  ],
+  "en_definition": "A building where people watch films; also the art or business of making films.",
+  "example_en": "We went to the cinema to see a new Iranian film.",
+  "example_fa": "به سینما رفتیم تا یک فیلم ایرانی جدید ببینیم.",
+  "family": [
+   "cinematic"
+  ]
+ },
+ {
+  "lemma": "event",
+  "pos": "noun",
+  "fa_meanings": [
+   "رویداد",
+   "اتفاق",
+   "مراسم"
+  ],
+  "en_definition": "Something that happens, especially something important.",
+  "example_en": "The wedding was the biggest event of the year in our family.",
+  "example_fa": "عروسی بزرگ‌ترین اتفاق سال در خانواده‌ی ما بود.",
+  "family": [
+   "eventful"
+  ]
+ },
+ {
+  "lemma": "discard",
+  "pos": "verb",
+  "fa_meanings": [
+   "دور انداختن",
+   "کنار گذاشتن"
+  ],
+  "en_definition": "To throw away something you no longer want.",
+  "example_en": "Discard the old batteries in the special bin.",
+  "example_fa": "باتری‌های کهنه را در سطل مخصوص بیندازید.",
+  "family": [
+   "discarded"
+  ]
+ },
+ {
+  "lemma": "soar",
+  "pos": "verb",
+  "fa_meanings": [
+   "اوج گرفتن",
+   "سر به فلک کشیدن",
+   "بالا رفتن"
+  ],
+  "en_definition": "To fly high in the air; also to increase quickly.",
+  "example_en": "Prices soared after the new year.",
+  "example_fa": "قیمت‌ها بعد از سال نو سر به فلک کشید.",
+  "family": [
+   "soaring"
+  ]
+ },
+ {
+  "lemma": "subsequent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بعدی",
+   "پسین",
+   "متعاقب"
+  ],
+  "en_definition": "Happening after something else.",
+  "example_en": "The first lesson was hard, but subsequent lessons were easier.",
+  "example_fa": "درس اول سخت بود، اما درس‌های بعدی آسان‌تر بودند.",
+  "family": [
+   "subsequently"
+  ]
+ },
+ {
+  "lemma": "relate",
+  "pos": "verb",
+  "fa_meanings": [
+   "ربط داشتن",
+   "مرتبط کردن",
+   "تعریف کردن"
+  ],
+  "en_definition": "To be connected with something; also to tell a story.",
+  "example_en": "This article relates to what we discussed in class.",
+  "example_fa": "این مقاله به چیزی که سر کلاس بحث کردیم ربط دارد.",
+  "family": [
+   "relation",
+   "related"
+  ]
+ },
+ {
+  "lemma": "stationary",
+  "pos": "adjective",
+  "fa_meanings": [
+   "ساکن",
+   "بی‌حرکت",
+   "ثابت"
+  ],
+  "en_definition": "Not moving.",
+  "example_en": "The car was stationary when the bus hit it.",
+  "example_fa": "ماشین ایستاده بود که اتوبوس به آن زد.",
+  "family": []
+ }
+]

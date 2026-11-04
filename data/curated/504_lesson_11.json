@@ -1,0 +1,186 @@
+[
+ {
+  "lemma": "evidence",
+  "pos": "noun",
+  "fa_meanings": [
+   "شواهد",
+   "مدرک",
+   "گواه"
+  ],
+  "en_definition": "Facts or signs that show something is true.",
+  "example_en": "There is no evidence that the medicine works.",
+  "example_fa": "هیچ شاهدی وجود ندارد که این دارو مؤثر باشد.",
+  "family": [
+   "evident",
+   "evidently"
+  ]
+ },
+ {
+  "lemma": "solitary",
+  "pos": "adjective",
+  "fa_meanings": [
+   "تنها",
+   "منزوی",
+   "انفرادی"
+  ],
+  "en_definition": "Done alone or living alone; also the only one.",
+  "example_en": "My grandfather enjoys solitary walks along the river.",
+  "example_fa": "پدربزرگم از قدم زدن تنها کنار رودخانه لذت می‌برد.",
+  "family": [
+   "solitude"
+  ]
+ },
+ {
+  "lemma": "vision",
+  "pos": "noun",
+  "fa_meanings": [
+   "بینایی",
+   "دید",
+   "چشم‌انداز"
+  ],
+  "en_definition": "The ability to see; also an idea or picture of the future.",
+  "example_en": "Eating carrots won't really improve your vision.",
+  "example_fa": "هویج خوردن واقعاً بینایی‌تان را بهتر نمی‌کند.",
+  "family": [
+   "visual",
+   "visionary"
+  ]
+ },
+ {
+  "lemma": "frequent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مکرر",
+   "پی‌درپی",
+   "زیاد"
+  ],
+  "en_definition": "Happening often.",
+  "example_en": "There are frequent buses from the airport to the city center.",
+  "example_fa": "از فرودگاه به مرکز شهر اتوبوس‌های پی‌درپی هست.",
+  "family": [
+   "frequently",
+   "frequency"
+  ]
+ },
+ {
+  "lemma": "glimpse",
+  "pos": "noun",
+  "fa_meanings": [
+   "نگاه گذرا",
+   "نیم‌نگاه",
+   "یک لحظه دیدن"
+  ],
+  "en_definition": "A quick look at someone or something; also to see something for a very short time.",
+  "example_en": "I caught a glimpse of the singer as she got into the car.",
+  "example_fa": "وقتی خواننده سوار ماشین شد، یک لحظه او را دیدم.",
+  "family": [
+   "glimpses"
+  ]
+ },
+ {
+  "lemma": "recent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "اخیر",
+   "تازه",
+   "جدید"
+  ],
+  "en_definition": "Happening or starting a short time ago.",
+  "example_en": "In recent years, more people have started cycling to work.",
+  "example_fa": "در سال‌های اخیر، افراد بیشتری با دوچرخه سر کار می‌روند.",
+  "family": [
+   "recently"
+  ]
+ },
+ {
+  "lemma": "decade",
+  "pos": "noun",
+  "fa_meanings": [
+   "دهه",
+   "ده سال"
+  ],
+  "en_definition": "A period of ten years.",
+  "example_en": "My parents have lived in this apartment for three decades.",
+  "example_fa": "پدر و مادرم سه دهه است که در این آپارتمان زندگی می‌کنند.",
+  "family": [
+   "decades"
+  ]
+ },
+ {
+  "lemma": "hesitate",
+  "pos": "verb",
+  "fa_meanings": [
+   "مردد بودن",
+   "تردید کردن",
+   "دست‌دست کردن"
+  ],
+  "en_definition": "To pause before you do or say something because you are not sure.",
+  "example_en": "If you need help, don't hesitate to call me.",
+  "example_fa": "اگر کمک لازم داشتی، در زنگ زدن به من تردید نکن.",
+  "family": [
+   "hesitation",
+   "hesitant"
+  ]
+ },
+ {
+  "lemma": "absurd",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مسخره",
+   "بی‌معنی",
+   "پوچ"
+  ],
+  "en_definition": "Very silly and not reasonable.",
+  "example_en": "It's absurd to pay that much for a cup of coffee.",
+  "example_fa": "پرداخت این‌همه پول برای یک فنجان قهوه مسخره است.",
+  "family": [
+   "absurdity",
+   "absurdly"
+  ]
+ },
+ {
+  "lemma": "conflict",
+  "pos": "noun",
+  "fa_meanings": [
+   "درگیری",
+   "اختلاف",
+   "تعارض"
+  ],
+  "en_definition": "A serious disagreement or fight between people, groups or ideas.",
+  "example_en": "The two neighbors had a conflict over the parking space.",
+  "example_fa": "دو همسایه سر جای پارک با هم اختلاف داشتند.",
+  "family": [
+   "conflicting"
+  ]
+ },
+ {
+  "lemma": "minority",
+  "pos": "noun",
+  "fa_meanings": [
+   "اقلیت",
+   "بخش کمتر"
+  ],
+  "en_definition": "Less than half of a group; also a small group that is different from the rest.",
+  "example_en": "Only a minority of students walk to school; most take the bus.",
+  "example_fa": "فقط اقلیتی از دانش‌آموزان پیاده به مدرسه می‌روند؛ بیشترشان با اتوبوس می‌روند.",
+  "family": [
+   "minor"
+  ]
+ },
+ {
+  "lemma": "fiction",
+  "pos": "noun",
+  "fa_meanings": [
+   "داستان",
+   "ادبیات داستانی",
+   "خیال"
+  ],
+  "en_definition": "Stories about people and events that are not real; also something untrue.",
+  "example_en": "I prefer fiction, but my sister only reads history books.",
+  "example_fa": "من داستان را ترجیح می‌دهم، اما خواهرم فقط کتاب تاریخی می‌خواند.",
+  "family": [
+   "fictional",
+   "nonfiction"
+  ]
+ }
+]

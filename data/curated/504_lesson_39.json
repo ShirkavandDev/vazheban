@@ -1,0 +1,176 @@
+[
+ {
+  "lemma": "unearth",
+  "pos": "verb",
+  "fa_meanings": [
+   "از زیر خاک بیرون آوردن",
+   "کشف کردن",
+   "پیدا کردن"
+  ],
+  "en_definition": "To dig something up from the ground; also to find something hidden.",
+  "example_en": "Workers unearthed some old coins while building the new metro station.",
+  "example_fa": "کارگران هنگام ساختن ایستگاه جدید مترو چند سکه‌ی قدیمی از زیر خاک بیرون آوردند.",
+  "family": []
+ },
+ {
+  "lemma": "depart",
+  "pos": "verb",
+  "fa_meanings": [
+   "حرکت کردن",
+   "عزیمت کردن",
+   "ترک کردن"
+  ],
+  "en_definition": "To leave a place, especially to start a trip.",
+  "example_en": "The train to Mashhad departs at 7 a.m.",
+  "example_fa": "قطار مشهد ساعت هفت صبح حرکت می‌کند.",
+  "family": [
+   "departure"
+  ]
+ },
+ {
+  "lemma": "coincide",
+  "pos": "verb",
+  "fa_meanings": [
+   "همزمان شدن",
+   "مطابقت داشتن"
+  ],
+  "en_definition": "To happen at the same time; also to be the same or agree.",
+  "example_en": "This year my birthday coincides with Nowruz.",
+  "example_fa": "امسال تولدم با نوروز همزمان شده است.",
+  "family": [
+   "coincidence",
+   "coincidental"
+  ]
+ },
+ {
+  "lemma": "cancel",
+  "pos": "verb",
+  "fa_meanings": [
+   "لغو کردن",
+   "کنسل کردن",
+   "باطل کردن"
+  ],
+  "en_definition": "To decide that a planned event will not happen.",
+  "example_en": "The flight was cancelled because of the snow.",
+  "example_fa": "پرواز به‌خاطر برف لغو شد.",
+  "family": [
+   "cancellation"
+  ]
+ },
+ {
+  "lemma": "debtor",
+  "pos": "noun",
+  "fa_meanings": [
+   "بدهکار"
+  ],
+  "en_definition": "A person or company that owes money.",
+  "example_en": "The bank sent letters to all its debtors.",
+  "example_fa": "بانک برای همه‌ی بدهکارانش نامه فرستاد.",
+  "family": [
+   "debt"
+  ]
+ },
+ {
+  "lemma": "legible",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خوانا"
+  ],
+  "en_definition": "Clear enough to be read.",
+  "example_en": "Please write your name in clear, legible letters.",
+  "example_fa": "لطفاً اسمتان را واضح و خوانا بنویسید.",
+  "family": [
+   "illegible",
+   "legibly"
+  ]
+ },
+ {
+  "lemma": "placard",
+  "pos": "noun",
+  "fa_meanings": [
+   "پلاکارد",
+   "تابلو",
+   "پوستر"
+  ],
+  "en_definition": "A large sign with words on it that people carry or put on a wall.",
+  "example_en": "The children carried placards that said \"Save the lake\".",
+  "example_fa": "بچه‌ها پلاکاردهایی با نوشته‌ی «دریاچه را نجات دهید» در دست داشتند.",
+  "family": [
+   "placards"
+  ]
+ },
+ {
+  "lemma": "contagious",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مسری",
+   "واگیردار",
+   "اثرگذار"
+  ],
+  "en_definition": "(Of a disease) passing easily from one person to another; also (of a feeling) spreading quickly.",
+  "example_en": "The flu is very contagious, so stay at home.",
+  "example_fa": "آنفولانزا خیلی مسری است، پس در خانه بمان.",
+  "family": [
+   "contagion"
+  ]
+ },
+ {
+  "lemma": "clergy",
+  "pos": "noun",
+  "fa_meanings": [
+   "روحانیون",
+   "روحانیت"
+  ],
+  "en_definition": "The religious leaders of a religion, as a group.",
+  "example_en": "The clergy of the old church live in the small house next to it.",
+  "example_fa": "روحانیون آن کلیسای قدیمی در خانه‌ی کوچک کنارش زندگی می‌کنند.",
+  "family": [
+   "clergyman"
+  ]
+ },
+ {
+  "lemma": "customary",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مرسوم",
+   "معمول",
+   "رایج"
+  ],
+  "en_definition": "Usual because it is a custom or habit.",
+  "example_en": "In Iran, it is customary to take off your shoes before entering a home.",
+  "example_fa": "در ایران مرسوم است که قبل از ورود به خانه کفش‌هایت را دربیاوری.",
+  "family": [
+   "custom",
+   "customarily"
+  ]
+ },
+ {
+  "lemma": "transparent",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شفاف",
+   "روشن",
+   "آشکار"
+  ],
+  "en_definition": "Clear enough to see through; also honest and open.",
+  "example_en": "The bottle is transparent, so you can see how much water is left.",
+  "example_fa": "بطری شفاف است، پس می‌توانی ببینی چقدر آب مانده.",
+  "family": [
+   "transparency"
+  ]
+ },
+ {
+  "lemma": "scald",
+  "pos": "verb",
+  "fa_meanings": [
+   "سوزاندن (با مایع داغ)",
+   "سوختن"
+  ],
+  "en_definition": "To burn your skin with very hot liquid or steam.",
+  "example_en": "Be careful, the hot tea can scald your mouth.",
+  "example_fa": "مواظب باش، چای داغ دهانت را می‌سوزاند.",
+  "family": [
+   "scalding"
+  ]
+ }
+]

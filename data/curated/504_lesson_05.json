@@ -1,0 +1,186 @@
+[
+ {
+  "lemma": "tradition",
+  "pos": "noun",
+  "fa_meanings": [
+   "سنت",
+   "رسم",
+   "آیین"
+  ],
+  "en_definition": "A custom or belief that older people pass on to younger people.",
+  "example_en": "Eating dinner together on Yalda night is a family tradition for us.",
+  "example_fa": "شام خوردن دور هم در شب یلدا برای ما یک رسم خانوادگی است.",
+  "family": [
+   "traditional",
+   "traditionally"
+  ]
+ },
+ {
+  "lemma": "rural",
+  "pos": "adjective",
+  "fa_meanings": [
+   "روستایی",
+   "غیرشهری"
+  ],
+  "en_definition": "Relating to the countryside, not the city.",
+  "example_en": "My grandparents prefer the quiet of rural life.",
+  "example_fa": "پدربزرگ و مادربزرگم آرامش زندگی روستایی را ترجیح می‌دهند.",
+  "family": [
+   "rurally"
+  ]
+ },
+ {
+  "lemma": "burden",
+  "pos": "noun",
+  "fa_meanings": [
+   "بار سنگین",
+   "مسئولیت سنگین",
+   "سربار"
+  ],
+  "en_definition": "A heavy load, or a difficult responsibility.",
+  "example_en": "I don't want to be a burden to my friends, so I'll take a taxi.",
+  "example_fa": "نمی‌خواهم سربار دوستانم باشم، برای همین با تاکسی می‌روم.",
+  "family": [
+   "burdensome",
+   "burdened"
+  ]
+ },
+ {
+  "lemma": "campus",
+  "pos": "noun",
+  "fa_meanings": [
+   "محوطه‌ی دانشگاه",
+   "پردیس",
+   "دانشگاه"
+  ],
+  "en_definition": "The land and buildings of a university or college.",
+  "example_en": "There is a nice café in the middle of the campus.",
+  "example_fa": "وسط محوطه‌ی دانشگاه یک کافه‌ی خوب هست.",
+  "family": [
+   "campuses"
+  ]
+ },
+ {
+  "lemma": "majority",
+  "pos": "noun",
+  "fa_meanings": [
+   "اکثریت",
+   "بیشتر",
+   "اغلب"
+  ],
+  "en_definition": "More than half of a group.",
+  "example_en": "The majority of my classmates take the bus to school.",
+  "example_fa": "بیشتر همکلاسی‌هایم با اتوبوس به مدرسه می‌روند.",
+  "family": [
+   "major"
+  ]
+ },
+ {
+  "lemma": "assemble",
+  "pos": "verb",
+  "fa_meanings": [
+   "سوار کردن",
+   "جمع شدن",
+   "گرد آوردن"
+  ],
+  "en_definition": "To put the parts of something together; also to come together in a group.",
+  "example_en": "It took us two hours to assemble the new bookshelf.",
+  "example_fa": "سوار کردن کتابخانه‌ی جدید دو ساعت از ما وقت گرفت.",
+  "family": [
+   "assembly"
+  ]
+ },
+ {
+  "lemma": "explore",
+  "pos": "verb",
+  "fa_meanings": [
+   "گشتن",
+   "کاوش کردن",
+   "بررسی کردن"
+  ],
+  "en_definition": "To travel around a place to learn about it; to look at an idea carefully.",
+  "example_en": "On our first day in Isfahan, we explored the old bazaar.",
+  "example_fa": "روز اول در اصفهان، بازار قدیمی را گشتیم.",
+  "family": [
+   "exploration",
+   "explorer"
+  ]
+ },
+ {
+  "lemma": "topic",
+  "pos": "noun",
+  "fa_meanings": [
+   "موضوع",
+   "مبحث",
+   "عنوان"
+  ],
+  "en_definition": "A subject that people talk or write about.",
+  "example_en": "Football is my dad's favorite topic at dinner.",
+  "example_fa": "فوتبال موضوع مورد علاقه‌ی پدرم سر میز شام است.",
+  "family": [
+   "topical"
+  ]
+ },
+ {
+  "lemma": "debate",
+  "pos": "noun",
+  "fa_meanings": [
+   "بحث",
+   "مناظره",
+   "بحث کردن"
+  ],
+  "en_definition": "A discussion in which people give different opinions about something.",
+  "example_en": "We had a long debate about where to go on holiday.",
+  "example_fa": "درباره‌ی اینکه تعطیلات کجا برویم بحث طولانی‌ای کردیم.",
+  "family": [
+   "debatable"
+  ]
+ },
+ {
+  "lemma": "evade",
+  "pos": "verb",
+  "fa_meanings": [
+   "طفره رفتن از",
+   "فرار کردن از",
+   "دوری کردن از"
+  ],
+  "en_definition": "To avoid something or someone, often in a clever or dishonest way.",
+  "example_en": "He evaded my question by changing the subject.",
+  "example_fa": "با عوض کردن موضوع، از جواب دادن به سؤالم طفره رفت.",
+  "family": [
+   "evasion",
+   "evasive"
+  ]
+ },
+ {
+  "lemma": "probe",
+  "pos": "verb",
+  "fa_meanings": [
+   "کندوکاو کردن",
+   "پرس‌وجو کردن",
+   "تحقیق"
+  ],
+  "en_definition": "To try to find out the truth by asking questions or examining something closely.",
+  "example_en": "My mother kept probing until I told her why I was sad.",
+  "example_fa": "مادرم آن‌قدر پرس‌وجو کرد تا بالاخره به او گفتم چرا ناراحتم.",
+  "family": [
+   "probing"
+  ]
+ },
+ {
+  "lemma": "reform",
+  "pos": "noun",
+  "fa_meanings": [
+   "اصلاح",
+   "اصلاحات",
+   "اصلاح کردن"
+  ],
+  "en_definition": "A change that makes a system or organization better.",
+  "example_en": "Many teachers support the reform of the exam system.",
+  "example_fa": "بسیاری از معلم‌ها از اصلاح نظام امتحانات حمایت می‌کنند.",
+  "family": [
+   "reformer",
+   "reformed"
+  ]
+ }
+]

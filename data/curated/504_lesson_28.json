@@ -1,0 +1,180 @@
+[
+ {
+  "lemma": "outlaw",
+  "pos": "noun",
+  "fa_meanings": [
+   "یاغی",
+   "قانون‌شکن",
+   "غیرقانونی اعلام کردن"
+  ],
+  "en_definition": "A criminal who is hiding from the law, especially in old stories; also to make something illegal.",
+  "example_en": "In the old western films, the outlaw always rides a black horse.",
+  "example_fa": "در وسترن‌های قدیمی، یاغی همیشه سوار اسب سیاه است.",
+  "family": [
+   "outlawed"
+  ]
+ },
+ {
+  "lemma": "promote",
+  "pos": "verb",
+  "fa_meanings": [
+   "ترفیع دادن",
+   "تبلیغ کردن",
+   "ترویج کردن"
+  ],
+  "en_definition": "To give someone a higher position at work; also to advertise or support something.",
+  "example_en": "After two years, she was promoted to manager.",
+  "example_fa": "بعد از دو سال، به سمت مدیر ترفیع گرفت.",
+  "family": [
+   "promotion"
+  ]
+ },
+ {
+  "lemma": "undernourished",
+  "pos": "adjective",
+  "fa_meanings": [
+   "دچار سوءتغذیه",
+   "کم‌غذا"
+  ],
+  "en_definition": "Weak or ill because of not getting enough healthy food.",
+  "example_en": "The rescued puppy was weak and undernourished.",
+  "example_fa": "توله‌سگی که نجات داده شد، ضعیف و دچار سوءتغذیه بود.",
+  "family": [
+   "nourish"
+  ]
+ },
+ {
+  "lemma": "illustrate",
+  "pos": "verb",
+  "fa_meanings": [
+   "نشان دادن",
+   "با مثال توضیح دادن",
+   "تصویرگری کردن"
+  ],
+  "en_definition": "To explain something with examples or pictures; also to draw pictures for a book.",
+  "example_en": "The teacher used an apple to illustrate how the earth turns.",
+  "example_fa": "معلم با یک سیب نشان داد زمین چطور می‌چرخد.",
+  "family": [
+   "illustration"
+  ]
+ },
+ {
+  "lemma": "disclose",
+  "pos": "verb",
+  "fa_meanings": [
+   "فاش کردن",
+   "افشا کردن",
+   "اعلام کردن"
+  ],
+  "en_definition": "To give information to people that was secret before.",
+  "example_en": "The company did not disclose the price of the deal.",
+  "example_fa": "شرکت قیمت قرارداد را اعلام نکرد.",
+  "family": [
+   "disclosure"
+  ]
+ },
+ {
+  "lemma": "excessive",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بیش از حد",
+   "افراطی",
+   "زیادی"
+  ],
+  "en_definition": "Much more than is necessary or normal.",
+  "example_en": "Excessive screen time can hurt your eyes.",
+  "example_fa": "استفاده‌ی بیش از حد از صفحه‌نمایش می‌تواند به چشم‌هایتان آسیب بزند.",
+  "family": [
+   "excess",
+   "excessively"
+  ]
+ },
+ {
+  "lemma": "disaster",
+  "pos": "noun",
+  "fa_meanings": [
+   "فاجعه",
+   "بلا",
+   "افتضاح"
+  ],
+  "en_definition": "A sudden event that causes great damage; also a complete failure.",
+  "example_en": "The earthquake was the worst disaster in the town's history.",
+  "example_fa": "زلزله بدترین فاجعه‌ی تاریخ شهر بود.",
+  "family": [
+   "disastrous"
+  ]
+ },
+ {
+  "lemma": "censor",
+  "pos": "verb",
+  "fa_meanings": [
+   "سانسور کردن",
+   "ممیز",
+   "سانسورچی"
+  ],
+  "en_definition": "To remove parts of a film, book or news that are thought unacceptable; also a person who does this.",
+  "example_en": "Some scenes in the film were censored.",
+  "example_fa": "بعضی از صحنه‌های فیلم سانسور شد.",
+  "family": [
+   "censorship"
+  ]
+ },
+ {
+  "lemma": "culprit",
+  "pos": "noun",
+  "fa_meanings": [
+   "مقصر",
+   "متهم",
+   "خطاکار"
+  ],
+  "en_definition": "The person or thing responsible for something bad.",
+  "example_en": "The broken vase was on the floor, and the culprit was the cat.",
+  "example_fa": "گلدان شکسته روی زمین بود و مقصر گربه بود.",
+  "family": []
+ },
+ {
+  "lemma": "juvenile",
+  "pos": "adjective",
+  "fa_meanings": [
+   "نوجوان",
+   "مربوط به نوجوانان",
+   "بچگانه"
+  ],
+  "en_definition": "Relating to young people; also silly and childish.",
+  "example_en": "The court deals with juvenile offenders under eighteen.",
+  "example_fa": "این دادگاه به پرونده‌ی متخلفان زیر هجده سال رسیدگی می‌کند.",
+  "family": [
+   "juveniles"
+  ]
+ },
+ {
+  "lemma": "bait",
+  "pos": "noun",
+  "fa_meanings": [
+   "طعمه",
+   "دام",
+   "طعمه گذاشتن"
+  ],
+  "en_definition": "Food used to catch fish or animals; also something used to trick someone.",
+  "example_en": "We used bread as bait to catch fish.",
+  "example_fa": "برای ماهیگیری از نان به‌عنوان طعمه استفاده کردیم.",
+  "family": [
+   "baited"
+  ]
+ },
+ {
+  "lemma": "insist",
+  "pos": "verb",
+  "fa_meanings": [
+   "اصرار کردن",
+   "پافشاری کردن"
+  ],
+  "en_definition": "To say firmly that something must happen or is true.",
+  "example_en": "My mother insisted that I take a jacket.",
+  "example_fa": "مادرم اصرار کرد که کاپشن بردارم.",
+  "family": [
+   "insistence",
+   "insistent"
+  ]
+ }
+]

@@ -1,0 +1,188 @@
+[
+ {
+  "lemma": "harvest",
+  "pos": "noun",
+  "fa_meanings": [
+   "برداشت محصول",
+   "محصول",
+   "درو کردن"
+  ],
+  "en_definition": "The time when crops are gathered from the fields; also the crops themselves.",
+  "example_en": "The whole family helps with the grape harvest in September.",
+  "example_fa": "همه‌ی خانواده در برداشت انگور در شهریور کمک می‌کنند.",
+  "family": [
+   "harvester"
+  ]
+ },
+ {
+  "lemma": "abundant",
+  "pos": "adjective",
+  "fa_meanings": [
+   "فراوان",
+   "وافر",
+   "زیاد"
+  ],
+  "en_definition": "Existing in large amounts; more than enough.",
+  "example_en": "Fresh herbs are abundant in the market in spring.",
+  "example_fa": "بهار، سبزی تازه در بازار فراوان است.",
+  "family": [
+   "abundance",
+   "abundantly"
+  ]
+ },
+ {
+  "lemma": "uneasy",
+  "pos": "adjective",
+  "fa_meanings": [
+   "نگران",
+   "ناآرام",
+   "معذب"
+  ],
+  "en_definition": "Worried or uncomfortable because you think something is wrong.",
+  "example_en": "I felt uneasy when my son didn't answer his phone.",
+  "example_fa": "وقتی پسرم تلفنش را جواب نداد، دلم شور افتاد.",
+  "family": [
+   "ease",
+   "uneasiness"
+  ]
+ },
+ {
+  "lemma": "calculate",
+  "pos": "verb",
+  "fa_meanings": [
+   "حساب کردن",
+   "محاسبه کردن",
+   "برآورد کردن"
+  ],
+  "en_definition": "To find an amount or number using maths.",
+  "example_en": "Can you calculate how much each of us has to pay?",
+  "example_fa": "می‌توانی حساب کنی هر کدام از ما چقدر باید بدهیم؟",
+  "family": [
+   "calculation",
+   "calculator"
+  ]
+ },
+ {
+  "lemma": "absorb",
+  "pos": "verb",
+  "fa_meanings": [
+   "جذب کردن",
+   "به خود کشیدن",
+   "غرق شدن در"
+  ],
+  "en_definition": "To take in a liquid, heat or information; also to hold someone's full attention.",
+  "example_en": "This towel absorbs water very quickly.",
+  "example_fa": "این حوله آب را خیلی سریع جذب می‌کند.",
+  "family": [
+   "absorbent",
+   "absorbed"
+  ]
+ },
+ {
+  "lemma": "estimate",
+  "pos": "noun",
+  "fa_meanings": [
+   "تخمین",
+   "برآورد",
+   "تخمین زدن"
+  ],
+  "en_definition": "A guess about the size, cost or amount of something; also to make such a guess.",
+  "example_en": "The mechanic gave me an estimate for repairing the car.",
+  "example_fa": "مکانیک هزینه‌ی تعمیر ماشین را برایم تخمین زد.",
+  "family": [
+   "estimation",
+   "underestimate"
+  ]
+ },
+ {
+  "lemma": "morsel",
+  "pos": "noun",
+  "fa_meanings": [
+   "لقمه",
+   "تکه‌ی کوچک",
+   "ذره"
+  ],
+  "en_definition": "A very small piece of food.",
+  "example_en": "The cat didn't leave a single morsel of fish on the plate.",
+  "example_fa": "گربه حتی یک تکه ماهی هم در بشقاب باقی نگذاشت.",
+  "family": [
+   "morsels"
+  ]
+ },
+ {
+  "lemma": "quota",
+  "pos": "noun",
+  "fa_meanings": [
+   "سهمیه",
+   "سهم"
+  ],
+  "en_definition": "A fixed amount of something that a person or group is allowed to have or must do.",
+  "example_en": "Each student has a quota of twenty free printed pages per week.",
+  "example_fa": "هر دانشجو هفته‌ای سهمیه‌ی بیست صفحه چاپ رایگان دارد.",
+  "family": [
+   "quotas"
+  ]
+ },
+ {
+  "lemma": "threat",
+  "pos": "noun",
+  "fa_meanings": [
+   "تهدید",
+   "خطر"
+  ],
+  "en_definition": "Something that might cause harm; also a warning that someone will hurt you.",
+  "example_en": "Smoking is a serious threat to your health.",
+  "example_fa": "سیگار تهدیدی جدی برای سلامتی شماست.",
+  "family": [
+   "threaten",
+   "threatening"
+  ]
+ },
+ {
+  "lemma": "ban",
+  "pos": "verb",
+  "fa_meanings": [
+   "ممنوع کردن",
+   "قدغن کردن",
+   "ممنوعیت"
+  ],
+  "en_definition": "To officially say that something must not be done or used.",
+  "example_en": "Our school banned mobile phones in the classroom.",
+  "example_fa": "مدرسه‌ی ما استفاده از گوشی را در کلاس ممنوع کرد.",
+  "family": [
+   "banned"
+  ]
+ },
+ {
+  "lemma": "panic",
+  "pos": "noun",
+  "fa_meanings": [
+   "وحشت",
+   "هول",
+   "دستپاچه شدن"
+  ],
+  "en_definition": "A sudden strong fear that makes you act without thinking.",
+  "example_en": "There was panic in the shop when the lights suddenly went out.",
+  "example_fa": "وقتی برق ناگهان رفت، مردم توی مغازه وحشت کردند.",
+  "family": [
+   "panicked",
+   "panicky"
+  ]
+ },
+ {
+  "lemma": "appropriate",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مناسب",
+   "شایسته",
+   "به‌جا"
+  ],
+  "en_definition": "Right or suitable for a particular situation.",
+  "example_en": "Jeans are not appropriate for a job interview.",
+  "example_fa": "شلوار جین برای مصاحبه‌ی کاری مناسب نیست.",
+  "family": [
+   "appropriately",
+   "inappropriate"
+  ]
+ }
+]

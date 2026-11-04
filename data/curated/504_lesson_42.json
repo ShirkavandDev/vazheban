@@ -1,0 +1,173 @@
+[
+ {
+  "lemma": "maintain",
+  "pos": "verb",
+  "fa_meanings": [
+   "نگهداری کردن",
+   "حفظ کردن",
+   "ادعا کردن"
+  ],
+  "en_definition": "To keep something in good condition or at the same level; also to say firmly that something is true.",
+  "example_en": "It's not easy to maintain an old car.",
+  "example_fa": "نگهداری از ماشین قدیمی آسان نیست.",
+  "family": [
+   "maintenance"
+  ]
+ },
+ {
+  "lemma": "snub",
+  "pos": "verb",
+  "fa_meanings": [
+   "محل نگذاشتن",
+   "نادیده گرفتن",
+   "تحقیر کردن"
+  ],
+  "en_definition": "To be rude to someone by ignoring them.",
+  "example_en": "She snubbed me at the party and didn't even say hello.",
+  "example_fa": "در مهمانی به من محل نگذاشت و حتی سلام هم نکرد.",
+  "family": [
+   "snubbed"
+  ]
+ },
+ {
+  "lemma": "endure",
+  "pos": "verb",
+  "fa_meanings": [
+   "تحمل کردن",
+   "طاقت آوردن",
+   "دوام آوردن"
+  ],
+  "en_definition": "To suffer something painful or difficult for a long time; also to last.",
+  "example_en": "The hikers had to endure cold and hunger for two days.",
+  "example_fa": "کوهنوردان مجبور شدند دو روز سرما و گرسنگی را تحمل کنند.",
+  "family": [
+   "endurance"
+  ]
+ },
+ {
+  "lemma": "wrath",
+  "pos": "noun",
+  "fa_meanings": [
+   "خشم",
+   "غضب"
+  ],
+  "en_definition": "Very great anger.",
+  "example_en": "The children ran away to escape the farmer's wrath.",
+  "example_fa": "بچه‌ها فرار کردند تا از خشم کشاورز در امان بمانند.",
+  "family": [
+   "wrathful"
+  ]
+ },
+ {
+  "lemma": "expose",
+  "pos": "verb",
+  "fa_meanings": [
+   "در معرض قرار دادن",
+   "افشا کردن",
+   "فاش کردن"
+  ],
+  "en_definition": "To leave something uncovered or unprotected; also to make a secret known.",
+  "example_en": "Don't expose your skin to the sun for too long.",
+  "example_fa": "پوستت را زیاد در معرض آفتاب قرار نده.",
+  "family": [
+   "exposure"
+  ]
+ },
+ {
+  "lemma": "legend",
+  "pos": "noun",
+  "fa_meanings": [
+   "افسانه",
+   "اسطوره",
+   "راهنمای نقشه"
+  ],
+  "en_definition": "An old, well-known story that may not be true; also a very famous person.",
+  "example_en": "According to an old legend, a dragon lived in this cave.",
+  "example_fa": "طبق افسانه‌ای قدیمی، اژدهایی در این غار زندگی می‌کرد.",
+  "family": [
+   "legendary"
+  ]
+ },
+ {
+  "lemma": "ponder",
+  "pos": "verb",
+  "fa_meanings": [
+   "فکر کردن",
+   "تأمل کردن",
+   "سبک‌سنگین کردن"
+  ],
+  "en_definition": "To think carefully about something for some time.",
+  "example_en": "He pondered the job offer for a week before he said yes.",
+  "example_fa": "یک هفته درباره‌ی پیشنهاد کار فکر کرد و بعد قبول کرد.",
+  "family": []
+ },
+ {
+  "lemma": "resign",
+  "pos": "verb",
+  "fa_meanings": [
+   "استعفا دادن",
+   "کناره‌گیری کردن",
+   "تن دادن"
+  ],
+  "en_definition": "To officially leave your job; also to accept something bad (resign yourself to).",
+  "example_en": "The manager resigned after ten years with the company.",
+  "example_fa": "مدیر بعد از ده سال کار در شرکت استعفا داد.",
+  "family": [
+   "resignation"
+  ]
+ },
+ {
+  "lemma": "drastic",
+  "pos": "adjective",
+  "fa_meanings": [
+   "شدید",
+   "جدی",
+   "ریشه‌ای"
+  ],
+  "en_definition": "Extreme and having a strong or sudden effect.",
+  "example_en": "The doctor said I need to make drastic changes to my diet.",
+  "example_fa": "دکتر گفت باید تغییرات جدی در رژیم غذایی‌ام بدهم.",
+  "family": [
+   "drastically"
+  ]
+ },
+ {
+  "lemma": "wharf",
+  "pos": "noun",
+  "fa_meanings": [
+   "اسکله",
+   "بارانداز"
+  ],
+  "en_definition": "A place by the water where boats stop to load and unload.",
+  "example_en": "Fishing boats were tied up at the wharf.",
+  "example_fa": "قایق‌های ماهیگیری به اسکله بسته شده بودند.",
+  "family": []
+ },
+ {
+  "lemma": "amend",
+  "pos": "verb",
+  "fa_meanings": [
+   "اصلاح کردن",
+   "تغییر دادن",
+   "ترمیم کردن"
+  ],
+  "en_definition": "To make small changes to improve a law, rule or text.",
+  "example_en": "The school amended its rules after parents complained.",
+  "example_fa": "مدرسه بعد از اعتراض والدین قوانینش را اصلاح کرد.",
+  "family": [
+   "amendment"
+  ]
+ },
+ {
+  "lemma": "ballot",
+  "pos": "noun",
+  "fa_meanings": [
+   "برگه‌ی رأی",
+   "رأی‌گیری"
+  ],
+  "en_definition": "A piece of paper used to vote secretly; also the process of voting.",
+  "example_en": "Voters put their ballots in the box.",
+  "example_fa": "رأی‌دهندگان برگه‌های رأی‌شان را در صندوق انداختند.",
+  "family": []
+ }
+]

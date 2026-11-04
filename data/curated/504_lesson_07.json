@@ -1,0 +1,188 @@
+[
+ {
+  "lemma": "postpone",
+  "pos": "verb",
+  "fa_meanings": [
+   "به تعویق انداختن",
+   "عقب انداختن",
+   "موکول کردن"
+  ],
+  "en_definition": "To move an event to a later time.",
+  "example_en": "We had to postpone the picnic because of the rain.",
+  "example_fa": "مجبور شدیم پیک‌نیک را به‌خاطر باران عقب بیندازیم.",
+  "family": [
+   "postponement"
+  ]
+ },
+ {
+  "lemma": "consent",
+  "pos": "noun",
+  "fa_meanings": [
+   "رضایت",
+   "موافقت",
+   "اجازه"
+  ],
+  "en_definition": "Permission or agreement to let something happen; also to give that permission.",
+  "example_en": "Children need their parents' consent to go on the school trip.",
+  "example_fa": "بچه‌ها برای رفتن به اردوی مدرسه به رضایت والدینشان نیاز دارند.",
+  "family": [
+   "consents",
+   "consented"
+  ]
+ },
+ {
+  "lemma": "massive",
+  "pos": "adjective",
+  "fa_meanings": [
+   "عظیم",
+   "بسیار بزرگ",
+   "حجیم"
+  ],
+  "en_definition": "Very large, heavy or strong.",
+  "example_en": "A massive tree fell across the road during the storm.",
+  "example_fa": "در طوفان، درختی عظیم وسط جاده افتاد.",
+  "family": [
+   "mass",
+   "massively"
+  ]
+ },
+ {
+  "lemma": "capsule",
+  "pos": "noun",
+  "fa_meanings": [
+   "کپسول",
+   "محفظه"
+  ],
+  "en_definition": "A small, closed container, such as a tube of medicine you swallow or the part of a spacecraft where people sit.",
+  "example_en": "Take one capsule with water after each meal.",
+  "example_fa": "بعد از هر وعده‌ی غذایی یک کپسول را با آب بخورید.",
+  "family": [
+   "capsules"
+  ]
+ },
+ {
+  "lemma": "preserve",
+  "pos": "verb",
+  "fa_meanings": [
+   "حفظ کردن",
+   "نگه داشتن",
+   "کنسرو کردن"
+  ],
+  "en_definition": "To keep something safe or in its original state; also to keep food from going bad.",
+  "example_en": "We must preserve the old buildings in our city.",
+  "example_fa": "باید ساختمان‌های قدیمی شهرمان را حفظ کنیم.",
+  "family": [
+   "preservation",
+   "preservative"
+  ]
+ },
+ {
+  "lemma": "denounce",
+  "pos": "verb",
+  "fa_meanings": [
+   "محکوم کردن",
+   "تقبیح کردن",
+   "علناً انتقاد کردن"
+  ],
+  "en_definition": "To say publicly that someone or something is bad or wrong.",
+  "example_en": "Many people denounced the company for polluting the river.",
+  "example_fa": "بسیاری از مردم شرکت را به‌خاطر آلوده کردن رودخانه محکوم کردند.",
+  "family": [
+   "denunciation"
+  ]
+ },
+ {
+  "lemma": "unique",
+  "pos": "adjective",
+  "fa_meanings": [
+   "منحصربه‌فرد",
+   "بی‌همتا",
+   "یگانه"
+  ],
+  "en_definition": "Being the only one of its kind; very special.",
+  "example_en": "Every person's fingerprints are unique.",
+  "example_fa": "اثر انگشت هر کسی منحصربه‌فرد است.",
+  "family": [
+   "uniquely",
+   "uniqueness"
+  ]
+ },
+ {
+  "lemma": "torrent",
+  "pos": "noun",
+  "fa_meanings": [
+   "سیلاب",
+   "سیل",
+   "جریان شدید"
+  ],
+  "en_definition": "A large amount of water moving very fast; also a lot of something coming at once.",
+  "example_en": "After the storm, a torrent of water ran down the street.",
+  "example_fa": "بعد از طوفان، سیلابی از آب در خیابان راه افتاد.",
+  "family": [
+   "torrential"
+  ]
+ },
+ {
+  "lemma": "resent",
+  "pos": "verb",
+  "fa_meanings": [
+   "رنجیدن از",
+   "دلخور بودن از",
+   "کینه به دل گرفتن"
+  ],
+  "en_definition": "To feel angry or upset about something that you think is unfair.",
+  "example_en": "He resented being treated like a child.",
+  "example_fa": "از اینکه با او مثل بچه‌ها رفتار می‌کردند دلخور بود.",
+  "family": [
+   "resentment",
+   "resentful"
+  ]
+ },
+ {
+  "lemma": "molest",
+  "pos": "verb",
+  "fa_meanings": [
+   "آزار رساندن",
+   "اذیت کردن",
+   "آزار جنسی دادن"
+  ],
+  "en_definition": "To attack or bother someone; today it usually means to attack someone sexually.",
+  "example_en": "A man was arrested for molesting passengers on the metro.",
+  "example_fa": "مردی به جرم آزار و اذیت مسافران مترو دستگیر شد.",
+  "family": [
+   "molestation"
+  ]
+ },
+ {
+  "lemma": "gloomy",
+  "pos": "adjective",
+  "fa_meanings": [
+   "افسرده",
+   "دلگیر",
+   "تاریک و ابری"
+  ],
+  "en_definition": "Sad and without hope; also dark, like a cloudy day.",
+  "example_en": "He looked gloomy after hearing his exam results.",
+  "example_fa": "بعد از شنیدن نتیجه‌ی امتحانش، دمغ و افسرده به نظر می‌رسید.",
+  "family": [
+   "gloom",
+   "gloomily"
+  ]
+ },
+ {
+  "lemma": "unforeseen",
+  "pos": "adjective",
+  "fa_meanings": [
+   "پیش‌بینی‌نشده",
+   "غیرمنتظره",
+   "غیرمترقبه"
+  ],
+  "en_definition": "Not expected; not known about before it happens.",
+  "example_en": "Because of unforeseen problems, the flight was delayed for three hours.",
+  "example_fa": "به‌خاطر مشکلات پیش‌بینی‌نشده، پرواز سه ساعت تأخیر داشت.",
+  "family": [
+   "foresee",
+   "foreseeable"
+  ]
+ }
+]

@@ -1,0 +1,185 @@
+[
+ {
+  "lemma": "expand",
+  "pos": "verb",
+  "fa_meanings": [
+   "گسترش دادن",
+   "بزرگ شدن",
+   "منبسط شدن"
+  ],
+  "en_definition": "To become bigger, or to make something bigger.",
+  "example_en": "The bakery plans to expand and open a second shop.",
+  "example_fa": "نانوایی قصد دارد کارش را گسترش دهد و مغازه‌ی دومی باز کند.",
+  "family": [
+   "expansion"
+  ]
+ },
+ {
+  "lemma": "alter",
+  "pos": "verb",
+  "fa_meanings": [
+   "تغییر دادن",
+   "عوض کردن",
+   "اندازه کردن لباس"
+  ],
+  "en_definition": "To change something, often a little; also to make clothes fit better.",
+  "example_en": "The tailor altered my jacket so it fits perfectly.",
+  "example_fa": "خیاط کتم را اندازه کرد و حالا کاملاً اندازه‌ام است.",
+  "family": [
+   "alteration"
+  ]
+ },
+ {
+  "lemma": "mature",
+  "pos": "adjective",
+  "fa_meanings": [
+   "پخته",
+   "بالغ",
+   "رسیده"
+  ],
+  "en_definition": "Fully grown; also thinking and behaving like a sensible adult.",
+  "example_en": "She is very mature for a fourteen-year-old.",
+  "example_fa": "برای یک دختر چهارده‌ساله خیلی پخته است.",
+  "family": [
+   "maturity",
+   "immature"
+  ]
+ },
+ {
+  "lemma": "sacred",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مقدس",
+   "محترم",
+   "حرمت‌دار"
+  ],
+  "en_definition": "Holy and connected with religion; also very important and respected.",
+  "example_en": "For my grandmother, Friday lunch with the family is sacred.",
+  "example_fa": "برای مادربزرگم ناهار جمعه با خانواده مقدس است.",
+  "family": [
+   "sacredness"
+  ]
+ },
+ {
+  "lemma": "revise",
+  "pos": "verb",
+  "fa_meanings": [
+   "بازبینی کردن",
+   "اصلاح کردن",
+   "مرور کردن"
+  ],
+  "en_definition": "To change and improve something you have written or planned; also to study again for a test.",
+  "example_en": "I revised my essay three times before I sent it.",
+  "example_fa": "مقاله‌ام را قبل از فرستادن سه بار بازبینی کردم.",
+  "family": [
+   "revision"
+  ]
+ },
+ {
+  "lemma": "pledge",
+  "pos": "noun",
+  "fa_meanings": [
+   "تعهد",
+   "قول",
+   "گرو"
+  ],
+  "en_definition": "A serious promise; also something you give as a guarantee.",
+  "example_en": "The mayor made a pledge to plant a thousand trees.",
+  "example_fa": "شهردار قول داد هزار درخت بکارد.",
+  "family": [
+   "pledged"
+  ]
+ },
+ {
+  "lemma": "casual",
+  "pos": "adjective",
+  "fa_meanings": [
+   "غیررسمی",
+   "معمولی",
+   "سرسری"
+  ],
+  "en_definition": "Relaxed and not formal; also not planned or not serious.",
+  "example_en": "You can wear casual clothes to the party.",
+  "example_fa": "می‌توانید با لباس غیررسمی به مهمانی بیایید.",
+  "family": [
+   "casually"
+  ]
+ },
+ {
+  "lemma": "pursue",
+  "pos": "verb",
+  "fa_meanings": [
+   "دنبال کردن",
+   "تعقیب کردن",
+   "پیگیری کردن"
+  ],
+  "en_definition": "To follow someone to catch them; also to try to get or do something over a long time.",
+  "example_en": "After school, she wants to pursue a career in medicine.",
+  "example_fa": "بعد از مدرسه، می‌خواهد دنبال حرفه‌ی پزشکی برود.",
+  "family": [
+   "pursuit"
+  ]
+ },
+ {
+  "lemma": "unanimous",
+  "pos": "adjective",
+  "fa_meanings": [
+   "به اتفاق آرا",
+   "هم‌رأی",
+   "یکصدا"
+  ],
+  "en_definition": "Agreed by everyone in a group.",
+  "example_en": "The decision to go to the beach was unanimous.",
+  "example_fa": "تصمیم رفتن به ساحل به اتفاق آرا گرفته شد.",
+  "family": [
+   "unanimously"
+  ]
+ },
+ {
+  "lemma": "fortunate",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خوش‌شانس",
+   "خوشبخت"
+  ],
+  "en_definition": "Lucky.",
+  "example_en": "We were fortunate to find a parking space right outside.",
+  "example_fa": "خوش‌شانس بودیم که درست جلوی در جای پارک پیدا کردیم.",
+  "family": [
+   "fortune",
+   "fortunately",
+   "unfortunate"
+  ]
+ },
+ {
+  "lemma": "pioneer",
+  "pos": "noun",
+  "fa_meanings": [
+   "پیشگام",
+   "پیشرو",
+   "پیشگام بودن"
+  ],
+  "en_definition": "One of the first people to do something new.",
+  "example_en": "She was a pioneer in teaching computer skills to older people.",
+  "example_fa": "او در آموزش مهارت‌های کامپیوتر به سالمندان پیشگام بود.",
+  "family": [
+   "pioneering"
+  ]
+ },
+ {
+  "lemma": "innovative",
+  "pos": "adjective",
+  "fa_meanings": [
+   "نوآورانه",
+   "خلاق",
+   "نوآور"
+  ],
+  "en_definition": "Using new ideas or methods.",
+  "example_en": "The company has an innovative idea for recycling plastic bottles.",
+  "example_fa": "این شرکت ایده‌ای نوآورانه برای بازیافت بطری‌های پلاستیکی دارد.",
+  "family": [
+   "innovation",
+   "innovate"
+  ]
+ }
+]

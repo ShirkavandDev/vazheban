@@ -1,0 +1,179 @@
+[
+ {
+  "lemma": "candidate",
+  "pos": "noun",
+  "fa_meanings": [
+   "نامزد",
+   "متقاضی",
+   "داوطلب"
+  ],
+  "en_definition": "A person who is trying to get a job or be elected; also a person taking an exam.",
+  "example_en": "There are three candidates for the job.",
+  "example_fa": "برای این شغل سه متقاضی هست.",
+  "family": [
+   "candidacy"
+  ]
+ },
+ {
+  "lemma": "precede",
+  "pos": "verb",
+  "fa_meanings": [
+   "مقدم بودن بر",
+   "پیش از چیزی آمدن",
+   "جلوتر آمدن"
+  ],
+  "en_definition": "To come or happen before something else.",
+  "example_en": "A short film preceded the main movie.",
+  "example_fa": "قبل از فیلم اصلی یک فیلم کوتاه پخش شد.",
+  "family": [
+   "preceding",
+   "precedent"
+  ]
+ },
+ {
+  "lemma": "adolescent",
+  "pos": "noun",
+  "fa_meanings": [
+   "نوجوان"
+  ],
+  "en_definition": "A young person who is developing from a child into an adult.",
+  "example_en": "Adolescents need more sleep than adults.",
+  "example_fa": "نوجوانان به خواب بیشتری از بزرگسالان نیاز دارند.",
+  "family": [
+   "adolescence"
+  ]
+ },
+ {
+  "lemma": "coeducational",
+  "pos": "adjective",
+  "fa_meanings": [
+   "مختلط"
+  ],
+  "en_definition": "(Of a school) for boys and girls together.",
+  "example_en": "My cousin goes to a coeducational school in Canada.",
+  "example_fa": "دخترخاله‌ام در کانادا به یک مدرسه‌ی مختلط می‌رود.",
+  "family": [
+   "coeducation"
+  ]
+ },
+ {
+  "lemma": "radical",
+  "pos": "adjective",
+  "fa_meanings": [
+   "بنیادی",
+   "اساسی",
+   "افراطی"
+  ],
+  "en_definition": "Very big and basic, as in a radical change; also having extreme political ideas.",
+  "example_en": "The new manager made radical changes to the company.",
+  "example_fa": "مدیر جدید تغییرات بنیادی در شرکت ایجاد کرد.",
+  "family": [
+   "radically"
+  ]
+ },
+ {
+  "lemma": "spontaneous",
+  "pos": "adjective",
+  "fa_meanings": [
+   "خودجوش",
+   "بی‌برنامه",
+   "خودبه‌خود"
+  ],
+  "en_definition": "Happening suddenly and naturally, without planning.",
+  "example_en": "We made a spontaneous decision to drive to the sea.",
+  "example_fa": "یک‌دفعه و بی‌برنامه تصمیم گرفتیم تا دریا رانندگی کنیم.",
+  "family": [
+   "spontaneously"
+  ]
+ },
+ {
+  "lemma": "skim",
+  "pos": "verb",
+  "fa_meanings": [
+   "سرسری خواندن",
+   "کف گرفتن",
+   "از روی سطح رد شدن"
+  ],
+  "en_definition": "To read something quickly to get the main idea; also to remove something from the top of a liquid.",
+  "example_en": "I only skimmed the article; I didn't read it carefully.",
+  "example_fa": "مقاله را فقط سرسری خواندم؛ با دقت نخواندم.",
+  "family": [
+   "skimmed"
+  ]
+ },
+ {
+  "lemma": "vaccinate",
+  "pos": "verb",
+  "fa_meanings": [
+   "واکسن زدن",
+   "واکسینه کردن"
+  ],
+  "en_definition": "To give someone a vaccine to protect them from a disease.",
+  "example_en": "All children should be vaccinated against measles.",
+  "example_fa": "همه‌ی بچه‌ها باید علیه سرخک واکسن بزنند.",
+  "family": [
+   "vaccine",
+   "vaccination"
+  ]
+ },
+ {
+  "lemma": "untidy",
+  "pos": "adjective",
+  "fa_meanings": [
+   "نامرتب",
+   "به‌هم‌ریخته",
+   "شلخته"
+  ],
+  "en_definition": "Not neat; messy.",
+  "example_en": "My brother's room is always untidy.",
+  "example_fa": "اتاق برادرم همیشه به‌هم‌ریخته است.",
+  "family": [
+   "tidy"
+  ]
+ },
+ {
+  "lemma": "utensil",
+  "pos": "noun",
+  "fa_meanings": [
+   "وسیله‌ی آشپزخانه",
+   "ظرف",
+   "ابزار"
+  ],
+  "en_definition": "A tool or container used in the kitchen.",
+  "example_en": "Wash all the kitchen utensils before you go to bed.",
+  "example_fa": "قبل از خواب همه‌ی ظرف‌ها و وسایل آشپزخانه را بشور.",
+  "family": [
+   "utensils"
+  ]
+ },
+ {
+  "lemma": "sensitive",
+  "pos": "adjective",
+  "fa_meanings": [
+   "حساس",
+   "زودرنج",
+   "محرمانه"
+  ],
+  "en_definition": "Easily hurt or affected; also needing to be handled carefully, like sensitive information.",
+  "example_en": "My skin is sensitive to the sun.",
+  "example_fa": "پوستم به آفتاب حساس است.",
+  "family": [
+   "sensitivity",
+   "insensitive"
+  ]
+ },
+ {
+  "lemma": "temperate",
+  "pos": "adjective",
+  "fa_meanings": [
+   "معتدل",
+   "میانه‌رو"
+  ],
+  "en_definition": "(Of weather) never very hot or very cold; also calm and controlled.",
+  "example_en": "The north of Iran has a temperate climate.",
+  "example_fa": "شمال ایران آب‌وهوای معتدلی دارد.",
+  "family": [
+   "temperance"
+  ]
+ }
+]
