@@ -108,7 +108,7 @@ function Intro({ onStart, pending, error }: { onStart: () => void; pending: bool
     <section className="flex flex-col gap-6 py-4">
       <div>
         <p className="text-ink-muted">حدود {formatNumber(4)} دقیقه</p>
-        <h1 className="text-h2 font-bold">آزمون تعیین سطح</h1>
+        <h1 className="text-h2 font-semibold">آزمون تعیین سطح</h1>
         <p className="mt-2 max-w-[60ch]">
           تخمین می‌زنیم چند واژه‌ی انگلیسی را می‌شناسید تا واژه‌هایی را که از قبل بلدید دوباره به
           شما درس ندهیم.
@@ -127,7 +127,7 @@ function Intro({ onStart, pending, error }: { onStart: () => void; pending: bool
       </ol>
 
       <p className="rounded-card border border-saffron/50 bg-saffron/10 px-4 py-3">
-        <strong className="font-bold">صادق باشید:</strong> بعضی از واژه‌ها ساختگی‌اند و در
+        <strong className="font-semibold">صادق باشید:</strong> بعضی از واژه‌ها ساختگی‌اند و در
         انگلیسی وجود ندارند. اگر به آن‌ها «می‌شناسم» بگویید، تخمین کم‌اطمینان می‌شود.
       </p>
 
@@ -155,12 +155,12 @@ function Step({ n, title, children }: { n: number; title: string; children: Reac
     <li className="flex gap-4">
       <span
         aria-hidden="true"
-        className="flex size-9 shrink-0 items-center justify-center rounded-full border border-line bg-surface font-bold text-tile"
+        className="flex size-9 shrink-0 items-center justify-center rounded-full border border-line bg-surface font-semibold text-tile"
       >
         {formatNumber(n)}
       </span>
       <div>
-        <h2 className="font-bold">
+        <h2 className="font-semibold">
           <span className="sr-only">مرحله‌ی {formatNumber(n)}: </span>
           {title}
         </h2>

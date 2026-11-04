@@ -31,6 +31,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S6 | ✅ | Study: onboarding, /study session (flip, ratings, re-queue, summary), YouGlish tab; 12 e2e, 51 backend tests |
 | S7 | ✅ | Memory Field /memory (D3 + SVG, slider, Ebbinghaus, weakest list, card drawer), «حافظه‌ی من» sawtooth tab, demo seed; 16 e2e, 18 unit, 54 backend |
 | S8 | ✅ | Landing `/`, /dashboard (due CTA, counts, vocab trend, Jalali heatmap, bank progress), /settings; 22 e2e, 22 unit, 56 backend |
+| S9 | ✅ | Polish: unslop pass, a11y/responsive audit (axe clean at 360–1280), PWA manifest + icons, smoke e2e, Lighthouse mobile ≥ 90; 24 e2e, 22 unit |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -133,8 +134,19 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   left → right like S7's charts. Details: docs/notes/S8.md.
 - Dashboard hides the placement button after an exam («آزمون دوباره» link instead): S7 TODO done.
 
+### S9 notes
+- Unslop (polish mode): headings 600/500 instead of 700, English headwords Gentium 400 (700
+  files deleted), quieter rating bar (only «خوب» filled), muted Memory Field curves, saffron dot
+  = "repeat" marker. Tab «در فیلم‌ها و گفتار واقعی» → «در فیلم‌ها» (clipped at 390 px).
+- Audit (axe WCAG 2.2 AA + tap targets + overflow + focus rings, 9 pages × 360/390/768/1280 ×
+  light/dark) is clean. Fixed: unnamed progressbars, 4.0:1 interval text, 42 px logo link.
+- Lighthouse mobile (simulated): Accessibility 100 everywhere, Performance 90–96;
+  /dashboard is the tight one (90–91). Details and the three perf changes: docs/notes/S9.md.
+- PWA (F15): `app/manifest.ts` + icons, no service worker. `e2e/smoke.spec.ts` covers
+  signup → placement → one card → /memory.
+
 ## Next session
-S9 — Polish pass (PLAN.md Part 5, prompt "S9")
+S10 — Curated 504 layer (PLAN.md Part 5, prompt "S10")
 
 ## Known issues / TODO
 - Memory Field: a card turns "due" on its whole-day due date while its dot height comes from the
@@ -154,6 +166,9 @@ S9 — Polish pass (PLAN.md Part 5, prompt "S9")
 - frontend-design plugin is registered for the old folder name `vazheyab`, so it doesn't load
   here (S4 read its SKILL.md from the plugin cache). Reinstall it with project scope in this
   folder if you want it to load automatically.
+- /dashboard is at Lighthouse Performance 90–91 (simulated mobile); it is the first page to drop
+  below 90 if it grows. Under DevTools throttling /dashboard and /study weren't re-measured after
+  the final fixes.
 - Hidden <Activity> routes keep their form state (e.g. a typed login password stays in the
   hidden /login form after navigating to /signup until the page reloads). Harmless, but S9 could
   reset the auth forms on hide.

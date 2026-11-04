@@ -75,7 +75,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
 
   return (
     <form onSubmit={onSubmit} noValidate className="flex flex-col gap-5">
-      <h1 className="text-h2 font-bold">{text.title}</h1>
+      <h1 className="text-h2 font-semibold">{text.title}</h1>
       {guestResult && (
         <p className="rounded-control border border-tile/40 bg-tile-soft px-4 py-3">
           نتیجه‌ی آزمون تعیین سطح شما پس از {mode === "signup" ? "ساخت حساب" : "ورود"} در حسابتان

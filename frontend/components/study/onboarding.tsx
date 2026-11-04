@@ -54,7 +54,7 @@ export function OnboardingForm() {
   return (
     <form onSubmit={submit} className="flex flex-col gap-8 py-2">
       <div>
-        <h1 ref={heading} tabIndex={-1} className="text-h2 font-bold outline-none">
+        <h1 ref={heading} tabIndex={-1} className="text-h2 font-semibold outline-none">
           از کجا شروع کنیم؟
         </h1>
         <p className="mt-2 max-w-[60ch] text-ink-muted">
@@ -63,7 +63,7 @@ export function OnboardingForm() {
       </div>
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="mb-3 text-lead font-bold">واژه‌های نو از کجا بیایند؟</legend>
+        <legend className="mb-3 text-lead font-semibold">واژه‌های نو از کجا بیایند؟</legend>
 
         <label className={option}>
           <input
@@ -74,7 +74,7 @@ export function OnboardingForm() {
             onChange={() => setBank("auto")}
           />
           <span>
-            <span className="block font-bold">خودکار، از روی آزمون تعیین سطح</span>
+            <span className="block font-semibold">خودکار، از روی آزمون تعیین سطح</span>
             <span className="block text-ink-muted">
               {estimate != null ? (
                 <>
@@ -102,7 +102,7 @@ export function OnboardingForm() {
             onChange={() => setBank("504")}
           />
           <span>
-            <span className="block font-bold">
+            <span className="block font-semibold">
               {b504?.title_fa ?? (
                 <>
                   <bdi>504</bdi> واژه‌ی ضروری
@@ -125,7 +125,7 @@ export function OnboardingForm() {
             onChange={() => setBank("ngsl")}
           />
           <span className="min-w-0 flex-1">
-            <span className="block font-bold">
+            <span className="block font-semibold">
               {ngsl?.title_fa ?? (
                 <>
                   واژه‌های پرکاربرد <bdi>NGSL</bdi>
@@ -170,7 +170,7 @@ export function OnboardingForm() {
       </fieldset>
 
       <fieldset className="flex flex-col gap-3">
-        <legend className="mb-3 text-lead font-bold">روزی چند واژه‌ی نو؟</legend>
+        <legend className="mb-3 text-lead font-semibold">روزی چند واژه‌ی نو؟</legend>
         <div className="grid grid-cols-3 gap-3">
           {GOALS.map(({ value, label }) => (
             <label key={value} className={`${option} flex-col items-center gap-0 text-center`}>
@@ -181,7 +181,7 @@ export function OnboardingForm() {
                 checked={goal === value}
                 onChange={() => setGoal(value)}
               />
-              <span className="text-h3 font-bold">{formatNumber(value)}</span>
+              <span className="text-h3 font-semibold">{formatNumber(value)}</span>
               <span className="text-ink-muted">{label}</span>
             </label>
           ))}

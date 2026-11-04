@@ -49,7 +49,7 @@ export function SettingsForm() {
               checked={me.daily_goal === g.value}
               onChange={() => save({ daily_goal: g.value })}
             />
-            <span className="font-bold">{formatNumber(g.value)}</span>
+            <span className="font-semibold">{formatNumber(g.value)}</span>
             <span className="text-ink-muted">{g.label}</span>
           </label>
         ))}
@@ -75,7 +75,7 @@ export function SettingsForm() {
 
       <section className="flex items-center justify-between gap-4 rounded-card border border-line bg-surface p-5">
         <div>
-          <label htmlFor={autoplayId} className="font-bold">
+          <label htmlFor={autoplayId} className="font-semibold">
             پخش خودکار تلفظ
           </label>
           <p id={`${autoplayId}-hint`} className="text-caption text-ink-muted">
@@ -118,7 +118,7 @@ export function SettingsForm() {
 function Group({ title, hint, children }: { title: string; hint?: string; children: React.ReactNode }) {
   return (
     <fieldset className="flex flex-col gap-3 rounded-card border border-line bg-surface p-5">
-      <legend className="float-start mb-1 font-bold">{title}</legend>
+      <legend className="float-start mb-1 font-semibold">{title}</legend>
       {hint && <p className="clear-both text-caption text-ink-muted">{hint}</p>}
       <div className="clear-both flex flex-wrap gap-2">{children}</div>
     </fieldset>

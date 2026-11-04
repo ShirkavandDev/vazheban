@@ -15,7 +15,7 @@ export default function PlacementPage() {
   return (
     <div className="min-h-dvh">
       <header className="flex h-14 items-center justify-between border-b border-line px-4 md:px-8">
-        <Link href="/" aria-label="واژه‌بان، صفحه‌ی اصلی">
+        <Link href="/" aria-label="واژه‌بان، صفحه‌ی اصلی" className="flex min-h-11 items-center">
           <Logo size={26} />
         </Link>
         <ThemeToggle />

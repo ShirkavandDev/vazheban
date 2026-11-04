@@ -28,7 +28,7 @@ export function PlacementResultView({
   return (
     <section className="flex flex-col gap-8 py-6">
       <div className="flex flex-col gap-1">
-        <h1 ref={heading} tabIndex={-1} className="text-lead font-bold outline-none">
+        <h1 ref={heading} tabIndex={-1} className="text-lead font-semibold outline-none">
           نتیجه‌ی آزمون تعیین سطح
         </h1>
         <p className="text-ink-muted">اندازه‌ی تخمینی واژگان انگلیسی شما</p>
@@ -41,7 +41,7 @@ export function PlacementResultView({
           واژه
         </p>
         <p className="mt-2 flex flex-wrap items-center gap-2">
-          <span className="rounded-full bg-tile-soft px-3 py-0.5 font-bold text-tile">
+          <span className="rounded-full bg-tile-soft px-3 py-0.5 font-semibold text-tile">
             سطح {LEVEL_LABEL[result.level]}
           </span>
           <span className="text-caption text-ink-muted">برچسب سطح تقریبی است.</span>
@@ -121,7 +121,7 @@ function CountUp({ value }: { value: number }) {
 
   return (
     <>
-      <span aria-hidden="true" className="text-[3.5rem] leading-tight font-bold text-tile md:text-[4.5rem]">
+      <span aria-hidden="true" className="text-[3.5rem] leading-tight font-semibold text-tile md:text-[4.5rem]">
         {formatNumber(reduce ? value : shown)}
       </span>
       <span className="sr-only">{formatNumber(value)}</span>
@@ -137,7 +137,7 @@ function BandChart({ bands }: { bands: PlacementResult["bands"] }) {
   return (
     <figure className="flex flex-col gap-3">
       <figcaption>
-        <h2 className="font-bold">چه سهمی از واژه‌های هر گروه را می‌شناسید</h2>
+        <h2 className="font-semibold">چه سهمی از واژه‌های هر گروه را می‌شناسید</h2>
         <p className="text-caption text-ink-muted">
           واژه‌ها به ترتیب رایج‌بودن در انگلیسی گروه‌بندی شده‌اند؛ هزار اول رایج‌ترین‌ها هستند.
         </p>

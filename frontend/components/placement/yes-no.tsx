@@ -10,7 +10,7 @@ import type { PlacementStart } from "@/lib/placement-api";
 import { Kbd, ProgressBar, StageFrame } from "./stage";
 
 const choice =
-  "flex min-h-16 flex-1 items-center justify-center gap-3 rounded-card border-2 bg-surface px-4 text-lead font-bold " +
+  "flex min-h-16 flex-1 items-center justify-center gap-3 rounded-card border-2 bg-surface px-4 text-lead font-semibold " +
   "transition-[background-color,border-color,transform] duration-(--dur-press) ease-standard select-none " +
   "active:scale-[.98] disabled:opacity-50 data-[flash]:scale-[.98]";
 
@@ -143,7 +143,7 @@ export function YesNoStage({
             initial={{ opacity: 0, y: 8 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.16, ease: [0.2, 0, 0, 1] }}
-            className="font-en text-headword font-bold break-words text-ink md:text-headword-lg"
+            className="font-en text-headword break-words text-ink md:text-headword-lg"
           >
             <bdi lang="en">{word.text}</bdi>
           </motion.p>

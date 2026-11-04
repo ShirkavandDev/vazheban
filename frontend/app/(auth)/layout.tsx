@@ -7,7 +7,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
     <div className="min-h-dvh md:grid md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]">
       <aside className="flex flex-col gap-3 border-b border-line px-4 pt-5 pb-4 md:order-last md:justify-center md:gap-8 md:border-s md:border-b-0 md:bg-surface md:px-12 lg:px-16">
         <Logo size={28} />
-        <p className="text-lead font-bold md:text-h1">هر واژه، درست پیش از فراموشی</p>
+        <p className="text-lead font-semibold md:text-h1">هر واژه، درست پیش از فراموشی</p>
         <MemoryCurve
           className="h-auto w-full max-w-xl max-md:max-h-24"
           label="منحنی فراموشی: هر مرور، درست پیش از فراموشی، یادآوری را دوباره بالا می‌برد."

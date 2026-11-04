@@ -76,7 +76,7 @@ export function MemoryPage() {
         <div className="flex min-w-0 flex-col gap-4 rounded-card border border-line bg-surface p-4 md:p-6">
           <div className="flex flex-col gap-1">
             <label htmlFor="mf-days" className="text-caption text-ink-muted">
-              نگاه به آینده، بدون مرور: <span className="font-bold text-ink">{offsetLabel(days)}</span>
+              نگاه به آینده، بدون مرور: <span className="font-medium text-ink">{offsetLabel(days)}</span>
             </label>
             {/* Time runs left → right on the chart, so the slider does too. */}
             <input
@@ -99,7 +99,7 @@ export function MemoryPage() {
                     type="button"
                     onClick={() => setDays(d)}
                     aria-pressed={days === d}
-                    className="min-h-11 rounded-full border whitespace-nowrap border-line px-3 text-caption text-ink-muted transition-colors duration-(--dur-press) hover:border-tile aria-pressed:border-tile aria-pressed:bg-tile-soft aria-pressed:text-ink"
+                    className="min-h-11 rounded-control border whitespace-nowrap border-line px-3 text-caption text-ink-muted transition-colors duration-(--dur-press) hover:border-tile aria-pressed:border-tile aria-pressed:bg-tile-soft aria-pressed:text-ink"
                   >
                     {offsetLabel(d)}
                   </button>
@@ -168,7 +168,7 @@ function Shell({ children }: { children: React.ReactNode }) {
   return (
     <section className="flex flex-col gap-6">
       <header className="flex flex-col gap-1">
-        <h1 className="text-h2 font-bold">میدان حافظه</h1>
+        <h1 className="text-h2 font-semibold">میدان حافظه</h1>
         <p className="max-w-[65ch] text-ink-muted">
           هر نقطه یک واژه است، روی منحنی فراموشی خودش. هرچه پایین‌تر، به مرور نزدیک‌تر.
         </p>
@@ -183,7 +183,7 @@ function WeakestList({ points, onSelect }: { points: FieldPoint[]; onSelect: (p:
   const sorted = useMemo(() => weakestFirst(points), [points]);
   return (
     <aside className="flex flex-col gap-3 rounded-card border border-line bg-surface p-4 md:p-5">
-      <h2 className="text-lead font-bold">ضعیف‌ترین‌ها اول</h2>
+      <h2 className="text-lead font-medium">ضعیف‌ترین‌ها اول</h2>
       <ol className="grid md:grid-cols-2 md:gap-x-6">
         {sorted.slice(0, limit).map((p) => (
           <li key={p.card_id}>
@@ -200,8 +200,8 @@ function WeakestList({ points, onSelect }: { points: FieldPoint[]; onSelect: (p:
               <bdi lang="en" className="min-w-0 flex-1 truncate font-en text-body text-ink">
                 {p.lemma}
               </bdi>
-              <span className="text-caption text-ink-muted">{STATE_LABEL[p.state]}</span>
-              <span className="w-10 text-end text-caption font-bold tabular-nums">{formatPercent(p.retrievability)}</span>
+              <span className="w-24 shrink-0 text-caption text-ink-muted">{STATE_LABEL[p.state]}</span>
+              <span className="w-10 shrink-0 text-end text-caption font-medium tabular-nums">{formatPercent(p.retrievability)}</span>
             </button>
           </li>
         ))}

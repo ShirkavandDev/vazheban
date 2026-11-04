@@ -26,7 +26,7 @@ export function SessionSummary({ tally, onRestart }: { tally: Tally; onRestart: 
   return (
     <section className="flex flex-col gap-6 py-4">
       <div>
-        <h1 ref={heading} tabIndex={-1} className="text-h2 font-bold outline-none">
+        <h1 ref={heading} tabIndex={-1} className="text-h2 font-semibold outline-none">
           مرور امروز تمام شد
         </h1>
         <p className="mt-2 max-w-[60ch] text-ink-muted">
@@ -76,7 +76,7 @@ function Stat({ label, value }: { label: string; value: number }) {
   return (
     <div className="rounded-card border border-line bg-surface px-4 py-3">
       <dt className="text-caption text-ink-muted">{label}</dt>
-      <dd className="text-h3 font-bold">{formatNumber(value)}</dd>
+      <dd className="text-h3 font-semibold">{formatNumber(value)}</dd>
     </div>
   );
 }

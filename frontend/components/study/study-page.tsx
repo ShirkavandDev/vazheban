@@ -17,7 +17,8 @@ import { StudySession } from "./session";
 export function StudyPage() {
   const me = useMe();
   const onboarded = me.data?.onboarded === true;
-  const queue = useQueue(onboarded);
+  // Fetch the queue alongside /me, not after it (LCP); onboarding invalidates it anyway.
+  const queue = useQueue(me.data?.onboarded !== false);
 
   if (me.data && !onboarded) return <OnboardingForm />;
 
@@ -35,7 +36,7 @@ export function StudyPage() {
   if (!queue.data) {
     return (
       <div className="flex flex-col gap-4">
-        <h1 className="text-lead font-bold">مرور</h1>
+        <h1 className="text-lead font-medium">مرور</h1>
         <WordCardSkeleton />
       </div>
     );
@@ -46,7 +47,7 @@ export function StudyPage() {
     const goalMet = data.new_today >= data.daily_goal;
     return (
       <section className="flex flex-col gap-4 py-4">
-        <h1 className="text-h2 font-bold">برای امروز کارتی نمانده</h1>
+        <h1 className="text-h2 font-semibold">برای امروز کارتی نمانده</h1>
         <p className="max-w-[60ch] text-ink-muted">
           {goalMet
             ? `هدف امروز را انجام دادید: ${formatNumber(data.new_today)} واژه‌ی نو. کارت‌های مرور وقتی برمی‌گردند که وقتش باشد.`

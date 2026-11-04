@@ -81,7 +81,7 @@ export function FieldChart({ points, curve, at, offset, ebbinghaus, selectedId, 
 
   // All decay curves in one path; they only change with the data or the size.
   const curves = useMemo(() => points.map(curvePath).join(""), [points, curvePath]);
-  const curveOpacity = Math.min(0.22, 3 / Math.sqrt(Math.max(points.length, 1)));
+  const curveOpacity = Math.min(0.2, 2 / Math.sqrt(Math.max(points.length, 1)));
 
   const ebbPath = useMemo(
     () => line<(typeof EBBINGHAUS)[number]>((d) => x(d.days), (d) => y(d.r)).curve(curveMonotoneX)(EBBINGHAUS) ?? "",
@@ -198,7 +198,7 @@ export function FieldChart({ points, curve, at, offset, ebbinghaus, selectedId, 
           ))}
         </g>
 
-        <path d={curves} fill="none" stroke="var(--ink)" strokeOpacity={curveOpacity} />
+        <path d={curves} fill="none" stroke="var(--ink-muted)" strokeOpacity={curveOpacity} />
         {focus >= 0 && (
           <path d={curvePath(points[focus])} fill="none" stroke={`var(--mf-${current[focus].state})`} strokeWidth={2} />
         )}
@@ -267,7 +267,7 @@ function Tooltip({ point, x, y, width }: { point: FieldPoint; x: number; y: numb
       style={{ transform: `translate(${flip ? x - 12 : x + 12}px, ${y - 12}px) translate(${flip ? "-100%" : "0"}, -100%)` }}
     >
       <div dir="rtl" className="flex flex-col whitespace-nowrap">
-        <bdi lang="en" className="font-en text-body font-bold text-ink">
+        <bdi lang="en" className="font-en text-body text-ink">
           {point.lemma}
         </bdi>
         <span className="text-ink-muted">

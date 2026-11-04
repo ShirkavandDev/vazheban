@@ -115,7 +115,7 @@ export function MultipleChoiceStage({
         initial={{ opacity: 0, y: 8 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.16, ease: [0.2, 0, 0, 1] }}
-        className="text-center font-en text-headword font-bold break-words text-ink md:text-headword-lg"
+        className="text-center font-en text-headword break-words text-ink md:text-headword-lg"
       >
         <bdi lang="en">{question.lemma}</bdi>
       </motion.p>

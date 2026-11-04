@@ -55,7 +55,9 @@ function Front({ word, repeat }: { word: Word; repeat: boolean }) {
   return (
     <article className={`${card} flex min-h-64 flex-col md:min-h-72`} aria-label={`کارت ${word.lemma}، رو`}>
       {repeat && (
-        <p className="mb-3 self-start rounded-full bg-saffron/15 px-3 text-caption text-saffron-ink">
+        <p className="mb-3 flex items-center gap-2 self-start text-caption text-saffron-ink">
+          {/* The saffron dot marks "just before forgetting", as on the landing curve. */}
+          <span aria-hidden="true" className="size-2 rounded-full bg-saffron" />
           دوباره، در همین جلسه
         </p>
       )}
@@ -88,7 +90,7 @@ export type CardTab = "word" | "memory" | "movies";
 const TABS: { id: CardTab; label: string }[] = [
   { id: "word", label: "معنی و کاربرد" },
   { id: "memory", label: "حافظه‌ی من" },
-  { id: "movies", label: "در فیلم‌ها و گفتار واقعی" },
+  { id: "movies", label: "در فیلم‌ها" },
 ];
 
 /** The back face with its tabs; also used by the Memory Field's card drawer. */
@@ -166,7 +168,7 @@ function Details({ word }: { word: Word }) {
       {meanings.length > 0 && (
         <ol className="flex flex-col gap-1">
           {meanings.map((meaning, i) => (
-            <li key={meaning} className={i === 0 ? "text-lead font-bold" : "text-ink-muted"}>
+            <li key={meaning} className={i === 0 ? "text-lead font-medium" : "text-ink-muted"}>
               {meaning}
             </li>
           ))}
@@ -193,7 +195,7 @@ function Details({ word }: { word: Word }) {
           <h3 className="text-caption text-ink-muted">هم‌خانواده‌ها و شکل‌ها</h3>
           <ul className="mt-2 flex flex-wrap gap-2">
             {word.family.map((form) => (
-              <li key={form} lang="en" dir="ltr" className="rounded-full border border-line px-3 font-en text-ink">
+              <li key={form} lang="en" dir="ltr" className="rounded-control border border-line px-3 font-en text-ink">
                 {form}
               </li>
             ))}
@@ -209,7 +211,7 @@ function Headline({ word, size }: { word: Word; size: "lg" | "md" }) {
     <div className="flex items-start justify-between gap-4">
       <div className="min-w-0">
         <h2
-          className={`font-en font-bold break-words text-ink ${
+          className={`font-en break-words text-ink ${
             size === "lg" ? "text-headword md:text-headword-lg" : "text-h2"
           }`}
         >

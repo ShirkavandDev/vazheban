@@ -19,21 +19,17 @@ const vazirLatin = localFont({
   variable: "--font-vazir-la",
   display: "swap",
 });
+// Regular only (S9): headwords are 400. Preloaded because the study card's headword is the LCP.
 const gentium = localFont({
-  src: [
-    { path: "./fonts/gentium-book-plus-latin-400-normal.woff2", weight: "400" },
-    { path: "./fonts/gentium-book-plus-latin-700-normal.woff2", weight: "700" },
-  ],
+  src: "./fonts/gentium-book-plus-latin-400-normal.woff2",
+  weight: "400",
   variable: "--font-gentium",
   display: "swap",
-  preload: false,
   adjustFontFallback: "Times New Roman",
 });
 const gentiumExt = localFont({
-  src: [
-    { path: "./fonts/gentium-book-plus-latin-ext-400-normal.woff2", weight: "400" },
-    { path: "./fonts/gentium-book-plus-latin-ext-700-normal.woff2", weight: "700" },
-  ],
+  src: "./fonts/gentium-book-plus-latin-ext-400-normal.woff2",
+  weight: "400",
   variable: "--font-gentium-ext",
   display: "swap",
   preload: false,

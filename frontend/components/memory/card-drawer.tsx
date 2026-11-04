@@ -78,7 +78,7 @@ function Stat({ label, value }: { label: string; value: string }) {
   return (
     <div className="flex flex-col">
       <dt className="text-caption text-ink-muted">{label}</dt>
-      <dd className="font-bold">{value}</dd>
+      <dd className="font-semibold">{value}</dd>
     </div>
   );
 }

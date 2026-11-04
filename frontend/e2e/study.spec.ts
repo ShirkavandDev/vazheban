@@ -42,7 +42,7 @@ test("onboarding, then a full study session with an in-session repeat", async ({
   await expect(page.getByRole("button", { name: /^خوب، مرور بعدی:/ })).toBeVisible();
   await page.getByRole("tab", { name: "حافظه‌ی من" }).click();
   await expect(page.getByText(/این واژه تازه است/)).toBeVisible(); // no card yet: no history
-  await page.getByRole("tab", { name: "در فیلم‌ها و گفتار واقعی" }).click();
+  await page.getByRole("tab", { name: "در فیلم‌ها" }).click();
   await expect(page.getByText(/ویدیوهای YouGlish باز نشد/)).toBeVisible({ timeout: 15_000 });
   await expect(page.getByRole("link", { name: /PlayPhrase/ })).toHaveAttribute(
     "href",
@@ -102,7 +102,7 @@ test("rating a card with the YouGlish widget open goes to the next card", async 
 
   await page.goto("/study");
   await page.getByRole("button", { name: "نمایش پاسخ" }).click();
-  await page.getByRole("tab", { name: "در فیلم‌ها و گفتار واقعی" }).click();
+  await page.getByRole("tab", { name: "در فیلم‌ها" }).click();
   await expect(page.getByText("fake clip: abandon")).toBeVisible();
   await expect(page.getByRole("link", { name: "Powered by YouGlish" })).toBeVisible();
 

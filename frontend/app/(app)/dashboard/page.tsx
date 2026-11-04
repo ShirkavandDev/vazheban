@@ -2,6 +2,7 @@
 
 import { useQuery } from "@tanstack/react-query";
 import Link from "next/link";
+import { useDeferredValue } from "react";
 
 import { buttonClass } from "@/components/button";
 import { BankProgress } from "@/components/dashboard/bank-progress";
@@ -26,6 +27,9 @@ export default function DashboardPage() {
     staleTime: Infinity,
   });
   const o = overview.data;
+  // The heatmap and bank breakdown render in a second pass, so the top of the page (and its
+  // LCP) paints first instead of waiting for one long render of everything (S9, Lighthouse).
+  const later = useDeferredValue(o, undefined);
 
   return (
     <section className="flex flex-col gap-6">
@@ -34,7 +38,7 @@ export default function DashboardPage() {
         <p className="min-h-[1.9em] text-ink-muted">
           {me && formatJalali(new Date(), { weekday: "long", day: "numeric", month: "long" })}
         </p>
-        <h1 className="text-h2 font-bold">
+        <h1 className="text-h2 font-semibold">
           {me ? (
             <>
               سلام، <bdi>{me.username}</bdi>
@@ -77,7 +81,7 @@ export default function DashboardPage() {
 
           <section className={panel} aria-labelledby="vocab-heading">
             <div className="mb-3 flex flex-wrap items-baseline justify-between gap-x-3">
-              <h2 id="vocab-heading" className="text-lead font-bold">
+              <h2 id="vocab-heading" className="text-lead font-semibold">
                 اندازه‌ی واژگان
               </h2>
               {o.estimate_history.length > 0 && (
@@ -105,17 +109,17 @@ export default function DashboardPage() {
           </section>
 
           <section className={panel} aria-labelledby="streak-heading">
-            <h2 id="streak-heading" className="text-lead font-bold">
+            <h2 id="streak-heading" className="text-lead font-semibold">
               روزهای مرور
             </h2>
-            <StreakHeatmap activity={o.activity} streak={o.streak_days} />
+            {later ? <StreakHeatmap activity={later.activity} streak={later.streak_days} /> : <div className="h-40" />}
           </section>
 
           <section className={panel} aria-labelledby="banks-heading">
-            <h2 id="banks-heading" className="mb-4 text-lead font-bold">
+            <h2 id="banks-heading" className="mb-4 text-lead font-semibold">
               پیشرفت در بانک‌ها
             </h2>
-            <BankProgress banks={o.banks} />
+            {later ? <BankProgress banks={later.banks} /> : <div className="h-40" />}
           </section>
         </>
       )}
@@ -128,12 +132,12 @@ function Today({ overview: o, onboarded }: { overview: Schemas["OverviewOut"]; o
   const done = onboarded && o.due_today === 0 && newLeft === 0;
   return (
     <section className={`${panel} flex flex-col gap-4`} aria-labelledby="today-heading">
-      <h2 id="today-heading" className="text-lead font-bold">
+      <h2 id="today-heading" className="text-lead font-semibold">
         برنامه‌ی امروز
       </h2>
       {onboarded ? (
         <p className="flex flex-wrap items-baseline gap-x-2">
-          <span className="text-h1 leading-none font-bold">{formatNumber(o.due_today)}</span>
+          <span className="text-h1 leading-none font-semibold">{formatNumber(o.due_today)}</span>
           <span className="text-ink-muted">
             کارت سررسیده
             {newLeft > 0 && `، و ${formatNumber(newLeft)} واژه‌ی نو`}
@@ -161,7 +165,7 @@ function Stat({ label, value, hint }: { label: string; value: number; hint?: str
   return (
     <div className="rounded-card border border-line bg-surface px-4 py-3" title={hint}>
       <dt className="text-caption text-ink-muted">{label}</dt>
-      <dd className="text-h3 font-bold">{formatNumber(value)}</dd>
+      <dd className="text-h3 font-semibold">{formatNumber(value)}</dd>
     </div>
   );
 }

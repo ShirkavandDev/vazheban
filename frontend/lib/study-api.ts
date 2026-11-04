@@ -61,8 +61,10 @@ export function useSaveOnboarding() {
     mutationFn: (choice: Onboarding) =>
       unwrap(api.PATCH("/me", { body: { ...choice, onboarded: true } })),
     onSuccess: (user) => {
+      // Reset, not invalidate: a queue fetched before onboarding (StudyPage starts it alongside
+      // /me) must not be shown while the new one loads.
+      void queryClient.resetQueries({ queryKey: queueKey });
       queryClient.setQueryData(meKey, user);
-      void queryClient.invalidateQueries({ queryKey: queueKey });
     },
   });
 }

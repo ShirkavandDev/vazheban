@@ -2,7 +2,7 @@
 
 import { motion } from "motion/react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect } from "react";
 
 import { useLogout, useMe } from "@/lib/auth";
@@ -50,6 +50,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
   const onSettings = isActive(pathname, "/settings");
   const settingsLink = (
     <Link
+      prefetch={false}
       href="/settings"
       aria-label="تنظیمات"
       title="تنظیمات"
@@ -69,7 +70,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="بخش‌های اصلی"
         className="fixed inset-y-0 start-0 z-20 hidden w-(--rail-width) flex-col items-center border-e border-line bg-paper py-5 md:flex"
       >
-        <Link href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز" className="mb-8 rounded-full p-2">
+        <Link prefetch={false} href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز" className="mb-8 rounded-full p-2">
           <LogoMark size={32} />
         </Link>
         <ul className="flex flex-col gap-2">
@@ -86,7 +87,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       {/* Phone header */}
       <header className="sticky top-0 z-20 flex h-14 items-center justify-between border-b border-line bg-paper/95 px-4 backdrop-blur md:hidden">
-        <Link href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز">
+        <Link prefetch={false} href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز" className="flex min-h-11 items-center">
           <Logo size={26} />
         </Link>
         <div className="flex items-center">
@@ -122,9 +123,16 @@ function NavItem({
   active,
   group,
 }: (typeof NAV)[number] & { active: boolean; group: "rail" | "tabs" }) {
+  const router = useRouter();
+  // Prefetch on intent, not on load: eight viewport prefetches competed with the page's own
+  // data and pushed mobile LCP out (S9, Lighthouse).
+  const prefetch = () => router.prefetch(href);
   return (
     <li className="flex">
       <Link
+        prefetch={false}
+        onPointerEnter={prefetch}
+        onFocus={prefetch}
         href={href}
         aria-current={active ? "page" : undefined}
         className={`flex flex-1 flex-col items-center justify-center gap-0.5 rounded-control text-caption transition-colors duration-(--dur-ui) ${

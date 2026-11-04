@@ -206,7 +206,7 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
     <section className="flex flex-col gap-4">
       <div className="flex flex-col gap-2">
         <div className="flex items-baseline justify-between gap-3">
-          <h1 className="text-lead font-bold">مرور</h1>
+          <h1 className="text-lead font-medium">مرور</h1>
           <p className="text-caption text-ink-muted">
             {formatNumber(state.items.length - state.cursor - remainingNew)} مرور ·{" "}
             {formatNumber(remainingNew)} واژه‌ی نو
@@ -215,6 +215,7 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
         <ProgressBar
           value={state.cursor}
           max={state.items.length}
+          name="پیشرفت جلسه"
           label={`${formatNumber(state.cursor + 1)} از ${formatNumber(state.items.length)}`}
         />
       </div>
@@ -236,7 +237,7 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
       </p>
 
       {/* Thumb zone: stays above the phone tab bar while the back face scrolls. */}
-      <div className="sticky bottom-[calc(var(--tabbar-height)+env(safe-area-inset-bottom))] z-10 -mx-4 border-t border-line bg-paper/95 px-4 py-3 backdrop-blur md:bottom-0 md:mx-0 md:border-0 md:px-0">
+      <div className="sticky bottom-[calc(var(--tabbar-height)+env(safe-area-inset-bottom))] z-10 -mx-4 border-t border-line bg-paper px-4 py-3 md:bottom-0 md:mx-0 md:border-0 md:px-0">
         {state.flipped ? (
           <RatingBar item={item} onRate={rate} />
         ) : (
@@ -253,10 +254,10 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
 }
 
 const tone: Record<Rating, string> = {
-  1: "border-pomegranate/50 text-pomegranate hover:bg-pomegranate/10",
-  2: "border-line text-ink hover:border-ink-muted",
+  1: "border-line bg-surface text-pomegranate hover:border-pomegranate",
+  2: "border-line bg-surface text-ink hover:border-ink-muted",
   3: "border-tile bg-tile text-on-tile hover:bg-[color-mix(in_oklab,var(--tile)_86%,var(--ink))]",
-  4: "border-line text-tile hover:border-tile",
+  4: "border-line bg-surface text-ink hover:border-ink-muted",
 };
 
 function RatingBar({ item, onRate }: { item: Item; onRate: (rating: Rating) => void }) {
@@ -270,15 +271,15 @@ function RatingBar({ item, onRate }: { item: Item; onRate: (rating: Rating) => v
             type="button"
             onClick={() => onRate(value)}
             aria-label={`${label}، مرور بعدی: ${interval}`}
-            className={`flex min-h-16 flex-col items-center justify-center rounded-card border-2 bg-surface px-1 leading-tight transition-[background-color,border-color,transform] duration-(--dur-press) ease-standard select-none active:scale-[.97] ${tone[value]}`}
+            className={`flex min-h-16 flex-col items-center justify-center rounded-control border px-1 leading-tight transition-[background-color,border-color,transform] duration-(--dur-press) ease-standard select-none active:scale-[.97] ${tone[value]}`}
           >
-            <span className="flex items-center gap-1.5 font-bold">
+            <span className="flex items-center gap-2 font-medium">
               {label}
               <span className="hidden md:inline" aria-hidden="true">
                 <Kbd>{formatNumber(value)}</Kbd>
               </span>
             </span>
-            <span className="mt-1 text-caption opacity-80">{interval}</span>
+            <span className="mt-1 text-caption">{interval}</span>
           </button>
         );
       })}

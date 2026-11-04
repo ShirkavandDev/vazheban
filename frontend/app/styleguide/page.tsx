@@ -44,7 +44,7 @@ const MOTION = [
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="flex flex-col gap-4 border-t border-line pt-6">
-      <h3 className="text-lead font-bold">{title}</h3>
+      <h3 className="text-lead font-semibold">{title}</h3>
       {children}
     </section>
   );
@@ -53,7 +53,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 function ThemePanel({ theme }: { theme: "light" | "dark" }) {
   return (
     <div data-theme={theme} className="flex min-w-0 flex-col gap-8 rounded-card border border-line bg-paper p-5 text-ink md:p-8">
-      <h2 className="text-h3 font-bold">{theme === "light" ? "پوسته‌ی روشن" : "پوسته‌ی تیره"}</h2>
+      <h2 className="text-h3 font-semibold">{theme === "light" ? "پوسته‌ی روشن" : "پوسته‌ی تیره"}</h2>
 
       <Section title="رنگ‌ها">
         <Swatches />
@@ -71,7 +71,7 @@ function ThemePanel({ theme }: { theme: "light" | "dark" }) {
           ))}
         </ul>
         <div className="flex flex-wrap items-baseline gap-x-6 gap-y-2">
-          <bdi lang="en" className="font-en text-headword font-bold md:text-headword-lg">
+          <bdi lang="en" className="font-en text-headword md:text-headword-lg">
             meticulous
           </bdi>
           <bdi lang="en" className="font-en text-lead text-ink-muted">
@@ -141,7 +141,7 @@ export default function StyleguidePage() {
         <ThemeToggle />
       </header>
       <div className="flex flex-col gap-2">
-        <h1 className="text-h1 font-bold">راهنمای سبک</h1>
+        <h1 className="text-h1 font-semibold">راهنمای سبک</h1>
         <p className="max-w-[65ch] text-ink-muted">
           کاغذ گرم، جوهر تیره، یک رنگ فیروزه‌ای برای اقدام و یک رنگ زعفرانی برای موعد مرور. هر دو
           پوسته کنار هم آمده‌اند؛ رنگ‌ها از متغیرهای <bdi>globals.css</bdi> خوانده می‌شوند.
@@ -149,7 +149,7 @@ export default function StyleguidePage() {
       </div>
 
       <section className="flex flex-col gap-3">
-        <h2 className="text-h3 font-bold">حرکت</h2>
+        <h2 className="text-h3 font-semibold">حرکت</h2>
         <ul className="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
           {MOTION.map((m) => (
             <li key={m.token} className="rounded-control border border-line bg-surface px-4 py-3">

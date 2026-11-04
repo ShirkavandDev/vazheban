@@ -41,7 +41,7 @@ export function WordCardSkeleton({ word }: { word?: WordCardData }) {
     <article className={card} aria-label={`واژه‌ی ${word.headword}`}>
       <div className="flex items-start justify-between gap-4">
         <div className="min-w-0">
-          <h3 className="font-en text-headword font-bold break-words text-ink md:text-headword-lg">
+          <h3 className="font-en text-headword break-words text-ink md:text-headword-lg">
             <bdi lang="en">{word.headword}</bdi>
           </h3>
           <p className="mt-1 flex flex-wrap items-baseline gap-x-3 text-ink-muted">

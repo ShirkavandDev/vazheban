@@ -1,9 +1,15 @@
 import createClient from "openapi-fetch";
 
+import { takeEarly } from "../preload-api";
 import type { components, paths } from "./schema";
 
 /** Typed client for the FastAPI backend. Same origin: /api is routed by Next (dev) or nginx. */
-export const api = createClient<paths>({ baseUrl: "/api", credentials: "same-origin" });
+export const api = createClient<paths>({
+  baseUrl: "/api",
+  credentials: "same-origin",
+  // The first GET of a URL the HTML already requested reuses that response (EarlyApi).
+  fetch: (request) => takeEarly(request) ?? globalThis.fetch(request),
+});
 
 export type Schemas = components["schemas"];
 export type User = Schemas["UserOut"];

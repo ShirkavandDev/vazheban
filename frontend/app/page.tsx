@@ -26,9 +26,9 @@ export default function LandingPage() {
       </header>
 
       <main className="mx-auto w-full max-w-5xl px-4 md:px-8">
-        <section className="grid items-center gap-8 py-10 md:grid-cols-[1fr_1.15fr] md:py-20">
+        <section className="grid items-center gap-8 py-8 md:grid-cols-[1fr_1.15fr] md:py-16">
           <div className="flex flex-col items-start gap-5">
-            <h1 className="text-h1 font-bold">هر واژه، درست پیش از فراموشی</h1>
+            <h1 className="text-h1 font-semibold">هر واژه، درست پیش از فراموشی</h1>
             <p className="max-w-[46ch] text-lead text-ink-muted">
               واژه‌بان برای هر واژه‌ی انگلیسی جدا حساب می‌کند که کِی دوباره ببینیدش: درست وقتی
               که در آستانه‌ی فراموشی است، نه زودتر و نه دیرتر.
@@ -45,7 +45,7 @@ export default function LandingPage() {
           </div>
         </section>
 
-        <ol className="flex flex-col gap-4 border-t border-line py-12 md:py-16">
+        <ol className="flex flex-col gap-12 border-t border-line py-12 md:gap-16 md:py-16">
           <Step
             n="۱"
             title="آزمون: اول ببینیم چه می‌دانید"
@@ -68,8 +68,8 @@ export default function LandingPage() {
 
         <section className="mb-16 flex flex-col items-start gap-4 rounded-card border border-line bg-surface p-6 md:flex-row md:items-center md:justify-between md:p-8">
           <div>
-            <h2 className="text-h3 font-bold">از آزمون شروع کنید</h2>
-            <p className="text-ink-muted">نتیجه را بعد از ساخت حساب نگه می‌داریم.</p>
+            <h2 className="text-h3 font-medium">از آزمون شروع کنید</h2>
+            <p className="text-ink-muted">نتیجه را بعد از ساخت حساب نگه می‌داریم</p>
           </div>
           <Link href="/placement" className={buttonClass("primary", "lg")}>
             شروع آزمون تعیین سطح
@@ -77,9 +77,11 @@ export default function LandingPage() {
         </section>
       </main>
 
-      <footer className="mx-auto w-full max-w-5xl border-t border-line px-4 py-6 text-caption text-ink-muted md:px-8">
+      <footer className="mx-auto w-full max-w-5xl px-4 text-caption text-ink-muted md:px-8">
+        <p className="border-t border-line py-6">
         فهرست واژه‌ها: ۵۰۴ واژه و <bdi lang="en">NGSL</bdi>. معنی‌ها از فرهنگ‌های آزاد{" "}
         <bdi lang="en">VahidN</bdi>، تلفظ و تعریف انگلیسی از ویکی‌واژه و ویکی‌انبار، با مجوز <bdi lang="en">CC BY-SA</bdi>.
+        </p>
       </footer>
     </div>
   );
@@ -97,7 +99,7 @@ function Step({
   children: React.ReactNode;
 }) {
   return (
-    <li className="grid items-center gap-6 py-6 md:grid-cols-[1.2fr_1fr] md:gap-12">
+    <li className="grid items-center gap-6 md:grid-cols-[1.2fr_1fr] md:gap-12">
       <div className="flex gap-4">
         <span
           aria-hidden="true"
@@ -106,7 +108,7 @@ function Step({
           {n}
         </span>
         <div>
-          <h2 className="text-h3 font-bold">{title}</h2>
+          <h2 className="text-h3 font-medium">{title}</h2>
           <p className="mt-2 max-w-[60ch] text-ink-muted">{children}</p>
         </div>
       </div>
@@ -146,7 +148,7 @@ function CardVisual() {
       <p>رها کردن، ترک کردن</p>
       <div className="grid grid-cols-4 gap-1.5 text-caption">
         {ratings.map((r) => (
-          <span key={r} className="rounded-control border border-line py-1.5 text-center">
+          <span key={r} className="rounded-control border border-line py-1 text-center">
             {r}
           </span>
         ))}

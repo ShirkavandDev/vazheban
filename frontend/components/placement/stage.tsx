@@ -26,7 +26,7 @@ export function StageFrame({
   return (
     <section className="flex min-h-[calc(100dvh-3.5rem)] flex-col gap-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))] md:min-h-0 md:pt-12">
       <div className="flex flex-col gap-3">
-        <h1 ref={heading} tabIndex={-1} className="text-lead font-bold outline-none">
+        <h1 ref={heading} tabIndex={-1} className="text-lead font-semibold outline-none">
           {title}
         </h1>
         {progress}
@@ -39,11 +39,12 @@ export function StageFrame({
 }
 
 /** Thin bar that fills from inline-start; the label is the accessible value text. */
-export function ProgressBar({ value, max, label }: { value: number; max: number; label: string }) {
+export function ProgressBar({ value, max, label, name = "پیشرفت" }: { value: number; max: number; label: string; name?: string }) {
   return (
     <div className="flex items-center gap-3">
       <div
         role="progressbar"
+        aria-label={name}
         aria-valuemin={0}
         aria-valuemax={max}
         aria-valuenow={value}
