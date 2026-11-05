@@ -34,7 +34,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S9 | ✅ | Polish: unslop pass, a11y/responsive audit (axe clean at 360–1280), PWA manifest + icons, smoke e2e, Lighthouse mobile ≥ 90; 24 e2e, 22 unit |
 | S10 | ✅ | Curated 504 data: 42 lesson files (meanings, definition, original example + Persian, family) override automatic fields; validator checks; 56 backend, 5 data tests |
 | S10b | ✅ | Feedback pass: hydration fix, /words (my words + banks), learn more past the goal, exams (5 kinds, instant feedback + sound), /guide; 74 backend, 30 unit, 28 e2e |
-| S11 | 🟡 | Deploy kit in deploy/ (nginx, 2 systemd units, env template, idempotent deploy.sh, maintenance page), `/healthz`; 77 backend. Not yet run on the VPS |
+| S11 | ✅ | Live on ArvanCloud VPS (http://IP). deploy/ = nginx, 2 systemd units, env template, idempotent deploy.sh, make-wheels.sh, maintenance page, runbook; `/healthz`; 77 backend |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -172,10 +172,17 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - /guide added; nav has five items. Details: docs/notes/S10b.md.
 
 ### S11 notes
-- Hosting: ArvanCloud cloud server (Iran region), Ubuntu 24.04, ≥ 2 vCPU / 4 GB (or 2 GB + swap).
-- deploy/README.md has the first-time commands. `sudo bash /srv/vazheban/deploy/deploy.sh`:
-  pull → uv sync → alembic → seed → (re)install units + nginx site → restart API → npm ci + build
-  only if `frontend/` changed → restart web → health check. `PROXY=` for blocked downloads.
+- **deploy/README.md is the production runbook** (server, paths, update steps, backups, token
+  renewal, rebuild from scratch). Read it for anything server-related.
+- Hosting: ArvanCloud cloud server (Iran region), Ubuntu 24.04, 2 vCPU / 2 GB + 2 GB swap,
+  login `ssh root@<IP>`. Deployed and working 2026-11-05.
+- `sudo bash /srv/vazheban/deploy/deploy.sh`: pull → Python packages → alembic → seed →
+  (re)install units + nginx site → restart API → npm ci + build only if `frontend/` changed →
+  restart web → health check.
+- The VPS can't reach files.pythonhosted.org (timeouts); github, npm, nodejs.org, astral.sh work.
+  When backend/uv.lock changes: `bash deploy/make-wheels.sh` on the PC, scp, then deploy with
+  `PY_WHEELS=/tmp/vazheban-wheels`. Minimal Ubuntu needed `libatomic1` for Node. git uses a
+  fine-grained read-only GitHub token (stored for user `vazheban`; renew when it expires).
 - Layout: code /srv/vazheban (user `vazheban`), DB /var/lib/vazheban/vazheban.db (outside git),
   settings in backend/.env (created on first run with a random SECRET_KEY), node + uv in
   /usr/local/bin. Only nginx :80 is public; API/web bind 127.0.0.1.
@@ -183,12 +190,12 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - The S10b work was uncommitted at the start of S11; committed separately as f8a9c47.
 
 ## Next session
-Finish S11 on the VPS: run the numbered commands, paste errors, then the phone checklist.
-Then S12 (promo video, PLAN.md §S12–S13).
+S12: promo video (PLAN.md §S12–S13). To ship app changes meanwhile: push, then the "Update the
+site" steps in deploy/README.md.
 
 ## Known issues / TODO
-- deploy.sh, the units and the nginx config were checked locally (bash -n, prod build + API under
-  ROOT_PATH=/api) but have never run on Linux; the first VPS run is the real test.
+- Production: install the nightly DB backup cron if not done yet (deploy/README.md); there is no
+  HTTPS/domain yet (COOKIE_SECURE=false).
 - FastAPI warns that `FastAPI(root_path=…)` is deprecated (use uvicorn `--root-path`). Works today.
 - `/audio` is served only by nginx in production; the dev mount isn't used there.
 - Run `uv run python -m app.seed` (or restart the backend) on the VPS/any old DB: migration 0005.

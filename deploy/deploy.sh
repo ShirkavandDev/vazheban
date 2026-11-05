@@ -7,9 +7,12 @@
 # Optional environment:
 #   PROXY=http://host:port   HTTP proxy for git/uv/npm only (never a system-wide VPN)
 #   NPM_REGISTRY=url         an npm mirror instead of registry.npmjs.org
+#   PY_WHEELS=/tmp/vazheban-wheels   install Python packages from a folder made on the PC by
+#                            deploy/make-wheels.sh (needed when backend/uv.lock changed, because
+#                            PyPI downloads time out on our VPS; otherwise nothing is downloaded)
 #   PYPI_MIRROR=url          a PyPI "simple" mirror instead of pypi.org (e.g. .../simple)
 #   UV_HTTP_TIMEOUT=secs     per-download timeout for uv (default here: 300)
-#   SKIP_PULL=1            deploy what is on disk (no git pull)
+#   SKIP_PULL=1              deploy what is on disk (no git pull)
 #   FORCE_BUILD=1            rebuild the frontend even if frontend/ didn't change
 #
 # Steps: git pull → uv sync → alembic upgrade → seed → restart API → npm ci → npm run build →
@@ -74,7 +77,20 @@ retry() {
 
 # Python packages from uv.lock. With PYPI_MIRROR, export the locked versions (with hashes, so a
 # mirror can't swap files) and install them from the mirror instead of pypi.org.
+# With PY_WHEELS, install from a folder made on the PC by deploy/make-wheels.sh (no internet),
+# then check offline that the venv matches uv.lock (fails if the folder is older than the lock).
 python_packages() {
+  if [[ -n ${PY_WHEELS:-} ]]; then
+    [[ -f $PY_WHEELS/requirements.txt ]] || die "$PY_WHEELS/requirements.txt not found"
+    ok "Python packages from $PY_WHEELS (offline)"
+    chmod -R a+rX "$PY_WHEELS"
+    as_app "$APP_DIR/backend" uv venv --allow-existing --quiet .venv
+    as_app "$APP_DIR/backend" uv pip sync --python .venv/bin/python --no-index \
+      --find-links "$PY_WHEELS" "$PY_WHEELS/requirements.txt"
+    as_app "$APP_DIR/backend" uv sync --frozen --no-dev --offline \
+      || die "the wheels don't match backend/uv.lock: run deploy/make-wheels.sh on the PC again"
+    return
+  fi
   if [[ -z ${PYPI_MIRROR:-} ]]; then
     as_app "$APP_DIR/backend" uv sync --frozen --no-dev
     return
@@ -118,8 +134,8 @@ main() {
     as_app "$APP_DIR" git pull --ff-only
     if [[ $(sha256sum "$SELF" | cut -d' ' -f1) != "$before" ]]; then
       ok "deploy.sh itself changed; running the new version"
-      exec env SKIP_PULL=1 PROXY="${PROXY:-}" NPM_REGISTRY="${NPM_REGISTRY:-}" \
-        FORCE_BUILD="${FORCE_BUILD:-}" bash "$SELF"
+      # sudo already cleaned the environment, so the options are passed on as they are.
+      exec env SKIP_PULL=1 bash "$SELF"
     fi
   fi
   local commit; commit=$(as_app "$APP_DIR" git log -1 --format='%h %s')

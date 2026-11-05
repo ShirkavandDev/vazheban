@@ -8,6 +8,8 @@ backend/: Python 3.12, FastAPI, SQLAlchemy 2, Alembic, fsrs, pytest — run with
 frontend/: Next.js App Router, TypeScript, Tailwind, TanStack Query, Motion, D3 — `npm run …`
 data/: Python pipeline → data/build/words.json   promo/: Remotion   docs/: short Markdown
 Dev machine: Windows 11 (PowerShell / Git Bash). Production: Ubuntu VPS, nginx + systemd, SQLite.
+Production server (ArvanCloud, live since S11): everything about it is in deploy/README.md —
+read it before any deploy/server question. The VPS can't download from PyPI (use make-wheels.sh).
 
 ## Commands
 backend:  uv run pytest · uv run uvicorn app.main:app --reload · uv run python -m app.seed
