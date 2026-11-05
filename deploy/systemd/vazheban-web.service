@@ -1,0 +1,25 @@
+[Unit]
+Description=Vazheban web (Next.js on 127.0.0.1:3000)
+After=network.target vazheban-api.service
+
+[Service]
+Type=exec
+User=vazheban
+Group=vazheban
+WorkingDirectory=/srv/vazheban/frontend
+Environment=NODE_ENV=production
+Environment=NEXT_TELEMETRY_DISABLED=1
+ExecStart=/usr/local/bin/node /srv/vazheban/frontend/node_modules/next/dist/bin/next start \
+    -H 127.0.0.1 -p 3000
+Restart=always
+RestartSec=3
+
+# Hardening: Next only writes its runtime cache under .next/.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/vazheban/frontend/.next
+
+[Install]
+WantedBy=multi-user.target

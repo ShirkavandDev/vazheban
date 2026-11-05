@@ -34,6 +34,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S9 | ✅ | Polish: unslop pass, a11y/responsive audit (axe clean at 360–1280), PWA manifest + icons, smoke e2e, Lighthouse mobile ≥ 90; 24 e2e, 22 unit |
 | S10 | ✅ | Curated 504 data: 42 lesson files (meanings, definition, original example + Persian, family) override automatic fields; validator checks; 56 backend, 5 data tests |
 | S10b | ✅ | Feedback pass: hydration fix, /words (my words + banks), learn more past the goal, exams (5 kinds, instant feedback + sound), /guide; 74 backend, 30 unit, 28 e2e |
+| S11 | 🟡 | Deploy kit in deploy/ (nginx, 2 systemd units, env template, idempotent deploy.sh, maintenance page), `/healthz`; 77 backend. Not yet run on the VPS |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -170,10 +171,26 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   users.sound_effects). Exams never change FSRS state unless the user adds missed words to today.
 - /guide added; nav has five items. Details: docs/notes/S10b.md.
 
+### S11 notes
+- Hosting: ArvanCloud cloud server (Iran region), Ubuntu 24.04, ≥ 2 vCPU / 4 GB (or 2 GB + swap).
+- deploy/README.md has the first-time commands. `sudo bash /srv/vazheban/deploy/deploy.sh`:
+  pull → uv sync → alembic → seed → (re)install units + nginx site → restart API → npm ci + build
+  only if `frontend/` changed → restart web → health check. `PROXY=` for blocked downloads.
+- Layout: code /srv/vazheban (user `vazheban`), DB /var/lib/vazheban/vazheban.db (outside git),
+  settings in backend/.env (created on first run with a random SECRET_KEY), node + uv in
+  /usr/local/bin. Only nginx :80 is public; API/web bind 127.0.0.1.
+- `/health` → `/healthz` (also checks the DB, 503 if down); nginx exposes it at `/healthz`.
+- The S10b work was uncommitted at the start of S11; committed separately as f8a9c47.
+
 ## Next session
-S11: deploy to the VPS (PLAN.md §S11). Needs the VPS bought, Ubuntu 24.04, SSH access.
+Finish S11 on the VPS: run the numbered commands, paste errors, then the phone checklist.
+Then S12 (promo video, PLAN.md §S12–S13).
 
 ## Known issues / TODO
+- deploy.sh, the units and the nginx config were checked locally (bash -n, prod build + API under
+  ROOT_PATH=/api) but have never run on Linux; the first VPS run is the real test.
+- FastAPI warns that `FastAPI(root_path=…)` is deprecated (use uvicorn `--root-path`). Works today.
+- `/audio` is served only by nginx in production; the dev mount isn't used there.
 - Run `uv run python -m app.seed` (or restart the backend) on the VPS/any old DB: migration 0005.
 - `uvicorn --reload` on this PC hung after its first reload (old code kept serving, no error).
   If an API change seems ignored, restart the backend without `--reload`.

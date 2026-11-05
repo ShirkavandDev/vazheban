@@ -2,7 +2,9 @@
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI
+from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
+from sqlalchemy import text
 
 from app.config import Settings, get_settings
 from app.db import make_engine, make_sessionmaker
@@ -39,9 +41,15 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     app.include_router(my_words.router)
     app.include_router(exams.router)
 
-    @app.get("/health", tags=["meta"])
-    def health() -> dict[str, str]:
-        return {"status": "ok"}
+    @app.get("/healthz", tags=["meta"], responses={503: {"description": "Database unreachable"}})
+    def healthz() -> JSONResponse:
+        """Liveness + database check for deploy.sh and monitoring (nginx also serves /healthz)."""
+        try:
+            with engine.connect() as conn:
+                conn.execute(text("SELECT 1"))
+        except Exception:  # noqa: BLE001 — any DB failure means "not healthy"
+            return JSONResponse({"status": "error", "db": "error"}, status_code=503)
+        return JSONResponse({"status": "ok", "db": "ok"})
 
     # nginx serves /audio in production; this is for local development.
     if settings.audio_dir.is_dir():

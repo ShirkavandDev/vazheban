@@ -979,27 +979,25 @@
         }
       }
     },
-    "/health": {
+    "/healthz": {
       "get": {
         "tags": [
           "meta"
         ],
-        "summary": "Health",
-        "operationId": "health",
+        "summary": "Healthz",
+        "description": "Liveness + database check for deploy.sh and monitoring (nginx also serves /healthz).",
+        "operationId": "healthz",
         "responses": {
           "200": {
             "description": "Successful Response",
             "content": {
               "application/json": {
-                "schema": {
-                  "additionalProperties": {
-                    "type": "string"
-                  },
-                  "type": "object",
-                  "title": "Response Health"
-                }
+                "schema": {}
               }
             }
+          },
+          "503": {
+            "description": "Database unreachable"
           }
         }
       }

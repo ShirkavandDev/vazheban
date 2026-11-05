@@ -1,0 +1,27 @@
+[Unit]
+Description=Vazheban API (FastAPI + uvicorn on 127.0.0.1:8000)
+After=network.target
+
+[Service]
+Type=exec
+User=vazheban
+Group=vazheban
+WorkingDirectory=/srv/vazheban/backend
+# Settings come from /srv/vazheban/backend/.env (pydantic-settings reads it).
+# One worker on purpose: the login rate limiter lives in memory. Plenty for ~50 users.
+# --proxy-headers: take the client IP from nginx's X-Forwarded-For (only trusted from 127.0.0.1).
+ExecStart=/srv/vazheban/backend/.venv/bin/uvicorn app.main:app \
+    --host 127.0.0.1 --port 8000 --workers 1 \
+    --proxy-headers --forwarded-allow-ips 127.0.0.1 --no-server-header
+Restart=always
+RestartSec=3
+
+# Hardening: the only writable place is the database directory.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/var/lib/vazheban
+
+[Install]
+WantedBy=multi-user.target
