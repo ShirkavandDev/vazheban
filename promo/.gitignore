@@ -1,4 +1,9 @@
 node_modules/
+dist/
 out/
 .remotion/
-capture/
+.env
+.DS_Store
+# Playwright capture output (reproducible: npm run capture)
+public/clips/
+capture/.tmp/

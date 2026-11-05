@@ -35,6 +35,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S10 | ✅ | Curated 504 data: 42 lesson files (meanings, definition, original example + Persian, family) override automatic fields; validator checks; 56 backend, 5 data tests |
 | S10b | ✅ | Feedback pass: hydration fix, /words (my words + banks), learn more past the goal, exams (5 kinds, instant feedback + sound), /guide; 74 backend, 30 unit, 28 e2e |
 | S11 | ✅ | Live on ArvanCloud VPS (http://IP). deploy/ = nginx, 2 systemd units, env template, idempotent deploy.sh, make-wheels.sh, maintenance page, runbook; `/healthz`; 77 backend |
+| S12 | ✅ | promo/ = Remotion 4.0.541 (blank) + 13 Remotion skills; capture/ records 7 clips × desktop/phone via CDP screencast; beats/analyze.py (librosa) → beats-1/2.json |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -189,11 +190,34 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - `/health` → `/healthz` (also checks the DB, 503 if down); nginx exposes it at `/healthz`.
 - The S10b work was uncommitted at the start of S11; committed separately as f8a9c47.
 
+### S12 notes
+- promo/ is a blank Remotion project (`npx create-video --yes --blank`), Remotion skills in
+  promo/.claude/skills (`npx skills add remotion-dev/skills`, copied; skills-lock.json). They load
+  when working on files under promo/. `npm run lint` there = eslint src + capture, tsc.
+- `npm run capture` (promo/): Playwright (playwright-core + installed Chrome) on the LOCAL app
+  (backend :8000, `next build && next start` :3000 — no dev badge). Clips per device
+  (desktop 1920×1080 @1x, phone 390×844 @2x): placement-yesno, placement-mc, placement-result,
+  dashboard (scroll + dark switch), memory (slider 0→30→0), study (flip, 🔊, tabs, 3× خوب),
+  memory-after. Output public/clips/ (gitignored, ~7 MB) + per-clip event JSON + manifest.json.
+- Recording = CDP `Page.startScreencast` JPEGs resampled to exact 30 fps and piped to ffmpeg
+  (x264 CRF 16). Not Playwright's recordVideo (soft ~1 Mbit VP8) and not ffmpeg's concat demuxer
+  (stretches frames < 1/25 s: a 14 s clip came out 17 s). Headless = no cursor at all.
+- Determinism: demo user re-seeded before each device's signed-in clips (study changes it);
+  placement answers follow a fixed rule (knows rank ≤ 2200 or 504 lessons ≤ 14, never
+  pseudowords); scripted waits; theme forced to light then reset. YouGlish blocked (as in Iran).
+- `npm run beats`: music-1 = 136.0 BPM, 62.6 s, 4 sections; music-2 = 89.1 BPM, 174.3 s,
+  8 sections. JSON has beats, accent, downbeats (4/4 assumed), sections (+ relative energy), novelty.
+
 ## Next session
-S12: promo video (PLAN.md §S12–S13). To ship app changes meanwhile: push, then the "Update the
-site" steps in deploy/README.md.
+S13: promo composition (PLAN.md §S12–S13 second prompt). Start backend + `next start` only if clips
+need re-capturing (`npm run capture` in promo/); they're in promo/public/clips/ on this PC.
 
 ## Known issues / TODO
+- Promo: placement words are drawn randomly by the server, so the result number differs per capture
+  (seen 3,000 and 4,900). Fine for a promo; a seed would need a backend change.
+- Promo: music-1.mp3 is only 62.6 s, under Part 6's 60–75 s target with fades; S13 should fit
+  track 1 to ~60 s. Downbeats assume 4/4 (strongest-accent phase), not verified by ear.
+- Promo: the movies tab shows the "YouGlish didn't load" note in the clips (no VPN here).
 - Production: install the nightly DB backup cron if not done yet (deploy/README.md); there is no
   HTTPS/domain yet (COOKIE_SECURE=false).
 - FastAPI warns that `FastAPI(root_path=…)` is deprecated (use uvicorn `--root-path`). Works today.
