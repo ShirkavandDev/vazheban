@@ -452,8 +452,22 @@
           "study"
         ],
         "summary": "Study Queue",
-        "description": "Due cards (oldest first, due before the end of today) then new words up to the daily goal;\nat most srs.SESSION_CAP items.",
+        "description": "Due cards (oldest first, due before the end of today) then new words up to the daily goal;\nat most srs.SESSION_CAP items. `extra` adds that many new words beyond what is left of the\ngoal (\"learn more\" after the goal is met).",
         "operationId": "study_queue",
+        "parameters": [
+          {
+            "name": "extra",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 20,
+              "minimum": 0,
+              "default": 0,
+              "title": "Extra"
+            }
+          }
+        ],
         "responses": {
           "200": {
             "description": "Successful Response",
@@ -467,6 +481,16 @@
           },
           "401": {
             "description": "not_authenticated"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
           }
         }
       }
@@ -632,6 +656,315 @@
           },
           "404": {
             "description": "card_not_found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/me/words": {
+      "get": {
+        "tags": [
+          "words"
+        ],
+        "summary": "My Words",
+        "description": "Every card with its state and recall now, newest first.",
+        "operationId": "my_words",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/MyWordOut"
+                  },
+                  "type": "array",
+                  "title": "Response My Words"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          }
+        }
+      }
+    },
+    "/exams": {
+      "get": {
+        "tags": [
+          "exams"
+        ],
+        "summary": "Exams Overview",
+        "operationId": "exams_overview",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExamsOverview"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "exams"
+        ],
+        "summary": "Create Exam",
+        "description": "A new exam: `size` of the learner's words picked by `scope`, or exactly `word_ids`.",
+        "operationId": "create_exam",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExamCreate"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExamOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "409": {
+            "description": "not_enough_words"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/exams/{exam_id}/answers": {
+      "post": {
+        "tags": [
+          "exams"
+        ],
+        "summary": "Answer Exam",
+        "description": "Grade one answer at once, so the page can show right/wrong straight away.",
+        "operationId": "answer_exam",
+        "parameters": [
+          {
+            "name": "exam_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Exam Id"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExamAnswerIn"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExamAnswerOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "404": {
+            "description": "exam_not_found"
+          },
+          "409": {
+            "description": "already_answered"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/exams/{exam_id}/items/{item_id}/audio": {
+      "get": {
+        "tags": [
+          "exams"
+        ],
+        "summary": "Exam Audio",
+        "description": "The pronunciation for a listening question, under a name that doesn't give it away.",
+        "operationId": "exam_audio",
+        "parameters": [
+          {
+            "name": "exam_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Exam Id"
+            }
+          },
+          {
+            "name": "item_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Item Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response"
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "404": {
+            "description": "exam_not_found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/exams/{exam_id}": {
+      "get": {
+        "tags": [
+          "exams"
+        ],
+        "summary": "Exam Result",
+        "operationId": "exam_result",
+        "parameters": [
+          {
+            "name": "exam_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Exam Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExamResultOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "404": {
+            "description": "exam_not_found"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/exams/{exam_id}/review-wrong": {
+      "post": {
+        "tags": [
+          "exams"
+        ],
+        "summary": "Review Wrong",
+        "description": "Bring the words missed in this exam into today's review (due now). FSRS handles the\nearly review normally; nothing else about the card changes.",
+        "operationId": "review_wrong",
+        "parameters": [
+          {
+            "name": "exam_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "title": "Exam Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReviewWrongOut"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "not_authenticated"
+          },
+          "404": {
+            "description": "exam_not_found"
           },
           "422": {
             "description": "Validation Error",
@@ -943,6 +1276,592 @@
           "estimate_high"
         ],
         "title": "EstimatePoint"
+      },
+      "ExamAnswerIn": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "answer": {
+            "type": "string",
+            "maxLength": 64,
+            "title": "Answer"
+          },
+          "elapsed_ms": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "maximum": 3600000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Elapsed Ms"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "answer"
+        ],
+        "title": "ExamAnswerIn"
+      },
+      "ExamAnswerOut": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "correct": {
+            "type": "boolean",
+            "title": "Correct"
+          },
+          "typo": {
+            "type": "boolean",
+            "title": "Typo"
+          },
+          "answer": {
+            "type": "string",
+            "title": "Answer"
+          },
+          "word": {
+            "$ref": "#/components/schemas/ExamWordOut"
+          },
+          "answered": {
+            "type": "integer",
+            "title": "Answered"
+          },
+          "score": {
+            "type": "integer",
+            "title": "Score"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "finished": {
+            "type": "boolean",
+            "title": "Finished"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "correct",
+          "typo",
+          "answer",
+          "word",
+          "answered",
+          "score",
+          "total",
+          "finished"
+        ],
+        "title": "ExamAnswerOut"
+      },
+      "ExamCreate": {
+        "properties": {
+          "scope": {
+            "type": "string",
+            "enum": [
+              "all",
+              "weak",
+              "recent"
+            ],
+            "title": "Scope",
+            "default": "all"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "mixed",
+              "meaning",
+              "word",
+              "listen",
+              "spell"
+            ],
+            "title": "Mode",
+            "default": "mixed"
+          },
+          "size": {
+            "type": "integer",
+            "maximum": 30.0,
+            "minimum": 1.0,
+            "title": "Size",
+            "default": 10
+          },
+          "word_ids": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "integer"
+                },
+                "type": "array",
+                "maxItems": 30,
+                "minItems": 1
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Word Ids"
+          }
+        },
+        "type": "object",
+        "title": "ExamCreate"
+      },
+      "ExamOut": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "scope": {
+            "type": "string",
+            "title": "Scope"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "mixed",
+              "meaning",
+              "word",
+              "listen",
+              "spell"
+            ],
+            "title": "Mode"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "questions": {
+            "items": {
+              "$ref": "#/components/schemas/ExamQuestion"
+            },
+            "type": "array",
+            "title": "Questions"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "scope",
+          "mode",
+          "total",
+          "questions"
+        ],
+        "title": "ExamOut"
+      },
+      "ExamPrompt": {
+        "properties": {
+          "lemma": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lemma"
+          },
+          "ipa": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ipa"
+          },
+          "pos": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pos"
+          },
+          "meanings": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Meanings"
+          },
+          "audio": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Audio"
+          },
+          "sentence": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sentence"
+          },
+          "translation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Translation"
+          },
+          "first_letter": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "First Letter"
+          },
+          "length": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Length"
+          }
+        },
+        "type": "object",
+        "title": "ExamPrompt",
+        "description": "What a question shows; which fields are set depends on the kind."
+      },
+      "ExamQuestion": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "position": {
+            "type": "integer",
+            "title": "Position"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "meaning",
+              "word",
+              "listen",
+              "blank",
+              "spell"
+            ],
+            "title": "Kind"
+          },
+          "prompt": {
+            "$ref": "#/components/schemas/ExamPrompt"
+          },
+          "options": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Options"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "position",
+          "kind",
+          "prompt",
+          "options"
+        ],
+        "title": "ExamQuestion"
+      },
+      "ExamResultItem": {
+        "properties": {
+          "item_id": {
+            "type": "integer",
+            "title": "Item Id"
+          },
+          "position": {
+            "type": "integer",
+            "title": "Position"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "meaning",
+              "word",
+              "listen",
+              "blank",
+              "spell"
+            ],
+            "title": "Kind"
+          },
+          "word": {
+            "$ref": "#/components/schemas/ExamWordOut"
+          },
+          "given": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Given"
+          },
+          "correct": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Correct"
+          },
+          "typo": {
+            "type": "boolean",
+            "title": "Typo"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item_id",
+          "position",
+          "kind",
+          "word",
+          "given",
+          "correct",
+          "typo"
+        ],
+        "title": "ExamResultItem"
+      },
+      "ExamResultOut": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "scope": {
+            "type": "string",
+            "title": "Scope"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "mixed",
+              "meaning",
+              "word",
+              "listen",
+              "spell"
+            ],
+            "title": "Mode"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "correct": {
+            "type": "integer",
+            "title": "Correct"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "finished_at": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Finished At"
+          },
+          "items": {
+            "items": {
+              "$ref": "#/components/schemas/ExamResultItem"
+            },
+            "type": "array",
+            "title": "Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "scope",
+          "mode",
+          "total",
+          "correct",
+          "created_at",
+          "finished_at",
+          "items"
+        ],
+        "title": "ExamResultOut"
+      },
+      "ExamSummary": {
+        "properties": {
+          "id": {
+            "type": "integer",
+            "title": "Id"
+          },
+          "scope": {
+            "type": "string",
+            "title": "Scope"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "mixed",
+              "meaning",
+              "word",
+              "listen",
+              "spell"
+            ],
+            "title": "Mode"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "correct": {
+            "type": "integer",
+            "title": "Correct"
+          },
+          "finished_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Finished At"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "scope",
+          "mode",
+          "total",
+          "correct",
+          "finished_at"
+        ],
+        "title": "ExamSummary"
+      },
+      "ExamWordOut": {
+        "properties": {
+          "word_id": {
+            "type": "integer",
+            "title": "Word Id"
+          },
+          "card_id": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Card Id"
+          },
+          "lemma": {
+            "type": "string",
+            "title": "Lemma"
+          },
+          "fa_meanings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Fa Meanings"
+          }
+        },
+        "type": "object",
+        "required": [
+          "word_id",
+          "card_id",
+          "lemma",
+          "fa_meanings"
+        ],
+        "title": "ExamWordOut"
+      },
+      "ExamsOverview": {
+        "properties": {
+          "eligible": {
+            "type": "integer",
+            "title": "Eligible"
+          },
+          "recent": {
+            "type": "integer",
+            "title": "Recent"
+          },
+          "min_words": {
+            "type": "integer",
+            "title": "Min Words"
+          },
+          "history": {
+            "items": {
+              "$ref": "#/components/schemas/ExamSummary"
+            },
+            "type": "array",
+            "title": "History"
+          },
+          "best_streak": {
+            "type": "integer",
+            "title": "Best Streak"
+          }
+        },
+        "type": "object",
+        "required": [
+          "eligible",
+          "recent",
+          "min_words",
+          "history",
+          "best_streak"
+        ],
+        "title": "ExamsOverview"
       },
       "FieldPoint": {
         "properties": {
@@ -1298,6 +2217,17 @@
             ],
             "title": "Audio Autoplay"
           },
+          "sound_effects": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Sound Effects"
+          },
           "onboarded": {
             "anyOf": [
               {
@@ -1343,6 +2273,133 @@
           "curve"
         ],
         "title": "MemoryFieldOut"
+      },
+      "MyWordOut": {
+        "properties": {
+          "word_id": {
+            "type": "integer",
+            "title": "Word Id"
+          },
+          "card_id": {
+            "type": "integer",
+            "title": "Card Id"
+          },
+          "lemma": {
+            "type": "string",
+            "title": "Lemma"
+          },
+          "pos": {
+            "type": "string",
+            "title": "Pos"
+          },
+          "fa_meanings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Fa Meanings"
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "due",
+              "mastered",
+              "learning",
+              "review"
+            ],
+            "title": "State"
+          },
+          "maturity": {
+            "type": "string",
+            "enum": [
+              "learning",
+              "review",
+              "mastered"
+            ],
+            "title": "Maturity"
+          },
+          "due": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Due"
+          },
+          "due_today": {
+            "type": "boolean",
+            "title": "Due Today"
+          },
+          "retrievability": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Retrievability"
+          },
+          "stability": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Stability"
+          },
+          "reps": {
+            "type": "integer",
+            "title": "Reps"
+          },
+          "lapses": {
+            "type": "integer",
+            "title": "Lapses"
+          },
+          "known_from_placement": {
+            "type": "boolean",
+            "title": "Known From Placement"
+          },
+          "created_at": {
+            "type": "string",
+            "format": "date-time",
+            "title": "Created At"
+          },
+          "last_review": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date-time"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Review"
+          }
+        },
+        "type": "object",
+        "required": [
+          "word_id",
+          "card_id",
+          "lemma",
+          "pos",
+          "fa_meanings",
+          "state",
+          "maturity",
+          "due",
+          "due_today",
+          "retrievability",
+          "stability",
+          "reps",
+          "lapses",
+          "known_from_placement",
+          "created_at",
+          "last_review"
+        ],
+        "title": "MyWordOut",
+        "description": "One of the learner's words (a card), for the Words page."
       },
       "OptionOut": {
         "properties": {
@@ -1679,6 +2736,10 @@
           "daily_goal": {
             "type": "integer",
             "title": "Daily Goal"
+          },
+          "more_available": {
+            "type": "boolean",
+            "title": "More Available"
           }
         },
         "type": "object",
@@ -1687,7 +2748,8 @@
           "due_count",
           "new_count",
           "new_today",
-          "daily_goal"
+          "daily_goal",
+          "more_available"
         ],
         "title": "QueueOut"
       },
@@ -1825,6 +2887,19 @@
         ],
         "title": "ReviewOut"
       },
+      "ReviewWrongOut": {
+        "properties": {
+          "moved": {
+            "type": "integer",
+            "title": "Moved"
+          }
+        },
+        "type": "object",
+        "required": [
+          "moved"
+        ],
+        "title": "ReviewWrongOut"
+      },
       "Stage1ItemOut": {
         "properties": {
           "item_id": {
@@ -1894,6 +2969,10 @@
             "type": "boolean",
             "title": "Audio Autoplay"
           },
+          "sound_effects": {
+            "type": "boolean",
+            "title": "Sound Effects"
+          },
           "created_at": {
             "type": "string",
             "format": "date-time",
@@ -1910,6 +2989,7 @@
           "study_lesson",
           "onboarded",
           "audio_autoplay",
+          "sound_effects",
           "created_at"
         ],
         "title": "UserOut"

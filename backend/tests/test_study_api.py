@@ -176,3 +176,32 @@ def test_overview_trend_and_bank_progress(user_client, seeded, db):
     assert sum(b["started"] for b in banks.values()) >= 2
     assert sum(b["learned"] for b in banks.values()) >= 1
     assert all(sum(x["total"] for x in b["lessons"]) == b["total"] for b in banks.values())
+
+
+def test_learn_more_beyond_the_daily_goal(user_client, seeded, db):
+    user_client.patch("/me", json={"study_bank": "504", "daily_goal": 1})
+    first = user_client.get("/study/queue").json()
+    assert [i["word"]["lemma"] for i in first["items"]] == ["abandon"]
+    assert first["more_available"] is True
+    user_client.post("/study/review", json={"word_id": word_id(db, "abandon"), "rating": 3})
+
+    q = user_client.get("/study/queue").json()  # goal met: nothing new without asking
+    assert q["items"] == [] and q["new_today"] == 1 and q["more_available"] is True
+    q = user_client.get("/study/queue", params={"extra": 1}).json()
+    assert [i["word"]["lemma"] for i in q["items"]] == ["keen"]
+    q = user_client.get("/study/queue", params={"extra": 20}).json()
+    assert len(q["items"]) == 3 and q["more_available"] is False  # the bank has 4 words
+    assert user_client.get("/study/queue", params={"extra": 99}).status_code == 422
+
+
+def test_my_words_lists_cards_with_state(user_client, seeded, db):
+    assert user_client.get("/me/words").json() == []
+    user_client.post("/study/review", json={"word_id": word_id(db, "abandon"), "rating": 3})
+    user_client.post("/study/review", json={"word_id": word_id(db, "keen"), "rating": 1})
+    words = user_client.get("/me/words").json()
+    assert {w["lemma"] for w in words} == {"abandon", "keen"}
+    keen = next(w for w in words if w["lemma"] == "keen")
+    assert keen["state"] == "learning" and keen["due_today"] is False  # Again: due tomorrow
+    assert keen["maturity"] == "learning"
+    assert keen["reps"] == 1 and 0 < keen["retrievability"] <= 1
+    assert keen["fa_meanings"] == ["مشتاق"]

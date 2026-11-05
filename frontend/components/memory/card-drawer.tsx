@@ -3,17 +3,36 @@
 import { useEffect, useRef } from "react";
 
 import { formatJalali, formatNumber, formatPercent } from "@/lib/fa";
-import { STATE_LABEL } from "@/lib/memory";
-import { useWord, type FieldPoint } from "@/lib/memory-api";
+import { STATE_LABEL, type FieldState } from "@/lib/memory";
+import { useWord } from "@/lib/memory-api";
 
-import { CardBack } from "../study/study-card";
+import { CardBack, type CardTab } from "../study/study-card";
+
+/** What the drawer shows about a word; a word not started yet has no card and no numbers. */
+export type DrawerCard = {
+  word_id: number;
+  lemma: string;
+  card_id: number | null;
+  state: FieldState | null;
+  retrievability: number | null;
+  due: string | null;
+  stability: number | null;
+};
 
 /**
- * A studied card, opened from the Memory Field: today's numbers, then the card back on its
- * «حافظه‌ی من» tab. A modal <dialog> (focus trap, Escape, inert page for free): a bottom sheet
- * on phones, a panel at the inline end on wider screens.
+ * A word opened from the Memory Field or the Words page: today's numbers, then the card back
+ * (on its «حافظه‌ی من» tab by default). A modal <dialog> (focus trap, Escape, inert page for
+ * free): a bottom sheet on phones, a panel at the inline end on wider screens.
  */
-export function CardDrawer({ point, onClose }: { point: FieldPoint | null; onClose: () => void }) {
+export function CardDrawer({
+  point,
+  onClose,
+  initialTab = "memory",
+}: {
+  point: DrawerCard | null;
+  onClose: () => void;
+  initialTab?: CardTab;
+}) {
   const dialog = useRef<HTMLDialogElement>(null);
   const word = useWord(point?.word_id);
 
@@ -38,10 +57,10 @@ export function CardDrawer({ point, onClose }: { point: FieldPoint | null; onClo
             <span className="flex items-center gap-2 text-caption text-ink-muted">
               <span
                 aria-hidden="true"
-                className="size-3 rounded-full"
-                style={{ background: `var(--mf-${point.state})` }}
+                className={`size-3 rounded-full ${point.state ? "" : "border border-ink-muted"}`}
+                style={point.state ? { background: `var(--mf-${point.state})` } : undefined}
               />
-              {STATE_LABEL[point.state]}
+              {point.state ? STATE_LABEL[point.state] : "هنوز شروع نشده"}
             </span>
             <button
               type="button"
@@ -52,17 +71,31 @@ export function CardDrawer({ point, onClose }: { point: FieldPoint | null; onClo
             </button>
           </div>
 
-          <dl className="grid grid-cols-3 gap-3 rounded-control border border-line p-3 text-center">
-            <Stat label="یادآوری امروز" value={formatPercent(point.retrievability)} />
-            <Stat label="مرور بعدی" value={formatJalali(point.due, { month: "long", day: "numeric" })} />
-            <Stat
-              label="پایداری"
-              value={point.stability < 1 ? "کمتر از ۱ روز" : `${formatNumber(Math.round(point.stability))} روز`}
-            />
-          </dl>
+          {point.card_id !== null && (
+            <dl className="grid grid-cols-3 gap-3 rounded-control border border-line p-3 text-center">
+              <Stat
+                label="یادآوری امروز"
+                value={point.retrievability === null ? "—" : formatPercent(point.retrievability)}
+              />
+              <Stat
+                label="مرور بعدی"
+                value={point.due ? formatJalali(point.due, { month: "long", day: "numeric" }) : "—"}
+              />
+              <Stat
+                label="پایداری"
+                value={
+                  point.stability === null
+                    ? "—"
+                    : point.stability < 1
+                      ? "کمتر از ۱ روز"
+                      : `${formatNumber(Math.round(point.stability))} روز`
+                }
+              />
+            </dl>
+          )}
 
           {word.data ? (
-            <CardBack word={word.data} cardId={point.card_id} initialTab="memory" className="" />
+            <CardBack word={word.data} cardId={point.card_id} initialTab={initialTab} className="" />
           ) : word.isError ? (
             <p className="text-ink-muted">کارت بارگذاری نشد.</p>
           ) : (

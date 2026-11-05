@@ -1,5 +1,7 @@
 """Study session: today's queue and reviews. Scheduling rules live in services/srs.py."""
-from fastapi import APIRouter, HTTPException, status
+from typing import Annotated
+
+from fastapi import APIRouter, HTTPException, Query, status
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
@@ -46,16 +48,20 @@ def _new_word_ids(db: Session, user: User, limit: int) -> list[int]:
 
 
 @router.get("/queue", response_model=QueueOut, responses=AUTH)
-def study_queue(user: CurrentUser, db: DbDep) -> QueueOut:
+def study_queue(user: CurrentUser, db: DbDep,
+                extra: Annotated[int, Query(ge=0, le=srs.EXTRA_MAX)] = 0) -> QueueOut:
     """Due cards (oldest first, due before the end of today) then new words up to the daily goal;
-    at most srs.SESSION_CAP items."""
+    at most srs.SESSION_CAP items. `extra` adds that many new words beyond what is left of the
+    goal ("learn more" after the goal is met)."""
     now = utcnow()
     due_rows = list(db.scalars(
         select(UserCard).where(UserCard.user_id == user.id, UserCard.due < stats.day_end(now))
         .order_by(UserCard.due).limit(srs.SESSION_CAP)))
     started = new_today(db, user.id, now)
-    new_ids = _new_word_ids(db, user, srs.new_quota(user.daily_goal, started, len(due_rows)))
-    due_rows, new_ids = srs.build_queue(due_rows, new_ids, user.daily_goal, started)
+    quota = srs.new_quota(user.daily_goal, started, len(due_rows), extra=extra)
+    candidates = _new_word_ids(db, user, quota + 1)  # one more tells whether more are left
+    due_rows, new_ids = srs.build_queue(due_rows, candidates, user.daily_goal, started,
+                                        extra=extra)
 
     words = word_outs(db, db.scalars(select(Word).where(
         Word.id.in_([c.word_id for c in due_rows] + new_ids))))
@@ -71,7 +77,8 @@ def study_queue(user: CurrentUser, db: DbDep) -> QueueOut:
         for w in new_ids
     ]
     return QueueOut(items=items, due_count=len(due_rows), new_count=len(new_ids),
-                    new_today=started, daily_goal=user.daily_goal)
+                    new_today=started, daily_goal=user.daily_goal,
+                    more_available=len(candidates) > len(new_ids))
 
 
 @router.post("/review", response_model=ReviewOut,

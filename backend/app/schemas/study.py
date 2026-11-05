@@ -32,6 +32,7 @@ class QueueOut(BaseModel):
     new_count: int
     new_today: int  # new words already started today
     daily_goal: int
+    more_available: bool  # the bank has new words beyond this queue ("learn more" can offer them)
 
 
 class ReviewIn(BaseModel):

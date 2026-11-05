@@ -67,6 +67,14 @@ def test_build_queue_order_and_caps():
     assert len(got_due) == srs.SESSION_CAP and got_new == []
 
 
+def test_new_quota_with_extra_words():
+    assert srs.new_quota(5, 5, 0) == 0  # goal met
+    assert srs.new_quota(5, 5, 0, extra=1) == 1  # "learn one more"
+    assert srs.new_quota(5, 7, 0, extra=5) == 5  # past the goal: extra counts from here
+    assert srs.new_quota(5, 2, 0, extra=5) == 8  # what's left of the goal, plus extra
+    assert srs.new_quota(5, 0, 48, extra=10) == 2  # still within the session cap
+
+
 def test_field_state():
     assert srs.field_state(NOW, 100, None, NOW) == "due"
     later = NOW + timedelta(days=1)

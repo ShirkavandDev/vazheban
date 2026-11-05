@@ -1,7 +1,8 @@
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 
 import { api, ApiError, unwrap, type Schemas } from "@/lib/api/client";
 import { meKey } from "@/lib/auth";
+import { useClientQuery } from "@/lib/query";
 
 import type { Rating } from "./study";
 
@@ -12,11 +13,16 @@ export type Word = Schemas["WordOut"];
 
 export const queueKey = ["study", "queue"] as const;
 
+/** "Learn more": `count` new words beyond the daily goal; each request gets a new `round`. */
+export type More = { count: number; round: number };
+export const NO_MORE: More = { count: 0, round: 0 };
+
 /** Today's queue. A session copies it once, so it never refetches by itself. */
-export function useQueue(enabled: boolean) {
-  return useQuery({
-    queryKey: queueKey,
-    queryFn: () => unwrap(api.GET("/study/queue")),
+export function useQueue(enabled: boolean, more: More = NO_MORE) {
+  return useClientQuery({
+    queryKey: [...queueKey, more.count, more.round],
+    queryFn: () =>
+      unwrap(api.GET("/study/queue", { params: { query: more.count > 0 ? { extra: more.count } : {} } })),
     enabled,
     staleTime: Infinity,
   });
@@ -39,10 +45,10 @@ export async function sendReview(wordId: number, rating: Rating, elapsedMs: numb
 }
 
 export const useBanks = () =>
-  useQuery({ queryKey: ["banks"], queryFn: () => unwrap(api.GET("/banks")), staleTime: Infinity });
+  useClientQuery({ queryKey: ["banks"], queryFn: () => unwrap(api.GET("/banks")), staleTime: Infinity });
 
 export const useOverview = (enabled = true) =>
-  useQuery({
+  useClientQuery({
     queryKey: ["stats", "overview"],
     queryFn: () => unwrap(api.GET("/stats/overview")),
     enabled,

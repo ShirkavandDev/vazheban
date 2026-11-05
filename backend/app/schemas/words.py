@@ -1,3 +1,6 @@
+from datetime import datetime
+from typing import Literal
+
 from pydantic import BaseModel
 
 
@@ -46,3 +49,24 @@ class WordOut(BaseModel):
     family: list[str]
     freq_rank: int
     banks: list[BankRef]
+
+
+class MyWordOut(BaseModel):
+    """One of the learner's words (a card), for the Words page."""
+
+    word_id: int
+    card_id: int
+    lemma: str
+    pos: str
+    fa_meanings: list[str]  # first two
+    state: Literal["due", "mastered", "learning", "review"]  # as in the Memory Field, now
+    maturity: Literal["learning", "review", "mastered"]  # ignoring whether it is due
+    due: datetime
+    due_today: bool  # due before the end of today (Tehran): in today's review
+    retrievability: float | None  # recall probability now; null before the first review
+    stability: float | None
+    reps: int
+    lapses: int
+    known_from_placement: bool
+    created_at: datetime
+    last_review: datetime | None

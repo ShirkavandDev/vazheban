@@ -8,15 +8,17 @@ import { useEffect } from "react";
 import { useLogout, useMe } from "@/lib/auth";
 import { applyTheme } from "@/lib/theme";
 
-import { LogoutIcon, MemoryIcon, ReviewIcon, SettingsIcon, TodayIcon, WordsIcon } from "./icons";
+import { ExamIcon, HelpIcon, LogoutIcon, MemoryIcon, ReviewIcon, SettingsIcon, TodayIcon, WordsIcon } from "./icons";
 import { Logo, LogoMark } from "./logo";
 import { ThemeToggle } from "./theme-toggle";
 
-// Hick's law: four destinations, no more.
+// Hick's law: five destinations at most (the phone tab bar's limit). Guide and settings sit
+// with the account controls.
 const NAV = [
   { href: "/dashboard", label: "امروز", Icon: TodayIcon },
   { href: "/study", label: "مرور", Icon: ReviewIcon },
   { href: "/words", label: "واژه‌ها", Icon: WordsIcon },
+  { href: "/exam", label: "آزمون", Icon: ExamIcon },
   { href: "/memory", label: "حافظه", Icon: MemoryIcon },
 ] as const;
 
@@ -47,21 +49,25 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     </button>
   );
 
-  const onSettings = isActive(pathname, "/settings");
-  const settingsLink = (
-    <Link
-      prefetch={false}
-      href="/settings"
-      aria-label="تنظیمات"
-      title="تنظیمات"
-      aria-current={onSettings ? "page" : undefined}
-      className={`flex size-11 items-center justify-center rounded-full transition-colors duration-(--dur-press) hover:bg-tile-soft hover:text-ink ${
-        onSettings ? "bg-tile-soft text-tile" : "text-ink-muted"
-      }`}
-    >
-      <SettingsIcon />
-    </Link>
-  );
+  const iconLink = (href: string, label: string, Icon: typeof SettingsIcon) => {
+    const current = isActive(pathname, href);
+    return (
+      <Link
+        prefetch={false}
+        href={href}
+        aria-label={label}
+        title={label}
+        aria-current={current ? "page" : undefined}
+        className={`flex size-11 items-center justify-center rounded-full transition-colors duration-(--dur-press) hover:bg-tile-soft hover:text-ink ${
+          current ? "bg-tile-soft text-tile" : "text-ink-muted"
+        }`}
+      >
+        <Icon />
+      </Link>
+    );
+  };
+  const settingsLink = iconLink("/settings", "تنظیمات", SettingsIcon);
+  const guideLink = iconLink("/guide", "راهنما", HelpIcon);
 
   return (
     <div className="min-h-dvh md:ps-(--rail-width)">
@@ -73,12 +79,13 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         <Link prefetch={false} href="/dashboard" aria-label="واژه‌بان، صفحه‌ی امروز" className="mb-8 rounded-full p-2">
           <LogoMark size={32} />
         </Link>
-        <ul className="flex flex-col gap-2">
+        <ul className="flex flex-col gap-1">
           {NAV.map((item) => (
             <NavItem key={item.href} {...item} active={isActive(pathname, item.href)} group="rail" />
           ))}
         </ul>
         <div className="mt-auto flex flex-col items-center gap-1">
+          {guideLink}
           {settingsLink}
           <ThemeToggle save />
           {logoutButton("")}
@@ -91,6 +98,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <Logo size={26} />
         </Link>
         <div className="flex items-center">
+          {guideLink}
           {settingsLink}
           <ThemeToggle save />
           {logoutButton("")}
@@ -106,7 +114,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
         aria-label="بخش‌های اصلی"
         className="fixed inset-x-0 bottom-0 z-20 border-t border-line bg-paper pb-[env(safe-area-inset-bottom)] md:hidden"
       >
-        <ul className="grid h-(--tabbar-height) grid-cols-4">
+        <ul className="grid h-(--tabbar-height) grid-cols-5">
           {NAV.map((item) => (
             <NavItem key={item.href} {...item} active={isActive(pathname, item.href)} group="tabs" />
           ))}

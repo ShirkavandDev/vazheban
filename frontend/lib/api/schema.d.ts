@@ -192,7 +192,8 @@ export interface paths {
         /**
          * Study Queue
          * @description Due cards (oldest first, due before the end of today) then new words up to the daily goal;
-         *     at most srs.SESSION_CAP items.
+         *     at most srs.SESSION_CAP items. `extra` adds that many new words beyond what is left of the
+         *     goal ("learn more" after the goal is met).
          */
         get: operations["study_queue"];
         put?: never;
@@ -274,6 +275,125 @@ export interface paths {
         get: operations["card_history"];
         put?: never;
         post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/me/words": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * My Words
+         * @description Every card with its state and recall now, newest first.
+         */
+        get: operations["my_words"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/exams": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Exams Overview */
+        get: operations["exams_overview"];
+        put?: never;
+        /**
+         * Create Exam
+         * @description A new exam: `size` of the learner's words picked by `scope`, or exactly `word_ids`.
+         */
+        post: operations["create_exam"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/exams/{exam_id}/answers": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Answer Exam
+         * @description Grade one answer at once, so the page can show right/wrong straight away.
+         */
+        post: operations["answer_exam"];
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/exams/{exam_id}/items/{item_id}/audio": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /**
+         * Exam Audio
+         * @description The pronunciation for a listening question, under a name that doesn't give it away.
+         */
+        get: operations["exam_audio"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/exams/{exam_id}": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        /** Exam Result */
+        get: operations["exam_result"];
+        put?: never;
+        post?: never;
+        delete?: never;
+        options?: never;
+        head?: never;
+        patch?: never;
+        trace?: never;
+    };
+    "/exams/{exam_id}/review-wrong": {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        get?: never;
+        put?: never;
+        /**
+         * Review Wrong
+         * @description Bring the words missed in this exam into today's review (due now). FSRS handles the
+         *     early review normally; nothing else about the card changes.
+         */
+        post: operations["review_wrong"];
         delete?: never;
         options?: never;
         head?: never;
@@ -398,6 +518,201 @@ export interface components {
             estimate_low: number;
             /** Estimate High */
             estimate_high: number;
+        };
+        /** ExamAnswerIn */
+        ExamAnswerIn: {
+            /** Item Id */
+            item_id: number;
+            /** Answer */
+            answer: string;
+            /** Elapsed Ms */
+            elapsed_ms?: number | null;
+        };
+        /** ExamAnswerOut */
+        ExamAnswerOut: {
+            /** Item Id */
+            item_id: number;
+            /** Correct */
+            correct: boolean;
+            /** Typo */
+            typo: boolean;
+            /** Answer */
+            answer: string;
+            word: components["schemas"]["ExamWordOut"];
+            /** Answered */
+            answered: number;
+            /** Score */
+            score: number;
+            /** Total */
+            total: number;
+            /** Finished */
+            finished: boolean;
+        };
+        /** ExamCreate */
+        ExamCreate: {
+            /**
+             * Scope
+             * @default all
+             * @enum {string}
+             */
+            scope: "all" | "weak" | "recent";
+            /**
+             * Mode
+             * @default mixed
+             * @enum {string}
+             */
+            mode: "mixed" | "meaning" | "word" | "listen" | "spell";
+            /**
+             * Size
+             * @default 10
+             */
+            size: number;
+            /** Word Ids */
+            word_ids?: number[] | null;
+        };
+        /** ExamOut */
+        ExamOut: {
+            /** Id */
+            id: number;
+            /** Scope */
+            scope: string;
+            /**
+             * Mode
+             * @enum {string}
+             */
+            mode: "mixed" | "meaning" | "word" | "listen" | "spell";
+            /** Total */
+            total: number;
+            /** Questions */
+            questions: components["schemas"]["ExamQuestion"][];
+        };
+        /**
+         * ExamPrompt
+         * @description What a question shows; which fields are set depends on the kind.
+         */
+        ExamPrompt: {
+            /** Lemma */
+            lemma?: string | null;
+            /** Ipa */
+            ipa?: string | null;
+            /** Pos */
+            pos?: string | null;
+            /** Meanings */
+            meanings?: string[] | null;
+            /** Audio */
+            audio?: boolean | null;
+            /** Sentence */
+            sentence?: string | null;
+            /** Translation */
+            translation?: string | null;
+            /** First Letter */
+            first_letter?: string | null;
+            /** Length */
+            length?: number | null;
+        };
+        /** ExamQuestion */
+        ExamQuestion: {
+            /** Item Id */
+            item_id: number;
+            /** Position */
+            position: number;
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "meaning" | "word" | "listen" | "blank" | "spell";
+            prompt: components["schemas"]["ExamPrompt"];
+            /** Options */
+            options: string[] | null;
+        };
+        /** ExamResultItem */
+        ExamResultItem: {
+            /** Item Id */
+            item_id: number;
+            /** Position */
+            position: number;
+            /**
+             * Kind
+             * @enum {string}
+             */
+            kind: "meaning" | "word" | "listen" | "blank" | "spell";
+            word: components["schemas"]["ExamWordOut"];
+            /** Given */
+            given: string | null;
+            /** Correct */
+            correct: boolean | null;
+            /** Typo */
+            typo: boolean;
+        };
+        /** ExamResultOut */
+        ExamResultOut: {
+            /** Id */
+            id: number;
+            /** Scope */
+            scope: string;
+            /**
+             * Mode
+             * @enum {string}
+             */
+            mode: "mixed" | "meaning" | "word" | "listen" | "spell";
+            /** Total */
+            total: number;
+            /** Correct */
+            correct: number;
+            /**
+             * Created At
+             * Format: date-time
+             */
+            created_at: string;
+            /** Finished At */
+            finished_at: string | null;
+            /** Items */
+            items: components["schemas"]["ExamResultItem"][];
+        };
+        /** ExamSummary */
+        ExamSummary: {
+            /** Id */
+            id: number;
+            /** Scope */
+            scope: string;
+            /**
+             * Mode
+             * @enum {string}
+             */
+            mode: "mixed" | "meaning" | "word" | "listen" | "spell";
+            /** Total */
+            total: number;
+            /** Correct */
+            correct: number;
+            /**
+             * Finished At
+             * Format: date-time
+             */
+            finished_at: string;
+        };
+        /** ExamWordOut */
+        ExamWordOut: {
+            /** Word Id */
+            word_id: number;
+            /** Card Id */
+            card_id: number | null;
+            /** Lemma */
+            lemma: string;
+            /** Fa Meanings */
+            fa_meanings: string[];
+        };
+        /** ExamsOverview */
+        ExamsOverview: {
+            /** Eligible */
+            eligible: number;
+            /** Recent */
+            recent: number;
+            /** Min Words */
+            min_words: number;
+            /** History */
+            history: components["schemas"]["ExamSummary"][];
+            /** Best Streak */
+            best_streak: number;
         };
         /** FieldPoint */
         FieldPoint: {
@@ -526,6 +841,8 @@ export interface components {
             study_lesson?: number | null;
             /** Audio Autoplay */
             audio_autoplay?: boolean | null;
+            /** Sound Effects */
+            sound_effects?: boolean | null;
             /** Onboarded */
             onboarded?: true | null;
         };
@@ -540,6 +857,56 @@ export interface components {
             points: components["schemas"]["FieldPoint"][];
             /** Curve */
             curve: components["schemas"]["CurvePoint"][];
+        };
+        /**
+         * MyWordOut
+         * @description One of the learner's words (a card), for the Words page.
+         */
+        MyWordOut: {
+            /** Word Id */
+            word_id: number;
+            /** Card Id */
+            card_id: number;
+            /** Lemma */
+            lemma: string;
+            /** Pos */
+            pos: string;
+            /** Fa Meanings */
+            fa_meanings: string[];
+            /**
+             * State
+             * @enum {string}
+             */
+            state: "due" | "mastered" | "learning" | "review";
+            /**
+             * Maturity
+             * @enum {string}
+             */
+            maturity: "learning" | "review" | "mastered";
+            /**
+             * Due
+             * Format: date-time
+             */
+            due: string;
+            /** Due Today */
+            due_today: boolean;
+            /** Retrievability */
+            retrievability: number | null;
+            /** Stability */
+            stability: number | null;
+            /** Reps */
+            reps: number;
+            /** Lapses */
+            lapses: number;
+            /** Known From Placement */
+            known_from_placement: boolean;
+            /**
+             * Created At
+             * Format: date-time
+             */
+            created_at: string;
+            /** Last Review */
+            last_review: string | null;
         };
         /** OptionOut */
         OptionOut: {
@@ -652,6 +1019,8 @@ export interface components {
             new_today: number;
             /** Daily Goal */
             daily_goal: number;
+            /** More Available */
+            more_available: boolean;
         };
         /** RegisterIn */
         RegisterIn: {
@@ -703,6 +1072,11 @@ export interface components {
             requeue_in: number | null;
             intervals: components["schemas"]["Intervals"];
         };
+        /** ReviewWrongOut */
+        ReviewWrongOut: {
+            /** Moved */
+            moved: number;
+        };
         /** Stage1ItemOut */
         Stage1ItemOut: {
             /** Item Id */
@@ -734,6 +1108,8 @@ export interface components {
             onboarded: boolean;
             /** Audio Autoplay */
             audio_autoplay: boolean;
+            /** Sound Effects */
+            sound_effects: boolean;
             /**
              * Created At
              * Format: date-time
@@ -1215,7 +1591,9 @@ export interface operations {
     };
     study_queue: {
         parameters: {
-            query?: never;
+            query?: {
+                extra?: number;
+            };
             header?: never;
             path?: never;
             cookie?: never;
@@ -1237,6 +1615,15 @@ export interface operations {
                     [name: string]: unknown;
                 };
                 content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
             };
         };
     };
@@ -1380,6 +1767,297 @@ export interface operations {
                 content?: never;
             };
             /** @description card_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    my_words: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["MyWordOut"][];
+                };
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    exams_overview: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExamsOverview"];
+                };
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+        };
+    };
+    create_exam: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path?: never;
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ExamCreate"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            201: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExamOut"];
+                };
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description not_enough_words */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    answer_exam: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                exam_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody: {
+            content: {
+                "application/json": components["schemas"]["ExamAnswerIn"];
+            };
+        };
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExamAnswerOut"];
+                };
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description exam_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description already_answered */
+            409: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    exam_audio: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                exam_id: number;
+                item_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description exam_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    exam_result: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                exam_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ExamResultOut"];
+                };
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description exam_not_found */
+            404: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description Validation Error */
+            422: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["HTTPValidationError"];
+                };
+            };
+        };
+    };
+    review_wrong: {
+        parameters: {
+            query?: never;
+            header?: never;
+            path: {
+                exam_id: number;
+            };
+            cookie?: never;
+        };
+        requestBody?: never;
+        responses: {
+            /** @description Successful Response */
+            200: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content: {
+                    "application/json": components["schemas"]["ReviewWrongOut"];
+                };
+            };
+            /** @description not_authenticated */
+            401: {
+                headers: {
+                    [name: string]: unknown;
+                };
+                content?: never;
+            };
+            /** @description exam_not_found */
             404: {
                 headers: {
                     [name: string]: unknown;

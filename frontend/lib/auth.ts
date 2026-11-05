@@ -1,8 +1,9 @@
-import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
+import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 
 import { api, ApiError, unwrap, type Schemas, type Theme, type User } from "@/lib/api/client";
 import { claimGuestPlacement } from "@/lib/placement-api";
+import { useClientQuery } from "@/lib/query";
 
 export const meKey = ["me"] as const;
 
@@ -10,7 +11,7 @@ export type Credentials = { username: string; password: string };
 
 /** The signed-in user. A 401 means the session cookie is missing or expired. */
 export function useMe() {
-  return useQuery({
+  return useClientQuery({
     queryKey: meKey,
     queryFn: () => unwrap(api.GET("/me")),
     retry: (count, error) => !(error instanceof ApiError && error.status < 500) && count < 2,
@@ -82,7 +83,7 @@ export type MePatch = Schemas["MePatch"];
 
 /**
  * Saves account settings. Optimistic: /me shows the change at once and rolls back on failure.
- * A new daily goal changes today's queue, so that is refetched.
+ * A new daily goal or source of new words changes today's queue, so that is refetched.
  */
 export function useUpdateMe() {
   const queryClient = useQueryClient();
@@ -99,7 +100,7 @@ export function useUpdateMe() {
     },
     onSuccess: (user, patch) => {
       queryClient.setQueryData(meKey, user);
-      if (patch.daily_goal !== undefined) {
+      if (patch.daily_goal !== undefined || patch.study_bank !== undefined || patch.study_lesson !== undefined) {
         void queryClient.invalidateQueries({ queryKey: ["study", "queue"] });
         void queryClient.invalidateQueries({ queryKey: ["stats", "overview"] });
       }

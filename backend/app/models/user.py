@@ -1,6 +1,6 @@
 from datetime import datetime
 
-from sqlalchemy import String, false
+from sqlalchemy import String, false, true
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.db import Base, UTCDateTime, utcnow
@@ -19,6 +19,8 @@ class User(Base):
     study_lesson: Mapped[int | None]  # first lesson (504) / level (ngsl) to take new words from
     # pronounce each new card face in a study session (F13)
     audio_autoplay: Mapped[bool] = mapped_column(default=False, server_default=false())
+    # short chimes on right/wrong answers in exams
+    sound_effects: Mapped[bool] = mapped_column(default=True, server_default=true())
     created_at: Mapped[datetime] = mapped_column(UTCDateTime, default=utcnow)
     # set when the user finished onboarding (bank + daily goal, F12)
     onboarded_at: Mapped[datetime | None] = mapped_column(UTCDateTime)

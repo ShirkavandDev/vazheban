@@ -33,6 +33,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S8 | ✅ | Landing `/`, /dashboard (due CTA, counts, vocab trend, Jalali heatmap, bank progress), /settings; 22 e2e, 22 unit, 56 backend |
 | S9 | ✅ | Polish: unslop pass, a11y/responsive audit (axe clean at 360–1280), PWA manifest + icons, smoke e2e, Lighthouse mobile ≥ 90; 24 e2e, 22 unit |
 | S10 | ✅ | Curated 504 data: 42 lesson files (meanings, definition, original example + Persian, family) override automatic fields; validator checks; 56 backend, 5 data tests |
+| S10b | ✅ | Feedback pass: hydration fix, /words (my words + banks), learn more past the goal, exams (5 kinds, instant feedback + sound), /guide; 74 backend, 30 unit, 28 e2e |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -157,10 +158,25 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - User spot-checked ~180 entries across 6 batches; observant got a third meaning on request.
   NGSL words still use automatic meanings and have no examples.
 
+### S10b notes
+- Fixed: hydration mismatch on /dashboard and /settings, and React's "script tag" warning on client
+  navigation (`lib/query.ts`: `useClientQuery`, `useHydrated`). Every data hook uses it now.
+- /words was a placeholder; now «واژه‌های من» (filter/search/sort, card drawer) and «بانک‌های واژه»
+  (per-lesson status, «یادگیری از این درس»). API: `GET /me/words`.
+- Learn more: `GET /study/queue?extra=N`, `more_available`; asked at the end of a session and on
+  the empty /study page (۱ / ۵ / ۱۰ more). Dashboard links to it when today is done.
+- /exam: `GET/POST /exams`, `POST /exams/{id}/answers`, `GET /exams/{id}`, `POST
+  /exams/{id}/review-wrong`, per-item audio. Migration `0005` (exams, exam_items,
+  users.sound_effects). Exams never change FSRS state unless the user adds missed words to today.
+- /guide added; nav has five items. Details: docs/notes/S10b.md.
+
 ## Next session
 S11: deploy to the VPS (PLAN.md §S11). Needs the VPS bought, Ubuntu 24.04, SSH access.
 
 ## Known issues / TODO
+- Run `uv run python -m app.seed` (or restart the backend) on the VPS/any old DB: migration 0005.
+- `uvicorn --reload` on this PC hung after its first reload (old code kept serving, no error).
+  If an API change seems ignored, restart the backend without `--reload`.
 - Memory Field: a card turns "due" on its whole-day due date while its dot height comes from the
   continuous curve, so a few due dots sit just above the 90% line. Expected; see docs/notes/S7.md.
 - The demo user's due count drifts as real days pass; re-run `app.demo_seed` before a demo/promo.

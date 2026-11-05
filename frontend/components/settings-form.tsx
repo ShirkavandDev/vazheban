@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useId } from "react";
 
 import type { Theme } from "@/lib/api/client";
@@ -29,6 +30,7 @@ export function SettingsForm() {
   const { data: me } = useMe();
   const update = useUpdateMe();
   const autoplayId = useId();
+  const soundId = useId();
 
   if (!me) return <div className="h-80 rounded-card border border-line bg-surface" aria-busy="true" aria-label="در حال بارگذاری" />;
 
@@ -73,45 +75,75 @@ export function SettingsForm() {
         ))}
       </Group>
 
-      <section className="flex items-center justify-between gap-4 rounded-card border border-line bg-surface p-5">
-        <div>
-          <label htmlFor={autoplayId} className="font-semibold">
-            پخش خودکار تلفظ
-          </label>
-          <p id={`${autoplayId}-hint`} className="text-caption text-ink-muted">
-            با آمدن هر کارت در مرور، تلفظ واژه یک بار پخش می‌شود.
-          </p>
-        </div>
-        <button
-          id={autoplayId}
-          type="button"
-          role="switch"
-          aria-checked={me.audio_autoplay}
-          aria-describedby={`${autoplayId}-hint`}
-          onClick={() => save({ audio_autoplay: !me.audio_autoplay })}
-          className="flex min-h-11 shrink-0 items-center"
-        >
-          <span
-            className={`relative h-7 w-12 rounded-full transition-colors duration-(--dur-ui) ${
-              me.audio_autoplay ? "bg-tile" : "bg-line"
-            }`}
-          >
-            <span
-              className={`absolute top-1 size-5 rounded-full bg-surface shadow transition-[inset-inline-start] duration-(--dur-ui) ${
-                me.audio_autoplay ? "start-6" : "start-1"
-              }`}
-            />
-          </span>
-        </button>
-      </section>
+      <Switch
+        id={autoplayId}
+        label="پخش خودکار تلفظ"
+        hint="با آمدن هر کارت در مرور، تلفظ واژه یک بار پخش می‌شود."
+        checked={me.audio_autoplay}
+        onChange={(on) => save({ audio_autoplay: on })}
+      />
+      <Switch
+        id={soundId}
+        label="صدای بازخورد در آزمون"
+        hint="یک صدای کوتاه و آرام برای پاسخ درست یا نادرست."
+        checked={me.sound_effects}
+        onChange={(on) => save({ sound_effects: on })}
+      />
 
       <p className="min-h-[1.8em] text-caption text-ink-muted" role="status">
         {update.isError ? "ذخیره نشد. اتصال را بررسی کنید و دوباره انتخاب کنید." : update.isSuccess ? "ذخیره شد." : ""}
       </p>
       <p className="text-caption text-ink-muted">
-        حساب: <bdi>{me.username}</bdi>
+        حساب: <bdi>{me.username}</bdi> ·{" "}
+        <Link href="/guide" className="text-tile underline">
+          راهنمای واژه‌بان
+        </Link>
       </p>
     </div>
+  );
+}
+
+function Switch({
+  id,
+  label,
+  hint,
+  checked,
+  onChange,
+}: {
+  id: string;
+  label: string;
+  hint: string;
+  checked: boolean;
+  onChange: (on: boolean) => void;
+}) {
+  return (
+    <section className="flex items-center justify-between gap-4 rounded-card border border-line bg-surface p-5">
+      <div>
+        <label htmlFor={id} className="font-semibold">
+          {label}
+        </label>
+        <p id={`${id}-hint`} className="text-caption text-ink-muted">
+          {hint}
+        </p>
+      </div>
+      <button
+        id={id}
+        type="button"
+        role="switch"
+        aria-checked={checked}
+        aria-describedby={`${id}-hint`}
+        onClick={() => onChange(!checked)}
+        className="flex min-h-11 shrink-0 items-center"
+      >
+        <span className={`relative h-7 w-12 rounded-full transition-colors duration-(--dur-ui) ${checked ? "bg-tile" : "bg-line"}`}>
+          <span
+            className={`absolute top-1 size-5 rounded-full bg-surface shadow transition-[inset-inline-start] duration-(--dur-ui) ${
+              checked ? "start-6" : "start-1"
+            }`}
+          />
+        </span>
+      </button>
+    </section>
   );
 }
 

@@ -33,6 +33,7 @@ class UserOut(BaseModel):
     study_lesson: int | None
     onboarded: bool  # false until the first bank + daily goal choice (F12)
     audio_autoplay: bool
+    sound_effects: bool
     created_at: datetime
 
 
@@ -42,4 +43,5 @@ class MePatch(BaseModel):
     study_bank: StudyBank | None = None
     study_lesson: int | None = Field(default=None, ge=1, le=42)
     audio_autoplay: bool | None = None
+    sound_effects: bool | None = None
     onboarded: Literal[True] | None = None  # marks onboarding done; can't be undone

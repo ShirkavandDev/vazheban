@@ -5,8 +5,10 @@ import { useEffect, useRef } from "react";
 
 import { formatNumber } from "@/lib/fa";
 import { RATINGS, type Rating } from "@/lib/study";
+import type { Queue } from "@/lib/study-api";
 
 import { Button, buttonClass } from "../button";
+import { LearnMore } from "./learn-more";
 
 export type Tally = {
   ratings: Record<Rating, number>;
@@ -17,11 +19,22 @@ export type Tally = {
 
 const bar: Record<Rating, string> = { 1: "bg-pomegranate", 2: "bg-ink-muted", 3: "bg-tile", 4: "bg-saffron" };
 
-/** End of a session: what was done, calmly. No confetti. */
-export function SessionSummary({ tally, onRestart }: { tally: Tally; onRestart: () => void }) {
+/** End of a session: what was done, calmly, and an offer to learn more. No confetti. */
+export function SessionSummary({
+  tally,
+  queue,
+  onRestart,
+  onMore,
+}: {
+  tally: Tally;
+  queue: Queue;
+  onRestart: () => void;
+  onMore: (count: number) => void;
+}) {
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => heading.current?.focus(), []);
   const total = RATINGS.reduce((sum, r) => sum + tally.ratings[r.value], 0);
+  const goalMet = queue.new_today + tally.newWords >= queue.daily_goal;
 
   return (
     <section className="flex flex-col gap-6 py-4">
@@ -60,9 +73,14 @@ export function SessionSummary({ tally, onRestart }: { tally: Tally; onRestart: 
         </figure>
       )}
 
+      {queue.more_available && <LearnMore goal={queue.daily_goal} goalMet={goalMet} onMore={onMore} />}
+
       <div className="flex flex-wrap gap-3">
-        <Link href="/dashboard" className={buttonClass("primary", "lg")}>
+        <Link href="/dashboard" className={buttonClass(queue.more_available ? "secondary" : "primary", "lg")}>
           برگشت به امروز
+        </Link>
+        <Link href="/exam" className={buttonClass("ghost", "lg")}>
+          آزمون بدهید
         </Link>
         <Button variant="ghost" size="lg" onClick={onRestart}>
           کارت تازه‌ای مانده؟

@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 
-import { ComingSoon } from "@/components/coming-soon";
+import { WordsPage } from "@/components/words/words-page";
+import { EarlyApi } from "@/lib/preload-api";
 
 export const metadata: Metadata = { title: "واژه‌ها" };
 
-export default function WordsPage() {
+export default function Page() {
   return (
-    <ComingSoon title="واژه‌ها">
-      فهرست واژه‌های بانک ۵۰۴ و <bdi>NGSL</bdi> اینجا می‌آید، با وضعیت هر واژه برای شما.
-    </ComingSoon>
+    <>
+      <EarlyApi paths={["/me/words"]} />
+      <WordsPage />
+    </>
   );
 }

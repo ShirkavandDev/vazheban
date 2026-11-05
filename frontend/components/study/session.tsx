@@ -103,7 +103,15 @@ function reducer(state: State, action: Action): State {
 }
 
 /** F6: one card at a time; ratings save in the background, in order. */
-export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: () => void }) {
+export function StudySession({
+  queue,
+  onRestart,
+  onMore,
+}: {
+  queue: Queue;
+  onRestart: () => void;
+  onMore: (count: number) => void;
+}) {
   const [state, dispatch] = useReducer(reducer, queue, init);
   const queryClient = useQueryClient();
   const item = state.items[state.cursor];
@@ -146,10 +154,13 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
     speakFront();
   }, [itemKey]);
 
-  // Finished and saved: the dashboard numbers are stale now.
+  // Finished and saved: the dashboard numbers, the word list and exam counts are stale now.
   const settled = done && state.pending === 0;
   useEffect(() => {
-    if (settled) void queryClient.invalidateQueries({ queryKey: ["stats"] });
+    if (!settled) return;
+    void queryClient.invalidateQueries({ queryKey: ["stats"] });
+    void queryClient.invalidateQueries({ queryKey: ["words", "mine"] });
+    void queryClient.invalidateQueries({ queryKey: ["exams"] });
   }, [settled, queryClient]);
 
   const onKey = useEffectEvent((event: KeyboardEvent) => {
@@ -195,7 +206,7 @@ export function StudySession({ queue, onRestart }: { queue: Queue; onRestart: ()
     return (
       <div className="flex flex-col gap-4">
         {failedNote}
-        <SessionSummary tally={state.tally} onRestart={onRestart} />
+        <SessionSummary tally={state.tally} queue={queue} onRestart={onRestart} onMore={onMore} />
       </div>
     );
   }

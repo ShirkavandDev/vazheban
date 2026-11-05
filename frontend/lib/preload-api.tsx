@@ -1,3 +1,7 @@
+"use client";
+
+import { useHydrated } from "./query";
+
 /**
  * Early API GETs (S9). On slow 4G the study card and dashboard waited ~3 s for the JS to load
  * and hydrate before asking for their data. This inline script starts those GETs while the HTML
@@ -17,8 +21,13 @@ declare global {
   }
 }
 
-/** Server components: start these GETs (paths under /api) from the HTML. */
+/**
+ * Start these GETs (paths under /api) from the HTML. Only server HTML carries the script: after a
+ * client-side navigation it would never run, and React warns about creating a <script>.
+ */
 export function EarlyApi({ paths }: { paths: string[] }) {
+  const hydrated = useHydrated();
+  if (hydrated) return null;
   const urls = JSON.stringify(paths.map((p) => `/api${p}`));
   const code = `(function(e){${urls}.forEach(function(u){e[u]={at:performance.now(),response:fetch(u,{credentials:"same-origin"})}})})(window.__vbEarly=window.__vbEarly||{})`;
   return <script dangerouslySetInnerHTML={{ __html: code }} />;

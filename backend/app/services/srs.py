@@ -24,6 +24,7 @@ YOUNG_STABILITY = 21.0  # below this a card is "learning" in the Memory Field
 SESSION_WINDOW = timedelta(hours=3)  # reviews of a card this recent count as "this session"
 REQUEUE_GAP = (3, 5)  # an Again card comes back 3–5 positions later
 SESSION_CAP = 50
+EXTRA_MAX = 20  # "learn more" asks for at most this many new words beyond the daily goal
 PLACEMENT_STABILITY = 30.0  # days, for words known from the placement exam
 PLACEMENT_DIFFICULTY = 5.0
 PLACEMENT_DUE_DAYS = (7, 30)  # their first light check is spread over this range
@@ -140,17 +141,21 @@ def field_state(due: datetime, stability: float | None, mastered_at: datetime | 
     return "due" if due <= at else maturity(stability, mastered_at)
 
 
-def new_quota(daily_goal: int, new_today: int, due_count: int, cap: int = SESSION_CAP) -> int:
-    """New words still allowed in this session: what's left of today's goal, within the cap."""
-    return max(0, min(daily_goal - new_today, cap - due_count))
+def new_quota(daily_goal: int, new_today: int, due_count: int, cap: int = SESSION_CAP,
+              extra: int = 0) -> int:
+    """New words still allowed in this session: what's left of today's goal plus `extra` words
+    the learner asked for on top ("learn more"), within the cap."""
+    return max(0, min(max(0, daily_goal - new_today) + extra, cap - due_count))
 
 
 def build_queue[T, U](due: Sequence[T], new: Sequence[U], daily_goal: int, new_today: int,
                       cap: int = SESSION_CAP,
-                      due_key: Callable[[T], Any] = attrgetter("due")) -> tuple[list[T], list[U]]:
-    """Due cards first (oldest due first), then new words up to the daily goal; ≤ cap in total."""
+                      due_key: Callable[[T], Any] = attrgetter("due"),
+                      extra: int = 0) -> tuple[list[T], list[U]]:
+    """Due cards first (oldest due first), then new words up to the daily goal (+ extra);
+    ≤ cap in total."""
     due_part = sorted(due, key=due_key)[:cap]
-    return due_part, list(new)[:new_quota(daily_goal, new_today, len(due_part), cap)]
+    return due_part, list(new)[:new_quota(daily_goal, new_today, len(due_part), cap, extra)]
 
 
 def history_points(segments: Sequence[tuple[datetime, float]], end: datetime,

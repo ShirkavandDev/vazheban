@@ -98,3 +98,54 @@ export const SettingsIcon = (p: IconProps) => (
     <circle cx="8" cy="17" r="2" fill="var(--paper)" />
   </Icon>
 );
+
+/** A sheet with a tick and a cross: a self-test. */
+export const ExamIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <rect x="5" y="3.5" width="14" height="17" rx="2.5" />
+    <path d="M8.5 9l1.5 1.5 3-3M8.5 15.5l2.5-2.5M11 15.5 8.5 13M14.5 9.5h1.5M14.5 14.5h1.5" />
+  </Icon>
+);
+
+export const HelpIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <circle cx="12" cy="12" r="8.5" />
+    <path d="M9.6 9.5a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2-2.4 3.6" />
+    <circle cx="12" cy="16.9" r="0.9" fill="currentColor" stroke="none" />
+  </Icon>
+);
+
+export const SearchIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <circle cx="11" cy="11" r="6.5" />
+    <path d="m16 16 4 4" />
+  </Icon>
+);
+
+export const CheckIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M5.5 12.5l4.2 4.2 8.8-9.4" />
+  </Icon>
+);
+
+export const CrossIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M7 7l10 10M17 7 7 17" />
+  </Icon>
+);
+
+export const SoundOnIcon = SpeakerIcon;
+
+export const SoundOffIcon = (p: IconProps) => (
+  <Icon {...p}>
+    <path d="M4.5 9.5v5h3.5l4.5 4v-13l-4.5 4z" />
+    <path d="M16 9.5l5 5M21 9.5l-5 5" />
+  </Icon>
+);
+
+/** Points to inline-end ("next" in reading order), so it is mirrored in RTL. */
+export const ChevronIcon = (p: IconProps) => (
+  <Icon {...p} className={`rtl:-scale-x-100 ${p.className ?? ""}`}>
+    <path d="M9.5 6l6 6-6 6" />
+  </Icon>
+);
