@@ -7,7 +7,9 @@
 # Optional environment:
 #   PROXY=http://host:port   HTTP proxy for git/uv/npm only (never a system-wide VPN)
 #   NPM_REGISTRY=url         an npm mirror instead of registry.npmjs.org
-#   SKIP_PULL=1              deploy what is on disk (no git pull)
+#   PYPI_MIRROR=url          a PyPI "simple" mirror instead of pypi.org (e.g. .../simple)
+#   UV_HTTP_TIMEOUT=secs     per-download timeout for uv (default here: 300)
+#   SKIP_PULL=1            deploy what is on disk (no git pull)
 #   FORCE_BUILD=1            rebuild the frontend even if frontend/ didn't change
 #
 # Steps: git pull → uv sync → alembic upgrade → seed → restart API → npm ci → npm run build →
@@ -45,6 +47,11 @@ as_app() {
     "NEXT_TELEMETRY_DISABLED=1"
     "PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1"
     "npm_config_fund=false" "npm_config_audit=false" "npm_config_update_notifier=false"
+    # Networks from Iran can be slow and flaky: long timeouts, few parallel downloads, retries.
+    "UV_HTTP_TIMEOUT=${UV_HTTP_TIMEOUT:-300}" "UV_CONCURRENT_DOWNLOADS=2" "UV_HTTP_RETRIES=5"
+    "npm_config_fetch_timeout=600000" "npm_config_fetch_retries=5"
+    "npm_config_fetch_retry_mintimeout=20000" "npm_config_fetch_retry_maxtimeout=120000"
+    "npm_config_maxsockets=4"
   )
   if [[ -n ${PROXY:-} ]]; then
     envs+=("HTTPS_PROXY=$PROXY" "HTTP_PROXY=$PROXY" "https_proxy=$PROXY" "http_proxy=$PROXY"
@@ -52,6 +59,32 @@ as_app() {
   fi
   [[ -n ${NPM_REGISTRY:-} ]] && envs+=("npm_config_registry=$NPM_REGISTRY")
   sudo -u "$APP_USER" env -i -C "$dir" "${envs[@]}" "$@"
+}
+
+# Network steps get three tries; uv and npm reuse what they already downloaded.
+retry() {
+  local n
+  for n in 1 2 3; do
+    "$@" && return 0
+    [[ $n == 3 ]] && return 1
+    printf '    \033[33mfailed (try %s of 3); retrying in 10 s…\033[0m\n' "$n"
+    sleep 10
+  done
+}
+
+# Python packages from uv.lock. With PYPI_MIRROR, export the locked versions (with hashes, so a
+# mirror can't swap files) and install them from the mirror instead of pypi.org.
+python_packages() {
+  if [[ -z ${PYPI_MIRROR:-} ]]; then
+    as_app "$APP_DIR/backend" uv sync --frozen --no-dev
+    return
+  fi
+  ok "Python packages from mirror $PYPI_MIRROR"
+  as_app "$APP_DIR/backend" uv export --frozen --no-dev --no-emit-project --quiet \
+    -o "/home/$APP_USER/requirements.lock.txt"
+  as_app "$APP_DIR/backend" uv venv --allow-existing --quiet .venv
+  as_app "$APP_DIR/backend" uv pip sync --python .venv/bin/python --index-url "$PYPI_MIRROR" \
+    "/home/$APP_USER/requirements.lock.txt"
 }
 
 # Copy a config file only when it changed; prints whether it did.
@@ -110,7 +143,7 @@ main() {
 
   # ---- 3. backend ----------------------------------------------------------------------------
   log "uv sync (Python packages)"
-  as_app "$APP_DIR/backend" uv sync --frozen --no-dev
+  retry python_packages
 
   log "alembic upgrade head (database migrations)"
   as_app "$APP_DIR/backend" .venv/bin/alembic upgrade head
@@ -154,7 +187,7 @@ main() {
     WEB_STOPPED=1
 
     log "npm ci (Node packages)"
-    as_app "$APP_DIR/frontend" npm ci --no-audit --no-fund
+    retry as_app "$APP_DIR/frontend" npm ci --no-audit --no-fund
 
     log "npm run build (takes 1–4 minutes)"
     as_app "$APP_DIR/frontend" npm run build

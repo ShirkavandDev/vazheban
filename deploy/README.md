@@ -14,7 +14,8 @@ Layout on the server: code `/srv/vazheban` (user `vazheban`), database
 
 ## First time (as a sudo user)
 
-1. `sudo apt update && sudo apt -y upgrade && sudo apt -y install nginx git curl ca-certificates python3 ufw sqlite3 xz-utils`
+1. `sudo apt update && sudo apt -y upgrade && sudo apt -y install nginx git curl ca-certificates python3 ufw sqlite3 xz-utils libatomic1`
+   (minimal Ubuntu images lack libatomic1, which Node needs)
 2. Swap (once): `sudo fallocate -l 2G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile && echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab`
 3. Firewall: `sudo ufw allow OpenSSH && sudo ufw allow 80/tcp && sudo ufw --force enable`
 4. Node 26 LTS into /usr/local:
