@@ -36,6 +36,7 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 | S10b | ✅ | Feedback pass: hydration fix, /words (my words + banks), learn more past the goal, exams (5 kinds, instant feedback + sound), /guide; 74 backend, 30 unit, 28 e2e |
 | S11 | ✅ | Live on ArvanCloud VPS (http://IP). deploy/ = nginx, 2 systemd units, env template, idempotent deploy.sh, make-wheels.sh, maintenance page, runbook; `/healthz`; 77 backend |
 | S12 | ✅ | promo/ = Remotion 4.0.541 (blank) + 13 Remotion skills; capture/ records 7 clips × desktop/phone via CDP screencast; beats/analyze.py (librosa) → beats-1/2.json |
+| S13 | ✅ | promo `Promo` composition (track prop), 8 scenes cut on downbeats; out/vazheban-track1.mp4 (60.0 s), track2.mp4 (69.1 s) |
 
 ### S0 notes
 - Built the folder skeleton from PLAN §3.3 (empty files only, no code yet). Added .gitignores for
@@ -208,15 +209,34 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
 - `npm run beats`: music-1 = 136.0 BPM, 62.6 s, 4 sections; music-2 = 89.1 BPM, 174.3 s,
   8 sections. JSON has beats, accent, downbeats (4/4 assumed), sections (+ relative energy), novelty.
 
+### S13 notes
+- promo/src: `timeline.ts` (scale Part 6's 72 s storyboard to the track, snap cuts to downbeats),
+  `ui/kit.tsx` (beat helpers, device frames, footage crop), `scenes/*` (8 scenes), `Promo.tsx`.
+  Inside scenes, text and caption changes land on the nearest beat. Details: docs/notes/S13.md.
+- Lengths: track 1 = 60.0 s (music-1 goes silent at 59.95 s), track 2 = 69.1 s (section boundary).
+- `npm run stills` / `npm run render` (scripts/render.mjs, port 3170 since the app uses 3000).
+  Outputs in promo/out/ (gitignored). Site in the last scene: `http://vazhebaan.ir/` (`--site`).
+- Placement scene's count-up is the constant `PLACEMENT_RESULT = 3000` (matches the current phone
+  capture); change it if clips are re-captured.
+- Feedback pass: track 2 is the chosen version. Learner «نیایش» (`DEMO_USERNAME`), smooth
+  frame-stepped Memory Field clip, all footage at 1×, real PlayPhrase "evade" clips with
+  subtitles in the movies tab (video-only; YouTube can't play here). Re-capture signed-in clips
+  with `npm run capture -- --only dashboard,memory,study --block-youglish`; the movie mp4s
+  come from PlayPhrase (see public/movies/movies.json) and aren't in git.
+- Lyric sync: track 2 starts 13.3 s into the song (71.7 s video); the yes/no words on the phone
+  are the vocabulary words the singer sings, on time (`npm run lyrics` → beats/lyrics-2.json,
+  needs the ~145 MB whisper model, cached by Hugging Face on first run).
+
 ## Next session
-S13: promo composition (PLAN.md §S12–S13 second prompt). Start backend + `next start` only if clips
-need re-capturing (`npm run capture` in promo/); they're in promo/public/clips/ on this PC.
+S14: docs + final review (PLAN.md §S14 prompt).
 
 ## Known issues / TODO
 - Promo: placement words are drawn randomly by the server, so the result number differs per capture
   (seen 3,000 and 4,900). Fine for a promo; a seed would need a backend change.
-- Promo: music-1.mp3 is only 62.6 s, under Part 6's 60–75 s target with fades; S13 should fit
-  track 1 to ~60 s. Downbeats assume 4/4 (strongest-accent phase), not verified by ear.
+- Promo: downbeats assume 4/4 (strongest-accent phase); cuts sit on them, so check by ear once.
+- Promo: the QR/address points at vazhebaan.ir, which isn't set up on the VPS yet (plain IP,
+  no domain/HTTPS). Point the domain at the server before showing the video, or re-render with
+  `--site`.
 - Promo: the movies tab shows the "YouGlish didn't load" note in the clips (no VPN here).
 - Production: install the nightly DB backup cron if not done yet (deploy/README.md); there is no
   HTTPS/domain yet (COOKIE_SECURE=false).

@@ -7,3 +7,5 @@ out/
 # Playwright capture output (reproducible: npm run capture)
 public/clips/
 capture/.tmp/
+# Movie clips from PlayPhrase (copyrighted; class presentation only)
+public/movies/*.mp4

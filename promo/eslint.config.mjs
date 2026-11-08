@@ -5,4 +5,4 @@ const nodeAndPage = Object.fromEntries(
   ["Buffer", "console", "fetch", "process", "setTimeout", "addEventListener", "document", "innerHeight", "performance", "requestAnimationFrame", "window"].map((g) => [g, "readonly"]),
 );
 
-export default [...config, { files: ["capture/**/*.mjs"], languageOptions: { globals: nodeAndPage } }];
+export default [...config, { files: ["capture/**/*.mjs", "scripts/**/*.mjs"], languageOptions: { globals: nodeAndPage } }];

@@ -1,0 +1,34 @@
+{
+  "source": "PlayPhrase.me search for \"evade\" (word timings in ms from its API). Clips are not committed (copyright): class presentation only.",
+  "clips": [
+    {
+      "file": "movies/evade-asteroid-city.mp4",
+      "info": "Asteroid City (2023)",
+      "fromMs": 1250,
+      "toMs": 3300,
+      "words": [
+        { "start": 1321, "end": 1361, "text": "I" },
+        { "start": 1401, "end": 1521, "text": "don't" },
+        { "start": 1541, "end": 1681, "text": "mean" },
+        { "start": 1721, "end": 1801, "text": "to" },
+        { "start": 1861, "end": 2101, "text": "evade", "hit": true },
+        { "start": 2141, "end": 2261, "text": "your" },
+        { "start": 2301, "end": 3301, "text": "questions." }
+      ]
+    },
+    {
+      "file": "movies/evade-bolt.mp4",
+      "info": "Bolt (2008)",
+      "fromMs": 0,
+      "toMs": 1919,
+      "words": [
+        { "start": 0, "end": 101, "text": "No" },
+        { "start": 181, "end": 261, "text": "one" },
+        { "start": 281, "end": 402, "text": "can" },
+        { "start": 462, "end": 703, "text": "evade", "hit": true },
+        { "start": 743, "end": 843, "text": "my" },
+        { "start": 903, "end": 1903, "text": "detection." }
+      ]
+    }
+  ]
+}

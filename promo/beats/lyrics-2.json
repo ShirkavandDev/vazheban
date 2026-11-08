@@ -1,0 +1,140 @@
+{
+ "file": "music-2.mp3",
+ "model": "base.en",
+ "until": 75.0,
+ "words": [
+  {
+   "start": 22.42,
+   "end": 22.66,
+   "lemma": "take",
+   "rank": 128,
+   "p": 0.868
+  },
+  {
+   "start": 23.0,
+   "end": 23.38,
+   "lemma": "love",
+   "rank": 147,
+   "p": 0.955
+  },
+  {
+   "start": 27.08,
+   "end": 27.88,
+   "lemma": "unless",
+   "rank": 1131,
+   "p": 0.019
+  },
+  {
+   "start": 28.26,
+   "end": 28.62,
+   "lemma": "really",
+   "rank": 113,
+   "p": 0.772
+  },
+  {
+   "start": 28.62,
+   "end": 29.3,
+   "lemma": "want",
+   "rank": 96,
+   "p": 0.522
+  },
+  {
+   "start": 29.54,
+   "end": 30.06,
+   "lemma": "lose",
+   "rank": 879,
+   "p": 0.928
+  },
+  {
+   "start": 33.02,
+   "end": 33.3,
+   "lemma": "think",
+   "rank": 89,
+   "p": 0.644
+  },
+  {
+   "start": 33.6,
+   "end": 33.98,
+   "lemma": "love",
+   "rank": 147,
+   "p": 0.76
+  },
+  {
+   "start": 40.18,
+   "end": 40.76,
+   "lemma": "use",
+   "rank": 153,
+   "p": 0.984
+  },
+  {
+   "start": 42.46,
+   "end": 43.26,
+   "lemma": "look",
+   "rank": 151,
+   "p": 0.325
+  },
+  {
+   "start": 43.26,
+   "end": 43.82,
+   "lemma": "young",
+   "rank": 364,
+   "p": 0.411
+  },
+  {
+   "start": 44.32,
+   "end": 44.66,
+   "lemma": "pretty",
+   "rank": 416,
+   "p": 0.873
+  },
+  {
+   "start": 46.94,
+   "end": 48.32,
+   "lemma": "city",
+   "rank": 217,
+   "p": 0.98
+  },
+  {
+   "start": 49.36,
+   "end": 49.62,
+   "lemma": "look",
+   "rank": 151,
+   "p": 0.516
+  },
+  {
+   "start": 56.64,
+   "end": 56.94,
+   "lemma": "leave",
+   "rank": 457,
+   "p": 0.353
+  },
+  {
+   "start": 57.58,
+   "end": 57.94,
+   "lemma": "star",
+   "rank": 666,
+   "p": 0.838
+  },
+  {
+   "start": 61.26,
+   "end": 62.12,
+   "lemma": "name",
+   "rank": 220,
+   "p": 0.402
+  },
+  {
+   "start": 65.66,
+   "end": 66.18,
+   "lemma": "cold",
+   "rank": 1013,
+   "p": 0.998
+  },
+  {
+   "start": 70.6,
+   "end": 71.3,
+   "lemma": "help",
+   "rank": 171,
+   "p": 0.916
+  }
+ ]
+}

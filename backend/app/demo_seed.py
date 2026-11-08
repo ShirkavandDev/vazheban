@@ -2,6 +2,8 @@
 
     uv run python -m app.demo_seed [--cards 60] [--days 75] [--username demo] [--seed 7]
 
+--username defaults to env DEMO_USERNAME, else "demo" (the promo capture uses a Persian name).
+
 Replaces the user if it exists (password: env DEMO_PASSWORD, default "demo-vazheban"). Needs
 the words seeded first (app.seed). Every review goes through the real fsrs scheduler: the
 simulated learner remembers a card with the library's own retrievability at review time,
@@ -132,7 +134,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--cards", type=int, default=60)
     parser.add_argument("--days", type=int, default=75)
-    parser.add_argument("--username", default="demo")
+    parser.add_argument("--username", default=os.environ.get("DEMO_USERNAME", "demo"))
     parser.add_argument("--seed", type=int, default=7)
     args = parser.parse_args()
 

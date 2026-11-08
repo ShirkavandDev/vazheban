@@ -81,3 +81,50 @@ export async function startRecording(page, { name, tmpDir, viewport, dpr }) {
     },
   };
 }
+
+/**
+ * Frame-by-frame recording for pages on Playwright's fake clock: the caller advances the clock
+ * and calls frame() once per output frame (1/30 s of video each), so motion is perfectly even.
+ */
+export function startStepRecording(page, { name, viewport, dpr }) {
+  const shots = [];
+  const events = [];
+  return {
+    now: () => shots.length / FPS,
+    log: (event) => events.push({ t: +(shots.length / FPS).toFixed(3), ...event }),
+    async frame() {
+      shots.push(await page.screenshot({ type: "jpeg", quality: 95 }));
+    },
+    async stop(outFile) {
+      if (shots.length === 0) throw new Error(`${name}: no frames recorded`);
+      mkdirSync(path.dirname(outFile), { recursive: true });
+      await encode(shots, outFile, name);
+      const duration = +(shots.length / FPS).toFixed(3);
+      const meta = { name, fps: FPS, duration, viewport, dpr, frames: shots.length, events };
+      writeFileSync(outFile.replace(/\.mp4$/, ".json"), JSON.stringify(meta, null, 2));
+      return meta;
+    },
+  };
+}
+
+async function encode(buffers, outFile, name) {
+  const ff = spawn(
+    "ffmpeg",
+    [
+      "-y", "-loglevel", "error",
+      "-f", "image2pipe", "-framerate", String(FPS), "-c:v", "mjpeg", "-i", "-",
+      "-vf", "scale=trunc(iw/2)*2:trunc(ih/2)*2:flags=lanczos,format=yuv420p",
+      "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-r", String(FPS), "-movflags", "+faststart",
+      outFile,
+    ],
+    { stdio: ["pipe", "ignore", "pipe"] },
+  );
+  let stderr = "";
+  ff.stderr.on("data", (d) => (stderr += d));
+  const exited = new Promise((resolve) => ff.on("close", resolve));
+  for (const b of buffers) {
+    if (!ff.stdin.write(b)) await new Promise((r) => ff.stdin.once("drain", r));
+  }
+  ff.stdin.end();
+  if ((await exited) !== 0) throw new Error(`ffmpeg failed for ${name}: ${stderr}`);
+}

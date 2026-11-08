@@ -20,7 +20,7 @@ import { fileURLToPath } from "node:url";
 
 import { chromium } from "playwright-core";
 
-import { startRecording } from "./recorder.mjs";
+import { startRecording, startStepRecording } from "./recorder.mjs";
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const PROMO = path.resolve(HERE, "..");
@@ -43,10 +43,11 @@ const BASE = opt("base", "http://localhost:3000");
 const devices = opt("device", "desktop,phone").split(",");
 const only = new Set(opt("only", CLIPS.join(",")).split(","));
 const reset = !args.includes("--no-reset");
-const DEMO = { username: "demo", password: process.env.DEMO_PASSWORD ?? "demo-vazheban" };
+// The promo shows a Persian learner name (demo_seed bypasses the sign-up username rule).
+const DEMO = { username: process.env.DEMO_USERNAME ?? "نیایش", password: process.env.DEMO_PASSWORD ?? "demo-vazheban" };
+const blockYouglish = args.includes("--block-youglish");
 
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
-const ease = (x) => (x < 0.5 ? 4 * x * x * x : 1 - (-2 * x + 2) ** 3 / 2); // easeInOutCubic
 
 // ---- A fixed "intermediate learner" for the placement exam ---------------------------------
 const words = JSON.parse(readFileSync(path.join(ROOT, "data/build/words.json"), "utf8"));
@@ -62,7 +63,12 @@ function knows(text) {
 // ---- Helpers ---------------------------------------------------------------------------------
 function runDemoSeed() {
   console.log("  re-seeding the demo user (app.demo_seed)…");
-  const r = spawnSync("uv", ["run", "python", "-m", "app.demo_seed"], { cwd: path.join(ROOT, "backend"), encoding: "utf8", shell: true });
+  const r = spawnSync("uv", ["run", "python", "-m", "app.demo_seed"], {
+    cwd: path.join(ROOT, "backend"),
+    encoding: "utf8",
+    shell: true,
+    env: { ...process.env, DEMO_USERNAME: DEMO.username, PYTHONIOENCODING: "utf-8" },
+  });
   if (r.status !== 0) throw new Error(`demo_seed failed:\n${r.stderr}`);
 }
 
@@ -105,24 +111,6 @@ function makeTap(page, device) {
   };
 }
 
-/** Press-drag a range input from one value to another over `ms`, linear in eased time. */
-async function scrub(page, rec, slider, from, to, ms) {
-  const box = await slider.boundingBox();
-  const { min, max } = await slider.evaluate((el) => ({ min: +el.min, max: +el.max }));
-  const thumb = 10; // half of Chrome's default thumb
-  const xAt = (v) => box.x + thumb + ((v - min) / (max - min)) * (box.width - 2 * thumb);
-  const y = box.y + box.height / 2;
-  rec.log({ type: "drag", from: { x: Math.round(xAt(from)), y: Math.round(y) }, to: { x: Math.round(xAt(to)), y: Math.round(y) }, ms });
-  await page.mouse.move(xAt(from), y);
-  await page.mouse.down();
-  const steps = Math.round((ms / 1000) * 30);
-  for (let i = 1; i <= steps; i++) {
-    await page.mouse.move(xAt(from + (to - from) * ease(i / steps)), y);
-    await wait(1000 / 30);
-  }
-  await page.mouse.up();
-}
-
 async function newContext(browser, device) {
   const context = await browser.newContext({
     baseURL: BASE,
@@ -135,7 +123,7 @@ async function newContext(browser, device) {
     colorScheme: "light",
     reducedMotion: "no-preference",
   });
-  // Capture-only cosmetics: no scrollbars. YouGlish is blocked, as it is in Iran without a VPN.
+  // Capture-only cosmetics: no scrollbars. --block-youglish shows the app as in Iran without a VPN.
   await context.addInitScript(() => {
     addEventListener("DOMContentLoaded", () => {
       const s = document.createElement("style");
@@ -143,7 +131,7 @@ async function newContext(browser, device) {
       document.head.append(s);
     });
   });
-  await context.route("https://youglish.com/**", (route) => route.abort());
+  if (blockYouglish) await context.route("https://youglish.com/**", (route) => route.abort());
   return context;
 }
 
@@ -258,7 +246,13 @@ async function dashboard({ page, tap, rec }) {
   return [meta];
 }
 
-async function memory({ page, rec }, name = "memory") {
+/**
+ * The Memory Field on Playwright's fake clock, one screenshot per frame. A live drag is choppy
+ * (the slider moves in whole days and the page lags while 60 dots re-glide each step), so the
+ * clip uses the presets: one 0.5 s glide to "30 days" and one back, filmed in slow motion.
+ */
+async function memory({ page, rec, recSteps }, name = "memory") {
+  if (name === "memory") await page.clock.install();
   await page.goto("/memory");
   const chart = page.getByRole("img", { name: /^میدان حافظه:/ });
   await chart.waitFor();
@@ -269,13 +263,32 @@ async function memory({ page, rec }, name = "memory") {
     await wait(4000);
     return [await r.stop(r.out)];
   }
-  const r = await rec(name);
-  await wait(1800);
-  const slider = page.locator("#mf-days");
-  await scrub(page, r, slider, 0, 30, 4000);
-  await wait(2500);
-  await scrub(page, r, slider, 30, 0, 2500);
-  await wait(2000);
+  await page.clock.pauseAt(await page.evaluate(() => Date.now() + 1000));
+  const r = await recSteps(name);
+  const SLOW = 4; // the app's 0.5 s glide → 2 s
+  const film = async (seconds, slow = 1) => {
+    for (let i = 0; i < Math.round(seconds * 30); i++) {
+      await page.clock.runFor(1000 / 30 / slow);
+      await wait(15); // real time for fetches / React commits
+      await r.frame();
+    }
+  };
+  // Mouse clicks: Playwright's own click waits for rAF, which is paused.
+  const press = async (label, buttonName) => {
+    const box = await page.getByRole("button", { name: buttonName, exact: true }).boundingBox();
+    const x = box.x + box.width / 2;
+    const y = box.y + box.height / 2;
+    r.log({ type: "tap", label, x: Math.round(x), y: Math.round(y), w: Math.round(box.width), h: Math.round(box.height) });
+    await page.mouse.click(x, y);
+  };
+  // Long holds: the composition trims the clip to its scene (10–14 s depending on the track).
+  await film(1.6);
+  await press("preset-30", "۳۰ روز بعد");
+  await film(2.4, SLOW);
+  await film(3.6);
+  await press("preset-0", "امروز");
+  await film(2.4, SLOW);
+  await film(4.4);
   return [await r.stop(r.out)];
 }
 
@@ -296,7 +309,7 @@ async function study({ page, tap, rec }) {
   await tap(r, page.getByRole("tab", { name: "حافظه‌ی من" }), "tab-memory");
   await wait(2800);
   await tap(r, page.getByRole("tab", { name: "در فیلم‌ها" }), "tab-movies");
-  await wait(3200);
+  await wait(blockYouglish ? 6000 : 9000); // room for a movie clip (blocked) or YouGlish to play
   await tap(r, page.getByRole("button", { name: /^خوب،/ }), "good");
   for (let i = 0; i < 2; i++) {
     await flip.waitFor();
@@ -316,7 +329,11 @@ if (!health?.ok) {
   process.exit(1);
 }
 
-const browser = await chromium.launch({ channel: "chrome", headless: !args.includes("--headed") });
+const browser = await chromium.launch({
+  channel: "chrome",
+  headless: !args.includes("--headed"),
+  args: ["--autoplay-policy=no-user-gesture-required"], // YouGlish autoStart, with sound
+});
 const manifestPath = path.join(OUT, "manifest.json");
 let manifest = {};
 try {
@@ -339,7 +356,12 @@ try {
         r.out = path.join(OUT, deviceName, `${name}.mp4`);
         return r;
       };
-      const metas = await fn({ page, tap, rec }, ...rest);
+      const recSteps = async (name) => {
+        const r = startStepRecording(page, { name: `${deviceName}-${name}`, viewport: device.viewport, dpr: device.dpr });
+        r.out = path.join(OUT, deviceName, `${name}.mp4`);
+        return r;
+      };
+      const metas = await fn({ page, tap, rec, recSteps }, ...rest);
       for (const m of metas) {
         const clip = m.name.slice(deviceName.length + 1);
         manifest[`${deviceName}/${clip}`] = { file: `clips/${deviceName}/${clip}.mp4`, duration: m.duration, viewport: m.viewport, dpr: m.dpr };
@@ -361,7 +383,13 @@ try {
       const login = await context.request.post("/api/auth/login", { data: DEMO });
       if (!login.ok()) throw new Error(`demo login failed: ${login.status()} ${await login.text()}`);
       if (only.has("dashboard")) await run(context, dashboard);
-      if (only.has("memory")) await run(context, memory);
+      if (only.has("memory")) {
+        // Own context: the fake clock is context-wide and would freeze the other clips.
+        const own = await newContext(browser, device);
+        await own.request.post("/api/auth/login", { data: DEMO });
+        await run(own, memory);
+        await own.close();
+      }
       if (only.has("study")) await run(context, study);
       if (only.has("memory-after")) await run(context, memory, "memory-after");
       await context.close();

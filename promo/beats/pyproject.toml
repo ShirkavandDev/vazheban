@@ -4,6 +4,7 @@ version = "0.1.0"
 description = "Beat and section analysis of the promo music (S12)"
 requires-python = ">=3.12,<3.13"
 dependencies = [
+    "faster-whisper>=1.2.1",
     "librosa>=1.0.0",
 ]
 
