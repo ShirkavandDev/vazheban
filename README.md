@@ -5,7 +5,7 @@ words you know, then schedules each word for review shortly before you would for
 
 **Live:** https://vazhebaan.ir
 
-[![Promo video: click to play it with sound](docs/media/promo-preview.webp)](https://github.com/ShirkavandDev/vazheban/blob/master/docs/media/vazheban-promo.mp4)
+[![Promo video: click to play it with sound](docs/media/promo-preview.webp)](https://cdn.jsdelivr.net/gh/ShirkavandDev/vazheban@master/docs/media/vazheban-promo.mp4)
 
 *Click the preview to play the full video (2:15, with sound).*
 
