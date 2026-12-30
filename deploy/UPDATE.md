@@ -22,15 +22,15 @@ Everything else (new packages, expired token, restore) is in [README.md](README.
    ```
 
    It pulls from GitHub, migrates the database, rebuilds the site and restarts the services.
-   Visitors see a maintenance page for 2–5 minutes. Success ends with `DEPLOYED <commit>`.
+   Your HTTPS settings in nginx are kept. Visitors see a maintenance page for 2–5 minutes. Success ends with `DEPLOYED <commit>`.
 
 4. Check it:
 
    ```
-   curl -s http://127.0.0.1/healthz
+   curl -s https://vazhebaan.ir/healthz
    ```
 
-   Expected: `{"status":"ok","db":"ok"}`. Then open `http://<IP>/` and rate one card.
+   Expected: `{"status":"ok","db":"ok"}`. Then open https://vazhebaan.ir and rate one card.
 
 The services start by themselves after a reboot. To restart them by hand:
 `sudo systemctl restart vazheban-api vazheban-web`

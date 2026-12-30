@@ -10,7 +10,7 @@ Everything needed to run, update or rebuild the production server. Set up in S11
 | Plan | 2 vCPU, 2 GB RAM (+ 2 GB swap at `/swapfile`), Ubuntu 24.04 LTS |
 | Login | `ssh root@<IP>` from PowerShell (IP and root password: ArvanCloud panel) |
 | Firewall | ufw allows OpenSSH (22) + 80/tcp; the ArvanCloud panel firewall must allow them too |
-| URL | `http://<IP>/` (plain HTTP, no domain yet) |
+| URL | `https://vazhebaan.ir/` (HTTPS) |
 
 ## What is where
 
@@ -28,7 +28,8 @@ Everything needed to run, update or rebuild the production server. Set up in S11
 Processes: nginx :80 (public) → `vazheban-web` (Next, 127.0.0.1:3000) and `vazheban-api`
 (uvicorn, 127.0.0.1:8000, `/api` prefix stripped). nginx serves `/audio/` from
 `data/build/audio` and shows `deploy/maintenance.html` while the frontend rebuilds.
-deploy.sh reinstalls the nginx/systemd files from git on every run, so edit them in the repo.
+deploy.sh reinstalls the systemd files from git on every run, so edit them in the repo. It does the
+same for the nginx site only while the live file has no HTTPS settings; otherwise it keeps the live one.
 
 ## What the VPS network can reach (tested 2026-11-05)
 
@@ -56,7 +57,7 @@ Other options (see the top of deploy.sh): `PROXY=http://host:port`, `NPM_REGISTR
 
 ## Day-to-day operations
 
-- Health: `curl -s http://127.0.0.1/healthz` → `{"status":"ok","db":"ok"}`
+- Health: `curl -s http://127.0.0.1:8000/healthz` → `{"status":"ok","db":"ok"}`
 - Status: `systemctl status vazheban-api vazheban-web nginx --no-pager`
 - Logs: `journalctl -u vazheban-api -n 100 --no-pager` (or `-u vazheban-web`, `/var/log/nginx/error.log`)
 - Restart: `sudo systemctl restart vazheban-api vazheban-web`
@@ -94,9 +95,7 @@ Contents: Read-only), then on the VPS:
 
 ## Later
 
-- Domain + HTTPS: point the domain at the IP, `apt install certbot python3-certbot-nginx`,
-  `certbot --nginx`, then `COOKIE_SECURE=true` in `backend/.env` and restart the API.
-  Note deploy.sh rewrites the nginx site from git, so put certbot's changes into
-  `deploy/nginx/vazheban.conf` too.
+- HTTPS is on. `COOKIE_SECURE=true` should be set in `backend/.env` (then restart the API), so
+  the login cookie is only sent over HTTPS.
 - Upgrade Node: repeat "from scratch" step 4 with the new major, then `FORCE_BUILD=1` deploy.
 - Upgrade uv: `uv self update` (needs github.com, which works).

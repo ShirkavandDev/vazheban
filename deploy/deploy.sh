@@ -176,7 +176,16 @@ main() {
   done
   [[ $units_changed == 1 ]] && systemctl daemon-reload
   systemctl enable --quiet vazheban-api vazheban-web
-  install_if_changed "$APP_DIR/deploy/nginx/vazheban.conf" /etc/nginx/sites-available/vazheban || true
+  # The file in git is plain HTTP. Once HTTPS is set up on the server (certbot edits the live
+  # file), copying ours over it would switch HTTPS off, so the live file is kept.
+  local site=/etc/nginx/sites-available/vazheban
+  if [[ -f $site ]] && grep -Eq '^[[:space:]]*(ssl_certificate|listen[^;]*(443|ssl))' "$site"; then
+    ok "kept $site (it has HTTPS settings)"
+    cmp -s "$APP_DIR/deploy/nginx/vazheban.conf" "$site" \
+      || ok "if deploy/nginx/vazheban.conf changed in git, copy that change by hand"
+  else
+    install_if_changed "$APP_DIR/deploy/nginx/vazheban.conf" "$site" || true
+  fi
   ln -sf /etc/nginx/sites-available/vazheban /etc/nginx/sites-enabled/vazheban
   if [[ -e /etc/nginx/sites-enabled/default ]]; then
     rm /etc/nginx/sites-enabled/default
@@ -217,10 +226,11 @@ main() {
 
   # ---- 6. health check -----------------------------------------------------------------------
   log "health check"
+  # Straight to the two services: with HTTPS on, port 80 only answers with a redirect.
   local i api="" web=""
   for i in $(seq 1 45); do
-    api=$(curl -fsS http://127.0.0.1/healthz 2>/dev/null || true)
-    web=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1/ 2>/dev/null || true)
+    api=$(curl -fsS http://127.0.0.1:8000/healthz 2>/dev/null || true)
+    web=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:3000/ 2>/dev/null || true)
     [[ $api == *'"ok"'* && $web == 200 ]] && break
     sleep 1
   done
@@ -228,6 +238,7 @@ main() {
   [[ $web == 200 ]] || die "web returned '$web'. Logs: journalctl -u vazheban-web -n 50"
   ok "/healthz → $api"
   ok "/ → HTTP $web"
+  systemctl is-active --quiet nginx || die "nginx is not running. Logs: journalctl -u nginx -n 50"
 
   local ip; ip=$(hostname -I | awk '{print $1}')
   printf '\n\033[1;32mDEPLOYED %s\033[0m\nOpen http://%s/ (or your public IP) on your phone.\n' \
