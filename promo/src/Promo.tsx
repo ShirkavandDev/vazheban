@@ -7,6 +7,7 @@ import { Cta } from "./scenes/Cta";
 import { Everywhere } from "./scenes/Everywhere";
 import { Hood } from "./scenes/Hood";
 import { Ink } from "./scenes/Ink";
+import { Adaptive, Curve, Data, Progress, Rating, Reliable } from "./scenes/Long";
 import { Memory } from "./scenes/Memory";
 import { Placement } from "./scenes/Placement";
 import { Problem } from "./scenes/Problem";
@@ -14,7 +15,7 @@ import { FADE_IN_S, FADE_OUT_S, FPS, SceneId, Timeline } from "./timeline";
 import { Backdrop, Camera, SceneContext } from "./ui/kit";
 
 export const promoSchema = z.object({
-  track: z.union([z.literal(1), z.literal(2)]),
+  track: z.union([z.literal(1), z.literal(2), z.literal(3)]),
   /** Shown as text and as the QR code in the last scene. */
   siteUrl: z.string(),
 });
@@ -63,6 +64,18 @@ export const Promo: React.FC<PromoProps> = ({ siteUrl, timeline }) => {
         return <Everywhere />;
       case "hood":
         return <Hood />;
+      case "adaptive":
+        return <Adaptive />;
+      case "rating":
+        return <Rating />;
+      case "curve":
+        return <Curve />;
+      case "progress":
+        return <Progress />;
+      case "data":
+        return <Data />;
+      case "reliable":
+        return <Reliable />;
       case "cta":
         return <Cta siteUrl={siteUrl} />;
     }

@@ -227,6 +227,15 @@ All confirmed 2026-11-03 (PLAN.md Part 0).
   are the vocabulary words the singer sings, on time (`npm run lyrics` → beats/lyrics-2.json,
   needs the ~145 MB whisper model, cached by Hugging Face on first run).
 
+### S14 notes (2026-12-30)
+- Reviews are idempotent: the client sends one `review_id` per rating and reuses it on retries;
+  `review_logs` has a unique index on (user_id, review_id) (migration 0006). Before, a lost reply
+  plus the automatic retry stored a rating twice. Details: docs/notes/S14.md.
+- The study page asks before closing while ratings are unsaved.
+- Promo track 3 = the long cut (2:15, six more scenes in `scenes/Long.tsx`):
+  `npm run render -- --track 3`. Tracks 1 and 2 are unchanged.
+- Added README.md and deploy/UPDATE.md.
+
 ## Next session
 S14: docs + final review (PLAN.md §S14 prompt).
 

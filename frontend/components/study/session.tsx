@@ -8,7 +8,7 @@ import { pronounce } from "@/lib/audio";
 import { useMe } from "@/lib/auth";
 import { formatNumber } from "@/lib/fa";
 import { digitKey } from "@/lib/placement";
-import { formatInterval, RATINGS, requeueIndex, shortcutBlocked, type Rating } from "@/lib/study";
+import { formatInterval, RATINGS, newReviewId, requeueIndex, shortcutBlocked, type Rating } from "@/lib/study";
 import { sendReview, type Queue, type QueueItem, type ReviewResult } from "@/lib/study-api";
 
 import { Button } from "../button";
@@ -17,7 +17,7 @@ import { StudyCard } from "./study-card";
 import { SessionSummary, type Tally } from "./summary";
 
 type Item = QueueItem & { key: string; repeat: boolean };
-type Review = { index: number; wordId: number; rating: Rating; elapsedMs: number };
+type Review = { index: number; wordId: number; rating: Rating; elapsedMs: number; reviewId: string };
 
 type State = {
   items: Item[];
@@ -123,7 +123,7 @@ export function StudySession({
 
   function save(review: Review) {
     chain.current = chain.current.then(() =>
-      sendReview(review.wordId, review.rating, review.elapsedMs).then(
+      sendReview(review.wordId, review.rating, review.elapsedMs, review.reviewId).then(
         (result) => dispatch({ type: "saved", review, result }),
         () => dispatch({ type: "failed", review }),
       ),
@@ -132,7 +132,13 @@ export function StudySession({
 
   function rate(rating: Rating) {
     if (!item || !state.flipped) return;
-    save({ index: state.cursor, wordId: item.word.id, rating, elapsedMs: performance.now() - shownAt.current });
+    save({
+      index: state.cursor,
+      wordId: item.word.id,
+      rating,
+      elapsedMs: performance.now() - shownAt.current,
+      reviewId: newReviewId(),
+    });
     dispatch({ type: "rate", rating });
   }
 
@@ -153,6 +159,15 @@ export function StudySession({
     shownAt.current = performance.now();
     speakFront();
   }, [itemKey]);
+
+  // Closing the tab now would lose ratings that are not on the server yet: let the browser ask.
+  const unsaved = state.pending > 0 || state.failed.length > 0;
+  useEffect(() => {
+    if (!unsaved) return;
+    const warn = (event: BeforeUnloadEvent) => event.preventDefault();
+    window.addEventListener("beforeunload", warn);
+    return () => window.removeEventListener("beforeunload", warn);
+  }, [unsaved]);
 
   // Finished and saved: the dashboard numbers, the word list and exam counts are stale now.
   const settled = done && state.pending === 0;

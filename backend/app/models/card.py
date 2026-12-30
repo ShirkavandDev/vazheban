@@ -31,7 +31,10 @@ class UserCard(Base):
 
 class ReviewLog(Base):
     __tablename__ = "review_logs"
-    __table_args__ = (Index("ix_review_logs_user_time", "user_id", "reviewed_at"),)
+    __table_args__ = (
+        Index("ix_review_logs_user_time", "user_id", "reviewed_at"),
+        Index("uq_review_logs_user_review_id", "user_id", "review_id", unique=True),
+    )
 
     id: Mapped[int] = mapped_column(primary_key=True)
     user_card_id: Mapped[int] = mapped_column(
@@ -43,3 +46,4 @@ class ReviewLog(Base):
     elapsed_ms: Mapped[int | None]
     stability: Mapped[float | None]  # card state right after this review (for the history chart)
     difficulty: Mapped[float | None]
+    review_id: Mapped[str | None] = mapped_column(String(36))  # client's idempotency key

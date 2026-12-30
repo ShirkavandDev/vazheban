@@ -67,3 +67,11 @@ export function shortcutBlocked(target: { tagName?: string; isContentEditable?: 
   if (key === " " && (tag === "button" || tag === "a" || target?.getAttribute?.("role") === "tab")) return true;
   return false;
 }
+
+/**
+ * Idempotency key for one rating (32 hex digits). Not crypto.randomUUID(): browsers only offer
+ * that over HTTPS, and the site also runs on plain HTTP.
+ */
+export function newReviewId(): string {
+  return Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("");
+}

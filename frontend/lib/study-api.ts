@@ -30,9 +30,17 @@ export function useQueue(enabled: boolean, more: More = NO_MORE) {
 
 const RETRY_MS = [800, 2500];
 
-/** Saves one rating; retries twice on network/server errors (not on 4xx). */
-export async function sendReview(wordId: number, rating: Rating, elapsedMs: number) {
-  const body = { word_id: wordId, rating, elapsed_ms: Math.min(Math.round(elapsedMs), 3_600_000) };
+/**
+ * Saves one rating; retries twice on network/server errors (not on 4xx). `reviewId` stays the same
+ * for every try, so a rating whose reply got lost is not counted twice (see newReviewId).
+ */
+export async function sendReview(wordId: number, rating: Rating, elapsedMs: number, reviewId: string) {
+  const body = {
+    word_id: wordId,
+    rating,
+    elapsed_ms: Math.min(Math.round(elapsedMs), 3_600_000),
+    review_id: reviewId,
+  };
   for (let attempt = 0; ; attempt++) {
     try {
       return await unwrap(api.POST("/study/review", { body }));

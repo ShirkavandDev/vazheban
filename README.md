@@ -1,4 +1,49 @@
-Prompt:
+# Vazheban (واژه‌بان)
+
+A Persian-first (right-to-left) web app for learning English vocabulary. It estimates how many
+words you know, then schedules each word for review shortly before you would forget it.
+
+## What it does
+
+- **Placement exam** (about 4 minutes): 60 real words and 20 made-up ones, then adaptive
+  multiple choice. The result is a vocabulary size with a ± range.
+- **Spaced repetition** with FSRS-6. Each rating button shows when the word will come back.
+- **Memory Field**: every word is a dot on its own forgetting curve, with a slider for the next 30 days.
+- **3,000 words** with Persian meanings, definitions, IPA and audio. The "504" words are curated,
+  with original example sentences.
+- Exams on your own words, a dashboard with a Jalali heatmap, dark mode.
+
+## How it is built
+
+| Part | Stack |
+|---|---|
+| `backend/` | Python 3.12, FastAPI, SQLAlchemy 2, Alembic, SQLite (WAL), `fsrs` |
+| `frontend/` | Next.js, React, TypeScript, Tailwind, TanStack Query, Motion, D3 scales |
+| `data/` | Python pipeline that builds and validates `words.json` |
+| `deploy/` | nginx, systemd and an idempotent `deploy.sh` for one Ubuntu VPS |
+| `promo/` | The promo video, written in React with Remotion |
+
+All scheduling, scoring and statistics live in Python. The frontend never repeats a formula: its
+API types are generated from the backend's OpenAPI schema.
+
+## Run it locally
+
+```bash
+cd backend && uv sync && uv run python -m app.seed && uv run uvicorn app.main:app
+cd frontend && npm ci && npm run dev      # second terminal, http://localhost:3000
+```
+
+Tests: `uv run pytest` in `backend/`; `npm test`, `npm run lint` and `npx playwright test` in `frontend/`.
+
+## More
+
+[Update the server](deploy/UPDATE.md) · [Server runbook](deploy/README.md) ·
+[Design notes](docs/notes) · [Data sources and licences](data/SOURCES.md)
+
+## Original prompt
+
+The project started from this prompt:
+
 I'm a computer engineering student.
 I want a large-scale project for my university course, and I want to use Claude Code to implement it. You should understand what I need, ask me questions to fill the gaps of understanding, and also use your own creativity to generate a roadmap and well-engineered prompt in an MD file.
 

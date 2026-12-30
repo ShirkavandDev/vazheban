@@ -501,7 +501,7 @@
           "study"
         ],
         "summary": "Study Review",
-        "description": "Rate a card (a new word gets its card on its first rating).",
+        "description": "Rate a card (a new word gets its card on its first rating). Safe to repeat with the same\n`review_id`: the rating is stored once and the same card state comes back.",
         "operationId": "study_review",
         "requestBody": {
           "content": {
@@ -2796,6 +2796,19 @@
               }
             ],
             "title": "Elapsed Ms"
+          },
+          "review_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 36,
+                "minLength": 8
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Review Id"
           }
         },
         "type": "object",

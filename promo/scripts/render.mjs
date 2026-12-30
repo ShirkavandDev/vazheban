@@ -1,6 +1,6 @@
 // Local renders (run on the PC, not the VPS).
-//   node scripts/render.mjs stills [--track 1|2] [--at 0.7[,0.9]] [--scene cards] → out/stills/…png
-//   node scripts/render.mjs video  [--track 1|2]              → out/vazheban-track<N>.mp4
+//   node scripts/render.mjs stills [--track 1|2|3] [--at 0.7[,0.9]] [--scene cards,memory] → out/stills/…png
+//   node scripts/render.mjs video  [--track 1|2|3]              → out/vazheban-track<N>.mp4
 // --site <url> sets the address + QR code of the last scene (or PROMO_SITE_URL).
 import { bundle } from "@remotion/bundler";
 import {
@@ -18,7 +18,7 @@ const arg = (name, def) => {
   const i = rest.indexOf(`--${name}`);
   return i >= 0 ? rest[i + 1] : def;
 };
-const tracks = arg("track") ? [Number(arg("track"))] : [1, 2];
+const tracks = arg("track") ? [Number(arg("track"))] : [1, 2, 3];
 const siteUrl = arg(
   "site",
   process.env.PROMO_SITE_URL ?? "http://vazhebaan.ir/",
@@ -46,10 +46,10 @@ for (const track of tracks) {
       .join(" | "),
   );
   if (mode === "stills") {
-    const only = arg("scene");
+    const only = arg("scene")?.split(",");
     const ats = String(arg("at", "0.7")).split(",").map(Number);
     for (const [i, s] of tl.scenes.entries()) {
-      if (only && s.id !== only) continue;
+      if (only && !only.includes(s.id)) continue;
       for (const f of ats) {
         const frame = s.from + Math.floor(s.dur * f);
         const suffix = ats.length > 1 ? `-${f}` : "";

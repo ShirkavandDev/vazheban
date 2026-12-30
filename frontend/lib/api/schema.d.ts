@@ -215,7 +215,8 @@ export interface paths {
         put?: never;
         /**
          * Study Review
-         * @description Rate a card (a new word gets its card on its first rating).
+         * @description Rate a card (a new word gets its card on its first rating). Safe to repeat with the same
+         *     `review_id`: the rating is stored once and the same card state comes back.
          */
         post: operations["study_review"];
         delete?: never;
@@ -1040,6 +1041,8 @@ export interface components {
             rating: number;
             /** Elapsed Ms */
             elapsed_ms?: number | null;
+            /** Review Id */
+            review_id?: string | null;
         };
         /** ReviewMark */
         ReviewMark: {

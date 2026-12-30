@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { bareIpa, formatInterval, requeueIndex, shortcutBlocked, yarnUrl } from "./study.ts";
+import { bareIpa, formatInterval, newReviewId, requeueIndex, shortcutBlocked, yarnUrl } from "./study.ts";
 
 const DAY = 86_400;
 
@@ -35,4 +35,10 @@ test("shortcuts stay out of inputs; Space stays with focused buttons", () => {
   assert.equal(shortcutBlocked({ tagName: "BUTTON" }, "3"), false);
   assert.equal(shortcutBlocked({ tagName: "BODY" }, " "), false);
   assert.equal(shortcutBlocked(null, " "), false);
+});
+
+test("newReviewId is 32 hex digits and different every time", () => {
+  const ids = Array.from({ length: 50 }, newReviewId);
+  assert.ok(ids.every((id) => /^[0-9a-f]{32}$/.test(id)));
+  assert.equal(new Set(ids).size, ids.length);
 });

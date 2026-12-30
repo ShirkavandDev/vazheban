@@ -205,3 +205,45 @@ def test_my_words_lists_cards_with_state(user_client, seeded, db):
     assert keen["maturity"] == "learning"
     assert keen["reps"] == 1 and 0 < keen["retrievability"] <= 1
     assert keen["fa_meanings"] == ["مشتاق"]
+
+
+def test_repeated_review_id_is_stored_once(user_client, seeded, db):
+    """A retry after a lost reply must not move the FSRS schedule a second time."""
+    wid = word_id(db, "abandon")
+    body = {"word_id": wid, "rating": 1, "review_id": "a" * 32}
+    first = user_client.post("/study/review", json=body).json()
+    again = user_client.post("/study/review", json=body)
+    assert again.status_code == 200
+    assert again.json()["due"] == first["due"]
+    assert again.json()["stability"] == first["stability"]
+    assert again.json()["requeue_in"] is not None  # still comes back in this session
+
+    card = db.get(UserCard, first["card_id"])
+    assert card.reps == 1
+    assert len(db.scalars(select(ReviewLog).where(ReviewLog.user_card_id == card.id)).all()) == 1
+
+    # A new id is a new review; so are requests without one.
+    user_client.post("/study/review", json={**body, "rating": 3, "review_id": "b" * 32})
+    user_client.post("/study/review", json={"word_id": wid, "rating": 3})
+    db.expire_all()
+    assert db.get(UserCard, first["card_id"]).reps == 3
+
+
+def test_simultaneous_duplicate_falls_back_to_the_stored_review(user_client, seeded, db,
+                                                                monkeypatch):
+    """Both requests pass the first lookup; the unique index stops the second one."""
+    from app.routers import study
+
+    body = {"word_id": word_id(db, "abandon"), "rating": 3, "review_id": "c" * 32}
+    first = user_client.post("/study/review", json=body).json()
+    real, calls = study._saved_review, []
+
+    def blind_once(*args):
+        calls.append(1)
+        return None if len(calls) == 1 else real(*args)
+
+    monkeypatch.setattr(study, "_saved_review", blind_once)
+    r = user_client.post("/study/review", json=body)
+    assert r.status_code == 200 and r.json()["due"] == first["due"]
+    assert len(calls) == 2
+    assert db.get(UserCard, first["card_id"]).reps == 1

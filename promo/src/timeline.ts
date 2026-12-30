@@ -13,7 +13,7 @@ type BeatsFile = {
   sections: Section[];
 };
 
-export type TrackNo = 1 | 2;
+export type TrackNo = 1 | 2 | 3;
 
 /** PLAN Part 6 scene order and nominal lengths (seconds, 72 s total). */
 export const SCENES = [
@@ -26,14 +26,37 @@ export const SCENES = [
   { id: "hood", nominal: 8 },
   { id: "cta", nominal: 8 },
 ] as const;
-export type SceneId = (typeof SCENES)[number]["id"];
 
-const TRACKS: Record<TrackNo, { music: string; beats: BeatsFile; endSec?: number; startSec?: number }> = {
+/**
+ * The long cut (2:15): the same story with six more scenes (scenes/Long.tsx). Its first three
+ * scenes keep their lengths, so the sung words still land on the placement scene.
+ */
+export const LONG_SCENES = [
+  { id: "ink", nominal: 6 },
+  { id: "problem", nominal: 8 },
+  { id: "placement", nominal: 10 },
+  { id: "adaptive", nominal: 8 },
+  { id: "cards", nominal: 11.3 },
+  { id: "rating", nominal: 7.5 },
+  { id: "curve", nominal: 13 },
+  { id: "memory", nominal: 13 },
+  { id: "progress", nominal: 10 },
+  { id: "data", nominal: 11 },
+  { id: "everywhere", nominal: 8 },
+  { id: "reliable", nominal: 11 },
+  { id: "hood", nominal: 10.5 },
+  { id: "cta", nominal: 8 },
+] as const;
+export type SceneId = (typeof LONG_SCENES)[number]["id"];
+
+const TRACKS: Record<TrackNo, { music: string; beats: BeatsFile; endSec?: number; startSec?: number; long?: boolean }> = {
   // music-1 has its own ending: silent from 59.95 s, so the video is the whole song (60 s).
   1: { music: "music-1.mp3", beats: beats1, endSec: 60 },
   // music-2 starts at the downbeat 13.3 s into the song, so the first sung verse falls on the
   // placement scene's yes/no taps (lyrics-2.json). Set 0 to start at the very beginning.
   2: { music: "music-2.mp3", beats: beats2, startSec: 13.305 },
+  // The long cut: same start, ends on the section boundary 148.631 s into the song.
+  3: { music: "music-2.mp3", beats: beats2, startSec: 13.305, endSec: 135.326, long: true },
 };
 
 /** The beat file as seen from `start` seconds into the song. */
@@ -90,19 +113,20 @@ const toFrame = (t: number) => Math.round(t * FPS);
  */
 export const buildTimeline = (track: TrackNo): Timeline => {
   const cfg = TRACKS[track];
+  const story: readonly { id: SceneId; nominal: number }[] = cfg.long ? LONG_SCENES : SCENES;
   const musicStart = cfg.startSec ?? 0;
   const b = shift(cfg.beats, musicStart);
   const endSec = cfg.endSec ?? pickEnd(b);
-  const nominalTotal = SCENES.reduce((s, x) => s + x.nominal, 0);
+  const nominalTotal = story.reduce((s, x) => s + x.nominal, 0);
   const scale = endSec / nominalTotal;
 
   const cuts: number[] = [0];
   let acc = 0;
-  for (let i = 0; i < SCENES.length - 1; i++) {
-    acc += SCENES[i].nominal;
+  for (let i = 0; i < story.length - 1; i++) {
+    acc += story[i].nominal;
     const target = acc * scale;
     const prev = cuts[cuts.length - 1];
-    const scenesLeft = SCENES.length - 1 - i;
+    const scenesLeft = story.length - 1 - i;
     const ok = b.downbeats.filter(
       (d) => d >= prev + MIN_SCENE_S && d <= endSec - scenesLeft * MIN_SCENE_S,
     );
@@ -114,7 +138,7 @@ export const buildTimeline = (track: TrackNo): Timeline => {
   cuts.push(endSec);
 
   const frames = cuts.map(toFrame);
-  const scenes = SCENES.map((s, i) => ({
+  const scenes = story.map((s, i) => ({
     id: s.id,
     from: frames[i],
     dur: frames[i + 1] - frames[i],

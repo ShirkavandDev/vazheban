@@ -39,6 +39,8 @@ class ReviewIn(BaseModel):
     word_id: int
     rating: int = Field(ge=1, le=4)  # 1 again · 2 hard · 3 good · 4 easy
     elapsed_ms: int | None = Field(default=None, ge=0, le=3_600_000)
+    # Made by the client, one per rating: a retry with the same id is not counted twice.
+    review_id: str | None = Field(default=None, min_length=8, max_length=36)
 
 
 class ReviewOut(BaseModel):

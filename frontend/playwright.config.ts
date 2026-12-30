@@ -28,7 +28,7 @@ export default defineConfig({
       command: "uv run uvicorn app.main:app --port 8000",
       cwd: "../backend",
       env: { LOGIN_RATE_PER_MIN: "1000" },
-      url: "http://localhost:8000/health",
+      url: "http://localhost:8000/healthz",
       reuseExistingServer: true,
     },
     {
