@@ -3,10 +3,17 @@
 A Persian-first (right-to-left) web app for learning English vocabulary. It estimates how many
 words you know, then schedules each word for review shortly before you would forget it.
 
+**Live:** https://vazhebaan.ir
+
+[![Promo video: click to play it with sound](docs/media/promo-preview.webp)](https://github.com/ShirkavandDev/vazheban/blob/master/docs/media/vazheban-promo.mp4)
+
+*Click the preview to play the full video (2:15, with sound).*
+
 ## What it does
 
 - **Placement exam** (about 4 minutes): 60 real words and 20 made-up ones, then adaptive
   multiple choice. The result is a vocabulary size with a ± range.
+- **Words in real speech**: YouTube clips on the card, plus links to movie lines on PlayPhrase and Yarn.
 - **Spaced repetition** with FSRS-6. Each rating button shows when the word will come back.
 - **Memory Field**: every word is a dot on its own forgetting curve, with a slider for the next 30 days.
 - **3,000 words** with Persian meanings, definitions, IPA and audio. The "504" words are curated,
